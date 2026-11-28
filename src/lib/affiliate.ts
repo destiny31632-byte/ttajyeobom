@@ -14,6 +14,36 @@ export interface AffiliateRankingGroup {
 }
 
 export const AFFILIATE_RANKING_MAP: Record<string, AffiliateRankingGroup> = {
+  'bidet-instant-heating-vs-tank-energy-label-electricity-guide': {
+    sectionTitle: '비데 3종 (코나에코홈 CONA-3000N 102,320원 · 무진징 B358C 94,000원 · 보헨 ST-1300 139,100원)',
+    sectionSubtitle: '2026-11-29 쿠팡 상품 페이지 금액·상품평 기준(와우할인·쿠폰·옵션에 따라 달라짐). 라벨 등급은 제품에 붙은 라벨이나 에너지공단 신고 목록에서 확인',
+    products: [
+      {
+        rank: 1,
+        rankBadge: '신고 1등급 🥇',
+        productName: '코나에코홈 강력방수 IPX8 직수형 노탱크 터치식 6세대 노즐 자가설치 CONA-3000N, 고객직접설치',
+        specSummary: '확인일 기준 정가 169,000원에서 와우할인 39퍼센트가 적용된 102,320원이고 무료배송·무료반품에 11월 30일 새벽 도착이 보장된다. 같은 모델명 CONA-3000N이 한국에너지공단 효율등록제품에 순간온수식 1등급, 1시간 소비전력량 11와트시, 연간소비전력량 95.9킬로와트시로 신고돼 있다. 본문에서 비교한 8종의 최저값 97.1킬로와트시보다도 낮아, 2단계 단가 258.2원으로 계산한 1년 요금은 2만 4,800원 남짓이다. IPX8 방수와 노즐 자동 세척을 갖췄고 상품평 913건에 평점 4.5다',
+        tag: '102,320원 · 신고 1등급',
+        link: 'https://link.coupang.com/re/AFFSDP?lptag=AF6593875&pageKey=9430616004&vendorItemId=94995867096',
+      },
+      {
+        rank: 2,
+        rankBadge: '최저가 🥈',
+        productName: 'Munjjing IPX5 방수 비데, B358C, 고객직접설치',
+        specSummary: '확인일 기준 정가 98,900원에서 4퍼센트 내린 94,000원이고 무료배송·무료반품에 11월 30일 새벽 도착이 보장된다. 확인한 비데 가운데 가장 낮은 값이다. 같은 모델명 B358C가 에너지공단 목록에 순간온수식 2등급(1시간 29.2와트시)으로 올라 있으나 제조·수입사 표기가 달라 동일 제품인지는 제품 라벨로 확인하는 편이 안전하다. IPX5 생활방수 등급이고 상품평 3,050건에 평점 5.0이다. 5년 전기요금 차이 34만원을 감안하면 1등급 제품과의 총비용 격차는 값 차이보다 벌어질 수 있다',
+        tag: '94,000원 · 최저가',
+        link: 'https://link.coupang.com/re/AFFSDP?lptag=AF6593875&pageKey=9296640588&vendorItemId=96065780191',
+      },
+      {
+        rank: 3,
+        rankBadge: '상품평 최다 🥉',
+        productName: '보헨 IPX8 방수 비데, ST-1300, 고객직접설치',
+        specSummary: '확인일 기준 139,100원이고 무료배송·무료반품에 11월 30일 새벽 도착이 보장된다. 상품평 9,259건에 평점 5.0으로 확인한 비데 가운데 후기가 가장 많다. IPX8 방수 등급이라 물이 직접 튀는 자리에 두기 좋다. 이 모델은 에너지공단 신고 목록에서 모델명을 확인하지 못했으므로, 등급과 연간 소비전력량은 제품 라벨이나 상세페이지에서 확인한 뒤 이 글의 계산식에 넣어 비교하는 편이 안전하다',
+        tag: '139,100원 · 후기 9,259건',
+        link: 'https://link.coupang.com/re/AFFSDP?lptag=AF6593875&pageKey=8403717278&vendorItemId=73638276888',
+      },
+    ],
+  },
   'capsule-laundry-detergent-8-products-dissolution-cost-test-guide': {
     sectionTitle: '캡슐 세탁세제 3종 (퍼실 1만7,820원 · 비트 1만5,900원 · 커클랜드 2만5,560원)',
     sectionSubtitle: '2026-11-23 쿠팡 상품 페이지 금액·상품평 기준(와우할인·쿠폰·옵션에 따라 달라짐)',
