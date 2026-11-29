@@ -2,7 +2,7 @@
 title: "겨울철 아이폰 급방전, 0℃에서 꺼지는 이유와 보조배터리 용량 계산"
 description: "겨울에 아이폰·갤럭시가 30%에서 꺼지는 건 전압 강하 때문입니다. 제조사 작동 온도 0–35℃, 핫팩 접촉이 배터리를 부풀리는 이유, 10,000mAh 보조배터리 실사용 6,500mAh와 기내반입 100Wh 기준까지 숫자로 정리했습니다."
 pubDate: 2026-11-09T19:30:00+09:00
-updatedDate: 2026-11-09T19:30:00+09:00
+updatedDate: 2026-11-29T19:30:00+09:00
 category: it
 tags:
   - 겨울철아이폰방전
@@ -30,79 +30,85 @@ summary:
   - "2026-11-09 확인 기준 앤커 맥고 Qi2 10,000mAh는 59,900원, 삼성전자 45W 20,000mAh는 43,610원, 샤오미 22.5W 10,000mAh는 23,680원입니다. 무선 15W와 유선 45W는 쓰는 방식이 다릅니다."
 volatility: medium
 ymyl: low
-reviewBy: 2026-11-16
+reviewBy: 2026-12-06
 sources:
   - title: "iPhone 또는 iPad가 너무 뜨거워지거나 너무 차가워지는 경우"
     url: "https://support.apple.com/ko-kr/118431"
     publisher: "Apple 지원"
     type: official
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "작동 온도 0–35℃, 보관 -20–45℃, 저온에서 배터리 사용 시간 일시 단축·기기 꺼짐, 충전 중단, 온도 회복 시 정상"
   - title: "iPhone 배터리 충전 및 유지 관리하기"
     url: "https://support.apple.com/ko-kr/105105"
     publisher: "Apple 지원"
     type: official
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "이상적 온도 16–22℃, 35℃ 초과 시 사용·충전 금지, 저온 감소는 일시적, 과도한 온도·습도 변화 회피"
   - title: "Galaxy Battery — About Battery"
     url: "https://www.samsung.com/sec/support/galaxy-battery/about-battery/"
     publisher: "삼성전자"
     type: official
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "저온에서 내부저항 일시 증가, 전압 강하로 보호 회로 작동, 온도 회복 시 저항 정상"
   - title: "Galaxy Battery — Care and Maintenance"
     url: "https://www.samsung.com/sec/support/galaxy-battery/care-and-maintenance/"
     publisher: "삼성전자"
     type: official
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "적정 사용 0–35℃, 장시간 충전이 스웰링 원인, 100% 후 분리, 장기 보관 50–70%·3–6개월마다 충전"
-  - title: "배터리 감전 및 화재 폭발 방지를 위한 주의사항"
-    url: "https://www.samsungsvc.co.kr/solution/23881"
-    publisher: "삼성전자서비스"
+  - title: "Safety advice for your battery pack — 삼성전자(영국) 배터리 팩 안전 안내"
+    url: "https://www.samsung.com/uk/support/mobile-devices/safety-advice-for-your-battery-pack/"
+    publisher: "삼성전자"
     type: official
-    accessed: 2026-11-09
-    note: "적정 사용 0–35℃·보관 -20–50℃, 온돌바닥·전기장판 등 과열 우려 장소 금지"
+    accessed: 2026-11-29
+    note: "배터리 팩 적정 사용 0~35℃, 온돌바닥·전기장판 등 과열 우려 장소에 두지 말 것, 장기 보관 50~70%"
+  - title: "Güvenlik Bilgisi & Kullanım — 삼성전자(튀르키예) 안전 정보 및 사용"
+    url: "https://www.samsung.com/tr/support/quick-support-guide/"
+    publisher: "삼성전자"
+    type: official
+    accessed: 2026-11-29
+    note: "기기 사용 환경 0~35℃, 보관 -20~50℃ 안내(삼성전자 글로벌 안전 정보 페이지)"
   - title: "안전확인대상생활용품의 안전기준 — 부속서 68 온열팩"
     url: "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000275290"
     publisher: "국가기술표준원"
     type: government
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "온열팩 최고온도 70℃ 이하, 40℃까지 20분 이하, 지속시간은 40℃ 이상 유지 시간"
   - title: "보조배터리 관련 비교정보 생산 결과"
     url: "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156355680"
     publisher: "한국소비자원(정책브리핑)"
     type: government
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "10,000mAh 7종, 표시용량 37–38.5Wh 대비 방전용량 69–91%, 스마트폰 충전 1.91–2.3회, 300회 후 용량 유지"
   - title: "충전가능용량, 표시용량 대비 낮은 수치"
     url: "https://eiec.kdi.re.kr/publish/naraView.do?cidx=10366&fcode=00002000040000100012&sel_month=02&sel_year=2016"
     publisher: "한국소비자원(나라경제)"
     type: government
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "2016년 16개 제품 시험, 표시용량 대비 실제 충전 가능 용량 56–69%, 300회 후 75–99%"
   - title: "보조배터리 기내 안전관리 9월 1일부터 보완시행"
     url: "https://www.korea.kr/news/policyNewsView.do?newsId=148953067"
     publisher: "국토교통부(정책브리핑)"
     type: government
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "100Wh 이하 5개, 100–160Wh 2개 승인, 160Wh 초과 불가, 온도감응 스티커·격리보관백"
   - title: "3월부터 보조배터리 기내 선반 두면 안 돼요"
     url: "https://www.korea.kr/news/policyNewsView.do?newsId=148940437"
     publisher: "국토교통부(정책브리핑)"
     type: government
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "2025-03-01 시행, 위탁 금지·선반 보관 금지·단락 방지 조치, 20,000mAh 3.7V ≈ 74Wh"
   - title: "[팩트체크] 보조배터리 부풀면 소금물에 넣어라?…화재 대응법은"
     url: "https://www.yna.co.kr/view/AKR20260930110000518"
     publisher: "연합뉴스"
     type: press
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "서울 보조배터리 화재 2023년 15건·2024년 37건·2025년 55건, 스웰링 원인과 전조 증상, 소방청 충전 4시간 안내"
   - title: "보조배터리 과충전시 화재 위험 증가 — 안전수칙"
     url: "https://www.korea.kr/news/policyNewsView.do?newsId=148942009"
     publisher: "산업통상자원부(정책브리핑)"
     type: government
-    accessed: 2026-11-09
+    accessed: 2026-11-29
     note: "국표원·국립소방연구원·소비자원 공동 안전수칙, KC 인증·충전 후 분리·금속류 분리 보관"
 ---
 
@@ -144,7 +150,7 @@ sources:
 
 폰의 상한이 35℃인데, 핫팩은 그 두 배다. 겨울에는 이 온도 차이를 몸으로 느끼기 어렵다. 바깥이 영하니까 핫팩이 따뜻하게만 느껴지고, 주머니 속 폰은 조용히 40℃를 넘긴다.
 
-배터리가 열을 받으면 무슨 일이 생길까. 리튬이온 배터리 내부의 전해질이 분해되면 가연성 가스가 나오고, 이 가스가 밀봉된 케이스 안에 쌓이면서 내부 압력이 올라가 배터리가 부푼다. 이것이 스웰링이다. 삼성전자는 장시간 충전기를 꽂아두는 것을 스웰링의 원인 중 하나로 꼽고, 삼성전자서비스는 온돌바닥이나 전기장판처럼 과열 우려가 있는 곳에 제품을 두지 말라고 안내한다. 핫팩은 그 목록에 이름만 없을 뿐 같은 종류의 열원이다.
+배터리가 열을 받으면 무슨 일이 생길까. 리튬이온 배터리 내부의 전해질이 분해되면 가연성 가스가 나오고, 이 가스가 밀봉된 케이스 안에 쌓이면서 내부 압력이 올라가 배터리가 부푼다. 이것이 스웰링이다. 삼성전자는 장시간 충전기를 꽂아두는 것을 스웰링의 원인 중 하나로 꼽고, 배터리 팩 안전 안내에서는 온돌바닥이나 전기장판처럼 과열 우려가 있는 곳에 제품을 두지 말라고 적는다. 핫팩은 그 목록에 이름만 없을 뿐 같은 종류의 열원이다.
 
 부풀어 오른 배터리는 그 자체로 폭발하는 것이 아니라, 압력과 충격이 더해질 때 위험해진다. 국립소방연구원은 팽창뿐 아니라 흰 연기, 평소보다 뜨거워지는 발열, 이상한 냄새, 케이스 변색도 전조 증상이라고 말한다. 서울시 소방재난본부 집계에서 서울의 보조배터리 화재는 2023년 15건, 2024년 37건, 2025년 55건으로 늘었고, 사망 2명과 부상 5명, 약 2억7,700만 원의 재산 피해가 뒤따랐다.
 
