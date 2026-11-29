@@ -56,15 +56,15 @@ sources:
     type: official
     accessed: 2026-11-29
     note: "적정 사용 0–35℃, 장시간 충전이 스웰링 원인, 100% 후 분리, 장기 보관 50–70%·3–6개월마다 충전"
-  - title: "Safety advice for your battery pack — 삼성전자(영국) 배터리 팩 안전 안내"
+  - title: "Safety advice for your battery pack (배터리 팩 안전 안내)"
     url: "https://www.samsung.com/uk/support/mobile-devices/safety-advice-for-your-battery-pack/"
-    publisher: "삼성전자"
+    publisher: "삼성전자(영국)"
     type: official
     accessed: 2026-11-29
     note: "배터리 팩 적정 사용 0~35℃, 온돌바닥·전기장판 등 과열 우려 장소에 두지 말 것, 장기 보관 50~70%"
-  - title: "Güvenlik Bilgisi & Kullanım — 삼성전자(튀르키예) 안전 정보 및 사용"
+  - title: "Güvenlik Bilgisi & Kullanım (안전 정보 및 사용)"
     url: "https://www.samsung.com/tr/support/quick-support-guide/"
-    publisher: "삼성전자"
+    publisher: "삼성전자(튀르키예)"
     type: official
     accessed: 2026-11-29
     note: "기기 사용 환경 0~35℃, 보관 -20~50℃ 안내(삼성전자 글로벌 안전 정보 페이지)"
