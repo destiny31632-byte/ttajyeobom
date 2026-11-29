@@ -1,9 +1,10 @@
 {
   "date": "2026-11-29",
-  "published": [],
-  "remaining": 2,
-  "status": "held",
-  "newPost": null,
-  "reason": "기존 공개 글 검토 갱신 필요: 작성 전 중단",
-  "workflowStatus": "failure"
+  "published": [
+    "medical-expense-tax-credit-december-31-threshold-50man-guide",
+    "bidet-instant-heating-vs-tank-energy-label-electricity-guide"
+  ],
+  "remaining": 0,
+  "status": "daily-limit-reached",
+  "newPost": null
 }
