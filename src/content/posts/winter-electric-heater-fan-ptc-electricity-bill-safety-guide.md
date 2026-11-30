@@ -101,12 +101,12 @@ sources:
     type: government
     accessed: 2026-11-06
     note: "최근 3년 겨울철 전기제품 54개 리콜, 전기난로 1m 이상 거리두기, KC인증·리콜 정보는 제품안전정보센터에서 확인"
-  - title: "세라믹히터, 할로겐히터 등 전기히터 종류별 특성 가이드"
-    url: "https://www.enuri.com/knowcom/detail.jsp?bbsname=guide&cateno=1&kbno=156773"
-    publisher: "에누리 구매가이드"
-    type: official
-    accessed: 2026-11-06
-    note: "PTC는 일정 온도 이상에서 저항 증가로 발열량 자동 감소(자기온도제어), 석영관은 표면온도가 낮고 가열이 느리며 카본은 화재 위험이 높은 편"
+  - title: "PTC 서미스터의 온도특성을 이용한 전기안전 제어장치 개발에 관한 연구"
+    url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001267203"
+    publisher: "한국화재소방학회 논문지(KCI)"
+    type: primary
+    accessed: 2026-12-01
+    note: "PTC(Positive Temperature Coefficient)는 BaTiO3계 세라믹으로 큐리온도 이상에서 저항이 급격히 커지는 정온도계수 특성을 보여, 온도가 오르면 전류와 발열량이 스스로 줄어드는 자기제어가 가능"
   - title: "효율관리제도 품목 안내(전기온풍기·전기스토브)"
     url: "https://eep.energy.or.kr/certification/certi_intro.aspx"
     publisher: "한국에너지공단"
