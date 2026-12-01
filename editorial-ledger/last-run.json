@@ -1,11 +1,10 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "published": [
-    "hometown-love-donation-tax-credit-2026-40-percent-2000man-december-31-guide",
-    "december-car-tax-2nd-installment-displacement-age-electric-guide"
+    "year-end-tax-dependents-deduction-100man-income-guide"
   ],
-  "remaining": 0,
-  "status": "daily-limit-reached",
+  "remaining": 1,
+  "status": "held",
   "newPost": null,
-  "workflowStatus": "success"
+  "reason": "검증할 새 질문 소진: 주제 목록 보충 필요"
 }
