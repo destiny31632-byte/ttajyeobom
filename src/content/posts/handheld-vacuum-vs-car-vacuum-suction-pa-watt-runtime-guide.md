@@ -49,12 +49,12 @@ sources:
     type: official
     accessed: 2026-11-15
     note: "시동이 켜진 상태에서 소비전력 180W 이하의 12V 전기 제품만 사용, 초과 시 소켓·배선 과열, 히터·에어컨 최소화, 사용 후 플러그 분리(배터리 방전 방지), 배터리 내장 제품은 역전류 방지 기능 확인"
-  - title: "(보도자료) 리튬이온 배터리 화재, 절반 이상은 과충전으로 발생…주의 당부"
-    url: "https://www.nfa.go.kr/nfa/news/pressrelease/press/?boardId=bbs_0000000000000010&cntId=2289&mode=view"
-    publisher: "소방청"
+  - title: "전기 배터리, 충전 후 바로 코드를 뽑아주세요(소방청 보도자료)"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148931709"
+    publisher: "대한민국 정책브리핑(소방청)"
     type: government
-    accessed: 2026-11-15
-    note: "최근 5년 리튬이온 배터리 화재 612건, 과충전 312건(51%). 보관 금지 장소에 영하 20℃ 이하·40℃ 이상, 뜨거운 차 안, 직사광선. KC 인증 제품 구매, 충전 완료 후 전원 분리"
+    accessed: 2026-12-01
+    note: "최근 5년 리튬이온 배터리 화재 612건, 과충전 312건(51%). 보관 금지 장소에 영하 20℃ 이하·40℃ 이상, 뜨거운 차 안, 직사광선. KC 인증 제품 구매, 충전 완료 후 전원 분리. 소방청 원문 보도자료(2024-07-22)를 정책브리핑이 게재한 페이지로 연결(원문 URL은 응답이 404로 오락가락해 대체)"
   - title: "디안트 차량용 무선 청소기 Z30 상품 페이지(필수 표기 정보·사용시간·부속품)"
     url: "https://www.coupang.com/vp/products/9438298945?itemId=28069788995&vendorItemId=95952414457"
     publisher: "쿠팡"

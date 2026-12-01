@@ -83,12 +83,12 @@ sources:
     type: press
     accessed: 2026-11-06
     note: "멀티탭 정격전류 통상 16A, 2024년 콘센트·스위치 멀티탭 화재 841건(스위치 멀티탭 337건), 전기적 요인 89.4%, 고용량 기기는 벽 콘센트 직결"
-  - title: "화재·화상 등 중대 사고 위험, 소방청 멀티탭 안전 사용 당부"
-    url: "https://www.nfa.go.kr/nfa/news/pressrelease/press/?boardId=bbs_0000000000000010&cntId=2666&mode=view"
-    publisher: "소방청"
+  - title: "멀티탭·콘센트·플러그 안전사고 증가세…문어발식 사용 금지(소방청 보도자료)"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148948664"
+    publisher: "대한민국 정책브리핑(소방청·국립소방연구원·한국소비자원)"
     type: government
-    accessed: 2026-11-06
-    note: "최근 5년 멀티탭·콘센트·플러그 사고 387건, 전기적 요인 44.7%, 위해 240건 중 주택 84.6%, 고소비전력 제품 단독 콘센트 권장"
+    accessed: 2026-12-01
+    note: "최근 5년 멀티탭·콘센트·플러그 사고 387건, 전기적 요인 44.7%, 위해 240건 중 주택 84.6%, 고소비전력 제품 단독 콘센트 권장. 소방청 원문 보도자료(2025-09-04)를 정책브리핑이 게재한 페이지로 연결(원문 URL은 응답이 404로 오락가락해 대체)"
   - title: "화재·감전 위험 전기스토브 등 리콜"
     url: "https://www.yna.co.kr/view/AKR20120111059100003"
     publisher: "연합뉴스"
