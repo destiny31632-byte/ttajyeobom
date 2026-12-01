@@ -26,14 +26,23 @@ if (!targets.length) {
 
 let failed = 0;
 const reports = [];
-for (const post of targets) {
-  // 조사 기록(automation/research/<slug>.json)이 있으면 본문 숫자의 근거로 사용
-  const evidence = evidenceNumbers(readResearch(post.slug));
-  const report = await runGate(post, { allPosts: all, online, forAutoPublish: auto, evidenceNumbers: evidence.length ? evidence : undefined });
-  reports.push(report);
-  if (!report.pass) failed++;
-  if (save) writeJson(path.join(REPORT_DIR, 'gate', `${post.slug}.json`), report);
-  if (!json) console.log(formatReport(report) + '\n');
+// 글마다 순서대로 검사하면 외부 링크 확인이 쌓여 전체 시간이 길어지므로, 몇 편씩 나눠 함께 검사합니다.
+const CONCURRENCY = Number(process.env.GATE_CONCURRENCY ?? (online ? 5 : 1)) || 1;
+for (let i = 0; i < targets.length; i += CONCURRENCY) {
+  const batch = targets.slice(i, i + CONCURRENCY);
+  const batchReports = await Promise.all(
+    batch.map(async (post) => {
+      // 조사 기록(automation/research/<slug>.json)이 있으면 본문 숫자의 근거로 사용
+      const evidence = evidenceNumbers(readResearch(post.slug));
+      return { post, report: await runGate(post, { allPosts: all, online, forAutoPublish: auto, evidenceNumbers: evidence.length ? evidence : undefined }) };
+    }),
+  );
+  for (const { post, report } of batchReports) {
+    reports.push(report);
+    if (!report.pass) failed++;
+    if (save) writeJson(path.join(REPORT_DIR, 'gate', `${post.slug}.json`), report);
+    if (!json) console.log(formatReport(report) + '\n');
+  }
 }
 if (json) console.log(JSON.stringify(reports, null, 2));
 console.log(`검수 완료: ${targets.length}개 중 통과 ${targets.length - failed}개, 미달 ${failed}개`);

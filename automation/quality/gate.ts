@@ -87,7 +87,18 @@ export const loadPolicy = () => readJson<PolicyConfig>(path.join(CONFIG_DIR, 'po
 
 const STATIC_ROUTES = ['/', '/posts/', '/tags/', '/search/', '/about/', '/author/editor/', '/editorial-policy/', '/contact/', '/privacy/', '/terms/', '/disclaimer/', '/rss.xml', '/sitemap.xml'];
 
-async function checkUrl(url: string): Promise<number> {
+// 같은 URL을 여러 글에서 다시 확인하지 않도록 실행 한 번 동안 결과를 재사용합니다.
+const urlStatusCache = new Map<string, Promise<number>>();
+
+function checkUrl(url: string): Promise<number> {
+  const cached = urlStatusCache.get(url);
+  if (cached) return cached;
+  const pending = requestUrl(url);
+  urlStatusCache.set(url, pending);
+  return pending;
+}
+
+async function requestUrl(url: string): Promise<number> {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 12000);
   const headers = { 'User-Agent': 'Mozilla/5.0 (compatible; ttajyeobom-linkcheck/1.0; +https://github.com/)', Accept: 'text/html,*/*' };
