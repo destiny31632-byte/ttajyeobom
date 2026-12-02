@@ -1,11 +1,10 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "published": [
-    "year-end-tax-dependents-deduction-100man-income-guide"
+    "sme-employee-income-tax-reduction-90-percent-2026-deadline-guide",
+    "year-end-tax-correction-claim-5-year-refund-guide"
   ],
-  "remaining": 1,
-  "status": "held",
-  "newPost": null,
-  "reason": "검증할 새 질문 소진: 주제 목록 보충 필요",
-  "workflowStatus": "failure"
+  "remaining": 0,
+  "status": "daily-limit-reached",
+  "newPost": null
 }
