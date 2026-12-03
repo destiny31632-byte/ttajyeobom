@@ -1,6 +1,6 @@
 {
   "slug": "winter-running-jacket-8-models-thermal-retention-air-permeability-guide",
-  "checkedAt": "2026-11-20T08:20:00+09:00",
+  "checkedAt": "2026-12-04T08:00:00+09:00",
   "facts": [
     {
       "claim": "한국소비자원 비교공감 제2025-19호 '러닝 재킷'은 2025년 11월 5일 게시됐고, 최근 3년 내 러닝 재킷을 구입한 소비자 1,500명 설문(2025년 3월)과 전문가위원회 검토로 상위 8개 브랜드의 8개 제품을 골라 시험했다.",
@@ -134,13 +134,18 @@
       "table": "무게·두께 격차",
       "formula": "243 - 173 = 70, 0.28 / 0.14 = 2",
       "assumptions": "붙임5 종합결과표 무게(M·95 기준)·두께 값",
-      "values": [70, 2]
+      "values": [
+        70,
+        2
+      ]
     },
     {
       "table": "표시가격 배수",
       "formula": "199000 / 89000 = 2.2",
       "assumptions": "붙임1 표시가격",
-      "values": [2.2]
+      "values": [
+        2.2
+      ]
     }
   ],
   "watch": [
