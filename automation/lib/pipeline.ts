@@ -6,7 +6,7 @@ import { writeJson } from './fsutil.ts';
 import { BRIEF_DIR, REPORT_DIR, CONFIG_DIR } from './paths.ts';
 import fs from 'node:fs';
 import { kstDate } from './time.ts';
-import { runGate } from '../quality/gate.ts';
+import { runGate, type GateReport } from '../quality/gate.ts';
 import { GeminiFreeProvider } from './ai-provider.ts';
 import { generateDraft } from './generate-draft.ts';
 
@@ -46,8 +46,12 @@ export async function runPipeline(kind: 'daily' | 'weekly') {
     reports.push(await runGate(post, { allPosts: posts, online, forAutoPublish: true,
       evidenceNumbers: evidenceNumbers(readResearch(post.slug)) }));
   }
+  // 고위험 YMYL로 자동 발행 대상에서 빠진 글은 발행된 글의 결함이 아니므로, YMYL 차단만 남은 글은
+  // 실패가 아니라 사람 검토 대기(ymylReviewPending)로 따로 보고합니다. 자동 발행 기준 자체는 그대로입니다.
+  const isYmyLPending = (r: GateReport) => !r.pass && r.failures.length > 0 && r.failures.every((f) => f.startsWith('YMYL'));
   const result = { kind, date: kstDate(), dryRun, online, articles: posts.length,
-    failed: reports.filter((r) => !r.pass).map((r) => r.slug),
+    failed: reports.filter((r) => !r.pass && !isYmyLPending(r)).map((r) => r.slug),
+    ymylReviewPending: reports.filter(isYmyLPending).map((r) => r.slug),
     sourceWarnings: reports.filter((r) => r.checks.some((c) => c.id === 'sources-online' && c.status !== 'pass')).map((r) => r.slug),
     overdue: posts.filter((p) => p.data.reviewBy && String(p.data.reviewBy) < kstDate()).map((p) => p.slug),
     generation: generated ? 'draft-created-review-required' : 'disabled-or-no-approved-brief', generated, published: 0,
