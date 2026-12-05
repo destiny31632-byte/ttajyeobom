@@ -1,11 +1,8 @@
 {
-  "date": "2026-12-05",
-  "published": [
-    "integrated-washer-dryer-15kg-vs-tower-20kg-december-price-guide",
-    "winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide"
-  ],
-  "remaining": 0,
-  "status": "daily-limit-reached",
+  "date": "2026-12-06",
+  "published": [],
+  "remaining": 2,
+  "status": "held",
   "newPost": null,
-  "workflowStatus": "success"
+  "reason": "검증할 새 질문 소진: 주제 목록 보충 필요"
 }
