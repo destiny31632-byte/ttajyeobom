@@ -2,9 +2,9 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-11-29T12:30:00+09:00",
+  "checkedAt": "2026-12-06T08:09:21+09:00",
   "contentSha256": "8094d00e69239ad20383884fd5aded1261a555a9725612c4328398ee874dcf24",
-  "researchSha256": "e05682a0666588be1575ae2b3cf68189096fd542eb719fe4f29992fc76c72ff3",
+  "researchSha256": "47ee9c1a306deff14e89afccd533b64408438c183233df01d9d5b2fadb6ec688",
   "recheckedAt": "2026-11-29T12:30:00+09:00",
   "recheck": "2026-11-29 출처 재접속: HTTP 200 확인, 자동 요청 차단(403) 외 404·410 없음"
 }
