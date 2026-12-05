@@ -1490,5 +1490,1119 @@
         "type": "official"
       }
     ]
+  },
+  {
+    "slug": "comprehensive-real-estate-tax-2026-december-15-payment-installment-deferral-guide",
+    "title": "2026 종합부동산세 12월 15일 납부 기한과 분납·납부유예 신청 조건",
+    "targetQuery": "종합부동산세 12월 15일 납부 분납 납부유예",
+    "category": "living",
+    "cluster": "year-end-tax",
+    "tags": [
+      "종합부동산세",
+      "종부세납부",
+      "종부세분납",
+      "납부유예",
+      "12월15일",
+      "1세대1주택",
+      "세액공제",
+      "납부지연가산세"
+    ],
+    "sources": [
+      {
+        "title": "종합부동산세 법령 안내자료(과세대상·세율·산출세액·납부기간)",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7739",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "2026년 종합부동산세, 12월 15일까지 납부하세요(분납·납부유예 안내)",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1356421",
+        "publisher": "국세청 부동산납세과",
+        "type": "government"
+      },
+      {
+        "title": "종합부동산세 납부기한과 분납 기준",
+        "url": "https://nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7734",
+        "publisher": "국세청",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "energy-voucher-2026-winter-application-december-31-usage-guide",
+    "title": "에너지바우처 2026년 동절기 신청 12월 31일 마감과 세대별 지원금 사용법",
+    "targetQuery": "에너지바우처 신청 12월 31일 세대별 지원금 사용",
+    "category": "living",
+    "cluster": "welfare-energy",
+    "tags": [
+      "에너지바우처",
+      "난방비지원",
+      "동절기바우처",
+      "국민행복카드",
+      "복지로",
+      "기초생활수급자",
+      "에너지취약계층"
+    ],
+    "sources": [
+      {
+        "title": "에너지바우처 사업 안내(신청대상·기간·지원내용)",
+        "url": "https://www.energy.or.kr/front/conts/105001004002000.do",
+        "publisher": "한국에너지공단",
+        "type": "official"
+      },
+      {
+        "title": "에너지바우처로 따뜻한 겨울 준비하세요(2026-09-30 보도자료)",
+        "url": "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10025025",
+        "publisher": "한국에너지공단",
+        "type": "official"
+      },
+      {
+        "title": "6월 15일부터 에너지바우처 신청하세요!",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148966678",
+        "publisher": "대한민국 정책브리핑(기후에너지환경부)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "car-tax-january-annual-prepayment-4-57-percent-discount-guide",
+    "title": "1월 자동차세 연납 할인 4.57% 계산과 신청·환급 절차",
+    "targetQuery": "자동차세 연납 할인 4.57% 신청 환급",
+    "category": "living",
+    "cluster": "car-tax",
+    "tags": [
+      "자동차세연납",
+      "자동차세할인",
+      "위택스",
+      "연세액신고납부",
+      "자동차세환급",
+      "1월자동차세",
+      "지방세"
+    ],
+    "sources": [
+      {
+        "title": "자동차세, 미리 내고 5% 절감! 감세 혜택 놓치지 마세요",
+        "url": "https://news.seoul.go.kr/gov/archives/574407",
+        "publisher": "서울특별시 세무과",
+        "type": "government"
+      },
+      {
+        "title": "2026년 자동차세 연납 안내(1월·3월·6월·9월 신청)",
+        "url": "https://www.yeongjong.go.kr/main/pst/view.do?pst_id=mn_ntc&pst_sn=330096",
+        "publisher": "인천광역시 영종구",
+        "type": "government"
+      },
+      {
+        "title": "자동차세 연납할인(신고납부기간에 따른 공제율)",
+        "url": "https://gijang.go.kr/index.gijang?menuCd=DOM_000000102006004000",
+        "publisher": "부산광역시 기장군",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "minimum-wage-2027-10700-monthly-2236300-weekly-allowance-guide",
+    "title": "2027년 최저임금 시급 10,700원 월급 2,236,300원 계산과 주휴수당 기준",
+    "targetQuery": "2027년 최저임금 시급 월급 주휴수당 계산",
+    "category": "living",
+    "cluster": "minimum-wage",
+    "tags": [
+      "2027최저임금",
+      "최저임금10700원",
+      "주휴수당",
+      "월급계산",
+      "최저임금모의계산기",
+      "알바시급",
+      "최저임금법"
+    ],
+    "sources": [
+      {
+        "title": "2027년도 적용 최저임금 시간급 10,700원(보도자료)",
+        "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19744",
+        "publisher": "고용노동부",
+        "type": "government"
+      },
+      {
+        "title": "최저임금 모의계산기(소정근로시간·기본급·주휴수당 입력)",
+        "url": "https://moel.go.kr/miniWageMain.do",
+        "publisher": "고용노동부",
+        "type": "government"
+      },
+      {
+        "title": "2027년 최저임금 시급 10,700원",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148969553",
+        "publisher": "대한민국 정책브리핑(고용노동부)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "car-periodic-inspection-expiry-fine-booking-december-guide",
+    "title": "자동차 정기검사 만료일 확인과 미수검 과태료 4만원·최대 60만원 기준",
+    "targetQuery": "자동차 정기검사 만료일 과태료 확인 예약",
+    "category": "travel",
+    "cluster": "winter-car-care",
+    "tags": [
+      "자동차정기검사",
+      "검사유효기간",
+      "자동차검사과태료",
+      "사이버검사소",
+      "자동차365",
+      "민간검사소",
+      "검사예약"
+    ],
+    "sources": [
+      {
+        "title": "검사예약 및 안내(자동차 검사 유효기간·검사소)",
+        "url": "https://www.car365.go.kr/ccpt/carlife/operate/carInspRsvtView.do",
+        "publisher": "한국교통안전공단 자동차365",
+        "type": "official"
+      },
+      {
+        "title": "자동차검사 안내(검사기간·과태료·검사준비물)",
+        "url": "https://www.icbp.go.kr/main/civil/car/overhaul.jsp",
+        "publisher": "인천광역시 부평구",
+        "type": "government"
+      },
+      {
+        "title": "차를 바꿨더니 온 검사 알림…민간 앱으로 자동차 검사 예약까지",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958504",
+        "publisher": "대한민국 정책브리핑",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "influenza-vaccination-2026-2027-december-free-target-schedule-guide",
+    "title": "2026-2027절기 인플루엔자 무료 예방접종 대상과 12월 접종 일정",
+    "targetQuery": "인플루엔자 무료 예방접종 대상 12월 일정",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "독감예방접종",
+      "인플루엔자",
+      "무료예방접종",
+      "어르신접종",
+      "어린이접종",
+      "임신부접종",
+      "예방접종도우미"
+    ],
+    "sources": [
+      {
+        "title": "인플루엔자 국가예방접종(대상·기간 상담 안내)",
+        "url": "https://www.110.go.kr/data/counselView.do?curPage=1&num=A01_721095&scCate1=&scCate2=&scIntt=&scText=&scType=",
+        "publisher": "정부민원안내콜센터 국민콜110",
+        "type": "government"
+      },
+      {
+        "title": "인플루엔자 예방접종으로 건강한 겨울을 준비하세요",
+        "url": "https://news.seoul.go.kr/welfare/archives/583212",
+        "publisher": "서울특별시 감염병관리과",
+        "type": "government"
+      },
+      {
+        "title": "고위험군 인플루엔자 국가예방접종(2026-2027절기)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972272",
+        "publisher": "대한민국 정책브리핑(질병관리청)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "cold-illness-hypothermia-frostbite-symptoms-response-guide",
+    "title": "한랭질환 저체온증·동상 증상과 응급처치 순서, 한파 행동요령",
+    "targetQuery": "한랭질환 저체온증 동상 증상 응급처치",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "한랭질환",
+      "저체온증",
+      "동상",
+      "한파행동요령",
+      "응급처치",
+      "한파주의보",
+      "겨울건강"
+    ],
+    "sources": [
+      {
+        "title": "올겨울, 한랭질환 예방수칙",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148955487",
+        "publisher": "대한민국 정책브리핑(질병관리청)",
+        "type": "government"
+      },
+      {
+        "title": "한파 발생 시 상세 행동요령",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148937121",
+        "publisher": "대한민국 정책브리핑(행정안전부)",
+        "type": "government"
+      },
+      {
+        "title": "한파 대비 국민행동요령(상황별 행동요령)",
+        "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=coldWave",
+        "publisher": "행정안전부 국민재난안전포털",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "kf-mask-grade-80-94-99-dust-blocking-wearing-guide",
+    "title": "KF80·KF94·KF99 차단율과 호흡저항 차이, 보건용 마스크 고르는 기준",
+    "targetQuery": "KF80 KF94 KF99 차이 보건용 마스크",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "KF94",
+      "보건용마스크",
+      "KF80",
+      "KF99",
+      "미세먼지마스크",
+      "의약외품",
+      "마스크착용법"
+    ],
+    "sources": [
+      {
+        "title": "'KF' 마스크 한 장에 담긴 정부의 꼼꼼한 안전 약속과 올바른 활용법",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148960399",
+        "publisher": "대한민국 정책브리핑(식품의약품안전처)",
+        "type": "government"
+      },
+      {
+        "title": "황사·미세먼지에는 '보건용 마스크' 착용…사용기한 확인을",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148940117",
+        "publisher": "대한민국 정책브리핑(식품의약품안전처)",
+        "type": "government"
+      },
+      {
+        "title": "마스크 구매할 때 KF마크를 꼭 확인하세요(카드뉴스)",
+        "url": "https://www.mfds.go.kr/brd/m_580/view.do?seq=65",
+        "publisher": "식품의약품안전처",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "norovirus-winter-gastroenteritis-prevention-disinfection-guide",
+    "title": "노로바이러스 겨울철 감염 경로와 구토물 소독·48시간 격리 기준",
+    "targetQuery": "노로바이러스 감염 경로 구토물 소독 격리",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "노로바이러스",
+      "겨울식중독",
+      "구토물소독",
+      "염소소독",
+      "손씻기",
+      "어린이집감염",
+      "식중독예방"
+    ],
+    "sources": [
+      {
+        "title": "노로바이러스, 이렇게 옮고 이렇게 막아요",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976359",
+        "publisher": "대한민국 정책브리핑(질병관리청)",
+        "type": "government"
+      },
+      {
+        "title": "겨울철 식중독 노로바이러스 감염증 조심!",
+        "url": "https://news.seoul.go.kr/welfare/archives/575626",
+        "publisher": "서울특별시 감염병관리과",
+        "type": "government"
+      },
+      {
+        "title": "노로바이러스 감염증 10주 연속 증가, 예방수칙 준수 당부(보도자료)",
+        "url": "https://www.kdca.go.kr/kdca/2848/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQyJTJGMzA5ODU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+        "publisher": "질병관리청 감염병관리과",
+        "type": "government"
+      },
+      {
+        "title": "식중독 예방 국민행동요령(겨울철 식중독 예방 요령)",
+        "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?actsHeaderTitle=%EC%8B%9D%EC%A4%91%EB%8F%85&category=foodPoisoning&menuSn=4",
+        "publisher": "행정안전부 국민재난안전포털",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "post-office-parcel-year-end-delivery-deadline-standard-guide",
+    "title": "연말연시 우체국 택배 마감과 송달 기준, 늦어질 때 확인할 것",
+    "targetQuery": "우체국 택배 연말 마감 송달 기준",
+    "category": "living",
+    "cluster": "delivery",
+    "tags": [
+      "우체국택배",
+      "연말택배",
+      "택배마감",
+      "송달기준",
+      "등기소포",
+      "방문접수",
+      "배달지연"
+    ],
+    "sources": [
+      {
+        "title": "우체국택배 잦은질문(배달소요일·연말연시 지연)",
+        "url": "https://parcel.epost.go.kr/parcel/use_guide/parcel_faq_q1a.jsp",
+        "publisher": "우정사업본부",
+        "type": "official"
+      },
+      {
+        "title": "우체국 이용시간(창구·방문접수 시간)",
+        "url": "https://kpic.koreapost.go.kr/kpost/subIndex/130.do",
+        "publisher": "우정사업본부",
+        "type": "official"
+      },
+      {
+        "title": "국내우편 송달기준(접수 다음날부터 4일 이내 등)",
+        "url": "https://postman.koreapost.go.kr/kpost/subIndex/231.do?pSiteIdx=125",
+        "publisher": "우정사업본부",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "slug": "jeonse-loan-interest-income-deduction-40-percent-4-million-guide",
+    "title": "연말정산 전세자금대출 이자 소득공제 40%·400만원 요건과 서류",
+    "targetQuery": "전세자금대출 이자 소득공제 40% 400만원",
+    "category": "living",
+    "cluster": "year-end-tax",
+    "tags": [
+      "전세자금대출",
+      "주택임차차입금",
+      "연말정산소득공제",
+      "원리금상환액",
+      "무주택세대주",
+      "연말정산서류"
+    ],
+    "sources": [
+      {
+        "title": "주택임차차입금 원리금 상환액 소득공제",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239021",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "특별소득공제(주택임차차입금 원리금 상환액)",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239033",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "주택임차차입금 자주묻는 Q&A(세대주·차입요건)",
+        "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11914&mi=1318",
+        "publisher": "국세청 상담센터",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "life-insurance-premium-tax-credit-1-million-12-percent-guide",
+    "title": "연말정산 보장성보험료 세액공제 12%·100만원 한도와 제외되는 보험",
+    "targetQuery": "보장성보험료 세액공제 12% 100만원",
+    "category": "living",
+    "cluster": "year-end-tax",
+    "tags": [
+      "보장성보험료",
+      "보험료세액공제",
+      "연말정산보험",
+      "저축성보험",
+      "장애인전용보험",
+      "보험료공제"
+    ],
+    "sources": [
+      {
+        "title": "연말정산 종합 안내(보험료 세액공제 한도·공제율)",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=2304",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "보험료세액공제 자주묻는 Q&A(계약자·피보험자 요건)",
+        "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11908&mi=1318",
+        "publisher": "국세청 상담센터",
+        "type": "government"
+      },
+      {
+        "title": "우체국보험 과세제도(보장성보험료 세액공제)",
+        "url": "https://www.epostlife.go.kr/ASTXDM0000.do",
+        "publisher": "우정사업본부 우체국보험",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "slug": "child-tax-credit-2026-25-55-95-birth-adoption-guide",
+    "title": "자녀세액공제 25만·55만·95만원 계산과 출산·입양 공제 30·50·70만원",
+    "targetQuery": "자녀세액공제 출산 입양 공제 계산",
+    "category": "living",
+    "cluster": "year-end-tax",
+    "tags": [
+      "자녀세액공제",
+      "출산입양공제",
+      "다자녀공제",
+      "연말정산자녀",
+      "기본공제자녀",
+      "손자녀공제"
+    ],
+    "sources": [
+      {
+        "title": "연말정산 종합 안내(자녀 세액공제·출산입양 공제)",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "자녀세액공제 자주묻는 Q&A(계산 사례)",
+        "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11904&mi=1318",
+        "publisher": "국세청 상담센터",
+        "type": "government"
+      },
+      {
+        "title": "소득세법 제59조의2(자녀세액공제) 조문",
+        "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005902&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+        "publisher": "국가법령정보센터",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "flight-delay-cancellation-compensation-10-20-30-percent-guide",
+    "title": "항공기 지연·결항 보상 기준: 1시간 10%부터 3시간 30%까지",
+    "targetQuery": "항공기 지연 결항 보상 기준",
+    "category": "travel",
+    "cluster": "travel-rights",
+    "tags": [
+      "항공기지연",
+      "결항보상",
+      "소비자분쟁해결기준",
+      "항공교통이용자보호기준",
+      "탑승거부",
+      "수하물지연"
+    ],
+    "sources": [
+      {
+        "title": "소비자분쟁해결기준(운수업·항공 국내여객 지연·운송불이행)",
+        "url": "https://www.ccn.go.kr/board2/board.ccn?boardCode=372&boardSeq=450&gMenuCode=5&gSiteCode=2&mode=view&nMenuCode=63&page=1&searchKey=title&searchValue=%EC%97%AC%ED%96%89",
+        "publisher": "공정거래위원회 소비자상담센터",
+        "type": "government"
+      },
+      {
+        "title": "항공교통이용자 보호기준(지연·결항 시 조치)",
+        "url": "https://law.go.kr/admRulLsInfoP.do?admRulId=53403&efYd=0",
+        "publisher": "국토교통부(국가법령정보센터)",
+        "type": "government"
+      },
+      {
+        "title": "국내선 항공기 출발 지연 피해구제 사례",
+        "url": "https://www.consumer.go.kr/user/ftc/consumer/dmgerlifcase/115/selectDmgeRlifCaseView.do?dmgeRlifCaseSn=3929",
+        "publisher": "한국소비자원(소비자24)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "korea-e-arrival-card-3-days-72-hours-submission-guide",
+    "title": "대한민국 전자입국신고서 도착 3일 전 제출과 72시간 유효 기준",
+    "targetQuery": "전자입국신고서 도착 3일 전 72시간",
+    "category": "travel",
+    "cluster": "travel-entry",
+    "tags": [
+      "전자입국신고서",
+      "e-ArrivalCard",
+      "입국신고",
+      "KETA",
+      "외국인입국",
+      "여행준비"
+    ],
+    "sources": [
+      {
+        "title": "e-Arrival Card Guide(제출 시점·유효기간·수정)",
+        "url": "https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do",
+        "publisher": "법무부 전자입국신고",
+        "type": "government"
+      },
+      {
+        "title": "대한민국 전자입국신고서 이용 대상자 안내",
+        "url": "https://www.110.go.kr/data/counselView.do?curPage=11&num=A01_691573&scCate1=&scCate2=&scIntt=&scText=&scType=",
+        "publisher": "정부민원안내콜센터 국민콜110",
+        "type": "government"
+      },
+      {
+        "title": "대한민국 전자입국신고(e-Arrival card) 시행",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148939945",
+        "publisher": "대한민국 정책브리핑(법무부)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "winter-car-warm-up-idling-fuel-economy-guide",
+    "title": "겨울철 자동차 예열 몇 분이 맞을까: 30초와 공회전 연비 손해",
+    "targetQuery": "겨울철 자동차 예열 공회전 연비",
+    "category": "travel",
+    "cluster": "winter-car-care",
+    "tags": [
+      "자동차예열",
+      "공회전",
+      "겨울연비",
+      "에코드라이브",
+      "연료절약",
+      "시동",
+      "성에제거"
+    ],
+    "sources": [
+      {
+        "title": "겨울철 자동차 예열, 얼마나 해야 할까요?",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148923209",
+        "publisher": "대한민국 정책브리핑(국토교통부)",
+        "type": "government"
+      },
+      {
+        "title": "자동차 공회전 금지(예열·공회전 상식)",
+        "url": "https://www.suwon.go.kr/sw-www/deptHome/dep_env/env_02/env_02_02/env_02_02_07.jsp",
+        "publisher": "수원시 기후에너지과",
+        "type": "government"
+      },
+      {
+        "title": "운전 습관만 바꿔도 기름값 17%나 절약한다",
+        "url": "https://www.korea.kr/news/reporterView.do?newsId=148731506",
+        "publisher": "대한민국 정책브리핑",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "air-conditioner-outdoor-unit-winter-freeze-power-off-guide",
+    "title": "겨울철 에어컨 실외기 동파 방지와 전원 차단·점검 순서",
+    "targetQuery": "에어컨 실외기 겨울 동파 방지 전원 차단",
+    "category": "home",
+    "cluster": "winter-home-appliances",
+    "tags": [
+      "에어컨실외기",
+      "실외기동파",
+      "에어컨전원차단",
+      "실외기청소",
+      "겨울가전",
+      "배수호스",
+      "실외기실"
+    ],
+    "sources": [
+      {
+        "title": "냉방기의 안전한 관리 방법(실외기 관리 수칙)",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148934449",
+        "publisher": "대한민국 정책브리핑",
+        "type": "government"
+      },
+      {
+        "title": "에어컨 화재 예방 안전수칙(실외기·콘센트 점검)",
+        "url": "https://www.mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000216&nttId=118852",
+        "publisher": "행정안전부",
+        "type": "government"
+      },
+      {
+        "title": "생활 속 전기 화재 예방 습관(에어컨·실외기 점검)",
+        "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148969914",
+        "publisher": "대한민국 정책브리핑(소방청)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "fine-dust-bad-day-ventilation-mask-indoor-management-guide",
+    "title": "초미세먼지 나쁨 때 환기·마스크·실내 청소 순서와 하루 3번 기준",
+    "targetQuery": "초미세먼지 나쁨 환기 마스크 실내",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "초미세먼지",
+      "미세먼지나쁨",
+      "환기방법",
+      "보건용마스크",
+      "공기청정기",
+      "물걸레청소",
+      "실내공기"
+    ],
+    "sources": [
+      {
+        "title": "생활 속 미세먼지 건강수칙 3가지",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148928399",
+        "publisher": "대한민국 정책브리핑(질병관리청)",
+        "type": "government"
+      },
+      {
+        "title": "고농도 미세먼지 7가지 시민행동요령",
+        "url": "https://cleanair.seoul.go.kr/information/pmTips",
+        "publisher": "서울특별시 대기환경정보",
+        "type": "government"
+      },
+      {
+        "title": "'KF' 마스크 한 장에 담긴 정부의 꼼꼼한 안전 약속과 올바른 활용법",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148960399",
+        "publisher": "대한민국 정책브리핑(식품의약품안전처)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "pet-winter-cold-weather-indoor-walk-care-guide",
+    "title": "반려동물 겨울철 실내 온·습도와 짧은 산책, 발바닥 관리 기준",
+    "targetQuery": "반려동물 겨울철 산책 발바닥 관리",
+    "category": "living",
+    "cluster": "winter-pets",
+    "tags": [
+      "반려동물겨울",
+      "강아지산책",
+      "고양이겨울",
+      "발바닥보습",
+      "제설제",
+      "노령반려동물",
+      "켄넬코프"
+    ],
+    "sources": [
+      {
+        "title": "찬 바람 속에서도 따뜻한 마음으로, 반려동물과 겨울 동행(보도자료)",
+        "url": "https://www.mafra.go.kr/home/5109/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MiUyRjU4MjM4NSUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+        "publisher": "농림축산식품부 동물복지정책과",
+        "type": "government"
+      },
+      {
+        "title": "반려동물과 함께 따뜻한 겨울나기(KTV 보도)",
+        "url": "https://www.ktv.go.kr/content/view?content_id=742699",
+        "publisher": "KTV 국민방송",
+        "type": "government"
+      },
+      {
+        "title": "찬 바람 속에서도 따뜻한 마음으로, 반려동물과 겨울 동행(정책브리핑 전재)",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790933",
+        "publisher": "대한민국 정책브리핑(농림축산식품부)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "electric-car-winter-range-drop-22-24-percent-charging-guide",
+    "title": "전기차 겨울철 주행거리 22~24% 감소, 히터 대신 열선 쓰는 이유",
+    "targetQuery": "전기차 겨울 주행거리 감소 히터 열선",
+    "category": "travel",
+    "cluster": "winter-car-care",
+    "tags": [
+      "전기차겨울",
+      "주행거리감소",
+      "배터리관리",
+      "열선시트",
+      "급속충전",
+      "예약공조",
+      "전비"
+    ],
+    "sources": [
+      {
+        "title": "전기차 실제 주행가능거리 시험평가(동·하절기 비교)",
+        "url": "https://www.kca.go.kr/webzine/board/view?div=kca_2501&linkId=775&menuId=MENU00307",
+        "publisher": "한국소비자원 소비자시대",
+        "type": "official"
+      },
+      {
+        "title": "전기자동차 안전 가이드·주행거리 향상법",
+        "url": "https://mediahub.seoul.go.kr/archives/2005327",
+        "publisher": "서울시 내 손안에 서울(한국교통안전공단 자료)",
+        "type": "government"
+      },
+      {
+        "title": "겨울철 전기차 실주행거리 단축(KTV 보도)",
+        "url": "https://www.ktv.go.kr/content/view?content_id=715412",
+        "publisher": "KTV 국민방송",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "national-pension-premium-rate-2027-10-percent-paycheck-guide",
+    "title": "2027년 국민연금 보험료율 10% 적용, 월급에서 얼마나 오르나",
+    "targetQuery": "국민연금 보험료율 2027년 10%",
+    "category": "living",
+    "cluster": "pension-2027",
+    "tags": [
+      "국민연금보험료율",
+      "2027국민연금",
+      "보험료인상",
+      "기준소득월액",
+      "소득대체율",
+      "직장가입자",
+      "지역가입자"
+    ],
+    "sources": [
+      {
+        "title": "노후를 위한 국민연금, 올해부터 더 두터워집니다!",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148959850",
+        "publisher": "대한민국 정책브리핑",
+        "type": "government"
+      },
+      {
+        "title": "7월부터 국민연금 상한액 인상…보험료율 9.5% 적용",
+        "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309173_1114.html",
+        "publisher": "복지로(보건복지부 자료 전재)",
+        "type": "government"
+      },
+      {
+        "title": "연금개혁으로 국민연금이 이렇게 달라집니다!",
+        "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148940822",
+        "publisher": "대한민국 정책브리핑(보건복지부)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "donation-tax-credit-2026-political-15-30-percent-guide",
+    "title": "연말정산 기부금 세액공제 15%·30%와 정치자금 10만원 전액 공제",
+    "targetQuery": "기부금 세액공제 정치자금 10만원",
+    "category": "living",
+    "cluster": "year-end-tax",
+    "tags": [
+      "기부금세액공제",
+      "정치자금기부금",
+      "고향사랑기부금",
+      "이월공제",
+      "기부금영수증",
+      "연말정산기부"
+    ],
+    "sources": [
+      {
+        "title": "기부금 세액공제 안내(공제율·이월공제·서류)",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "13월의 월급, 한 번 더 확인하여 혜택을 챙기세요(기부금 공제)",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1348133",
+        "publisher": "국세청 원천세과",
+        "type": "government"
+      },
+      {
+        "title": "연말정산 종합 안내(기부금 세액공제 한도·공제율)",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=2304",
+        "publisher": "국세청",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "heavy-snow-car-isolation-emergency-response-guide",
+    "title": "대설·한파 차량 고립 시 119 신고와 체온 유지 행동요령",
+    "targetQuery": "대설 한파 차량 고립 행동요령",
+    "category": "travel",
+    "cluster": "winter-disaster",
+    "tags": [
+      "대설행동요령",
+      "차량고립",
+      "한파행동요령",
+      "월동장비",
+      "스노체인",
+      "엔진히터",
+      "고립대피"
+    ],
+    "sources": [
+      {
+        "title": "대설·한파 국민행동요령",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148910856",
+        "publisher": "대한민국 정책브리핑(행정안전부)",
+        "type": "government"
+      },
+      {
+        "title": "한파 발생 시 상세 행동요령(차량 고립 시)",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148937121",
+        "publisher": "대한민국 정책브리핑(행정안전부)",
+        "type": "government"
+      },
+      {
+        "title": "대설·한파 상황별 행동요령(차량 고립·대설 주의보 기준)",
+        "url": "https://www.suwon.go.kr/sw-www/deptHome/dep_safe/safe_01/safe_01_03/safe_01_03_02/safe_01_03_02_05.jsp",
+        "publisher": "수원시 재난대응과",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "icloud-storage-full-cleanup-backup-delete-order-guide",
+    "title": "iCloud 저장공간 부족할 때 정리 순서: 백업·사진·메시지 지우기",
+    "targetQuery": "iCloud 저장공간 정리 백업 사진",
+    "category": "it",
+    "cluster": "icloud-storage",
+    "tags": [
+      "iCloud저장공간",
+      "iCloud정리",
+      "아이클라우드요금제",
+      "백업삭제",
+      "아이폰사진",
+      "저장공간최적화"
+    ],
+    "sources": [
+      {
+        "title": "Apple 기기에서 iCloud 저장 공간 관리하기",
+        "url": "https://support.apple.com/ko-kr/108922",
+        "publisher": "Apple 지원",
+        "type": "official"
+      },
+      {
+        "title": "iCloud 저장 공간 확인과 카테고리 이해",
+        "url": "https://support.apple.com/ko-kr/guide/icloud/mm039c13d410/icloud",
+        "publisher": "Apple 지원",
+        "type": "official"
+      },
+      {
+        "title": "iCloud+ 구입 또는 저장 공간 요금제 업그레이드",
+        "url": "https://support.apple.com/ko-kr/108349",
+        "publisher": "Apple 지원",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "slug": "year-end-cash-receipt-missed-deduction-check-guide",
+    "title": "연말정산 현금영수증 누락 확인과 발급수단 등록, 5년 이내 정정",
+    "targetQuery": "연말정산 현금영수증 누락 발급수단 등록",
+    "category": "living",
+    "cluster": "year-end-tax",
+    "tags": [
+      "현금영수증",
+      "연말정산소득공제",
+      "현금영수증조회",
+      "발급수단등록",
+      "홈택스",
+      "현금거래확인"
+    ],
+    "sources": [
+      {
+        "title": "현금영수증 사용내역 확인 방법(홈택스 조회 경로)",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1513",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "현금영수증 미발급 시 5년 이내 소득공제 방법",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1516",
+        "publisher": "국세청",
+        "type": "government"
+      },
+      {
+        "title": "홈택스에서 현금영수증 사용내역이 확인되지 않는 경우(발급수단 등록)",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=15559&nttSn=1521",
+        "publisher": "국세청",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "winter-sports-ski-snowboard-sled-safety-rules-guide",
+    "title": "스키·스노보드·눈썰매 안전수칙: 준비운동 15분과 헬멧 착용",
+    "targetQuery": "스키 스노보드 눈썰매 안전수칙",
+    "category": "travel",
+    "cluster": "winter-leisure",
+    "tags": [
+      "스키안전",
+      "스노보드",
+      "눈썰매",
+      "헬멧착용",
+      "준비운동",
+      "리프트안전",
+      "겨울스포츠"
+    ],
+    "sources": [
+      {
+        "title": "겨울철 학생 안전 행동요령(스키·썰매 안전)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148956228",
+        "publisher": "대한민국 정책브리핑(교육부)",
+        "type": "government"
+      },
+      {
+        "title": "'겨울스포츠' 안전하게 즐기려면?",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148909911",
+        "publisher": "대한민국 정책브리핑(행정안전부 자료)",
+        "type": "government"
+      },
+      {
+        "title": "겨울 스포츠 안전사고 발생에 주의하세요!(보도자료)",
+        "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=97479",
+        "publisher": "행정안전부·한국소비자원",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "gift-card-expiry-refund-90-95-percent-guide",
+    "title": "유효기간 지난 상품권 환불: 5만원 이하 90%, 초과 95% 기준",
+    "targetQuery": "상품권 유효기간 환불 90% 95%",
+    "category": "living",
+    "cluster": "consumer-refund",
+    "tags": [
+      "상품권환불",
+      "모바일상품권",
+      "유효기간",
+      "신유형상품권",
+      "소비자분쟁해결기준",
+      "기프티콘",
+      "청약철회"
+    ],
+    "sources": [
+      {
+        "title": "소비자분쟁해결기준(상품권 유효기간 경과·잔액 환급)",
+        "url": "https://www.ccn.go.kr/board2/board.ccn?boardCode=372&boardSeq=472&gMenuCode=5&gSiteCode=2&mode=view&nMenuCode=63&page=7",
+        "publisher": "공정거래위원회 소비자상담센터",
+        "type": "government"
+      },
+      {
+        "title": "소비자분쟁해결기준(신유형상품권 환불 비율 90%·95%·포인트 100%)",
+        "url": "https://www.ccn.go.kr/board2/board.ccn?boardCode=372&boardSeq=471&gMenuCode=5&gSiteCode=2&mode=view&nMenuCode=63&page=7",
+        "publisher": "공정거래위원회 소비자상담센터",
+        "type": "government"
+      },
+      {
+        "title": "유효기간 지난 모바일상품권, 최대 100%까지 환불받는다",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148949397",
+        "publisher": "대한민국 정책브리핑(공정거래위원회)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "winter-overseas-travel-infectious-disease-prevention-guide",
+    "title": "겨울 해외여행 감염병 예방: 출국 전 예방접종과 물·음식 주의",
+    "targetQuery": "겨울 해외여행 감염병 예방접종",
+    "category": "travel",
+    "cluster": "travel-health",
+    "tags": [
+      "해외여행감염병",
+      "예방접종",
+      "말라리아",
+      "여행자설사",
+      "황열",
+      "여행건강",
+      "1339"
+    ],
+    "sources": [
+      {
+        "title": "겨울 해외여행 전, 해외감염병 예방수칙 꼭 체크하세요!",
+        "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148923652",
+        "publisher": "대한민국 정책브리핑(질병관리청)",
+        "type": "government"
+      },
+      {
+        "title": "해외여행 전 주의사항과 예방접종 안내",
+        "url": "https://www.kdca.go.kr/KDCAtemp/5043/subview.do",
+        "publisher": "질병관리청",
+        "type": "government"
+      },
+      {
+        "title": "여행 단계별 수칙(여행 전 예방접종 상담)",
+        "url": "https://travelhealth.kdca.go.kr/travel/bbs/BD_selectBbs.do?q_bbsDocNo=20260905162252677&q_bbsSn=1029",
+        "publisher": "질병관리청 여행건강",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "gas-stove-overheat-shutoff-timer-cock-safety-guide",
+    "title": "가스레인지 과열방지장치와 타이머콕: 300℃ 차단 원리와 점검법",
+    "targetQuery": "가스레인지 과열방지장치 타이머콕",
+    "category": "home",
+    "cluster": "heating-safety",
+    "tags": [
+      "가스레인지안전",
+      "과열방지장치",
+      "타이머콕",
+      "가스누출점검",
+      "자동차단장치",
+      "가스사고예방"
+    ],
+    "sources": [
+      {
+        "title": "가스레인지 과열방지장치 센서캡 유통·판매 중지 권고(보도자료)",
+        "url": "https://www.kca.go.kr/home/sub.do?menukey=4002&mode=view&no=1002072110",
+        "publisher": "한국소비자원",
+        "type": "official"
+      },
+      {
+        "title": "가스레인지 과열방지장치 센서캡 관련 Q&A",
+        "url": "https://www.kca.go.kr/kca/sub.do?menukey=5293&mode=view&no=1002072336",
+        "publisher": "한국소비자원",
+        "type": "official"
+      },
+      {
+        "title": "가스 사고 예방 국민행동요령(사용 전·중·후 점검)",
+        "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=electircGasAccident&menuSn=4",
+        "publisher": "행정안전부 국민재난안전포털",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "icy-road-fall-prevention-walk-safety-guide",
+    "title": "빙판길 낙상 예방: 보폭 10~20% 줄이고 주머니에 손 넣지 않기",
+    "targetQuery": "빙판길 낙상 예방 보폭",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "빙판길",
+      "낙상예방",
+      "겨울보행",
+      "미끄럼방지신발",
+      "보폭",
+      "계단안전",
+      "한파"
+    ],
+    "sources": [
+      {
+        "title": "한파 발생 시 상세 행동요령(빙판길 낙상 예방)",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148937121",
+        "publisher": "대한민국 정책브리핑(행정안전부)",
+        "type": "government"
+      },
+      {
+        "title": "한파 대비 국민행동요령(빙판길 낙상사고 줄이는 요령)",
+        "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=coldWave",
+        "publisher": "행정안전부 국민재난안전포털",
+        "type": "government"
+      },
+      {
+        "title": "겨울철 학생 안전 행동요령(눈길·빙판길 보행)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148956228",
+        "publisher": "대한민국 정책브리핑(교육부)",
+        "type": "government"
+      }
+    ]
+  },
+  {
+    "slug": "cold-wave-vulnerable-neighbor-shelter-check-guide",
+    "title": "한파 취약계층 안부 확인과 한파 쉼터 이용, 이웃이 확인할 것",
+    "targetQuery": "한파 취약계층 안부 확인 한파 쉼터",
+    "category": "living",
+    "cluster": "winter-health",
+    "tags": [
+      "한파쉼터",
+      "독거노인",
+      "안부확인",
+      "취약계층",
+      "한파행동요령",
+      "복지위기",
+      "겨울건강"
+    ],
+    "sources": [
+      {
+        "title": "한파 발생 시 상세 행동요령(홀로 사는 어르신 안부 확인)",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148937121",
+        "publisher": "대한민국 정책브리핑(행정안전부)",
+        "type": "government"
+      },
+      {
+        "title": "한파 대비 국민행동요령(한랭질환 위험군·한파 쉼터)",
+        "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=coldWave",
+        "publisher": "행정안전부 국민재난안전포털",
+        "type": "government"
+      },
+      {
+        "title": "대설·한파 국민행동요령",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148910856",
+        "publisher": "대한민국 정책브리핑(행정안전부)",
+        "type": "government"
+      }
+    ]
   }
 ]
