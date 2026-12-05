@@ -1674,8 +1674,8 @@
   },
   {
     "slug": "influenza-vaccination-2026-2027-december-free-target-schedule-guide",
-    "title": "2026-2027절기 인플루엔자 무료 예방접종 대상과 12월 접종 일정",
-    "targetQuery": "인플루엔자 무료 예방접종 대상 12월 일정",
+    "title": "2026-2027절기 인플루엔자 무료 예방접종 대상과 접종 일정",
+    "targetQuery": "인플루엔자 무료 예방접종 대상 일정",
     "category": "living",
     "cluster": "winter-health",
     "tags": [
@@ -2215,8 +2215,8 @@
   },
   {
     "slug": "national-pension-premium-rate-2027-10-percent-paycheck-guide",
-    "title": "2027년 국민연금 보험료율 10% 적용, 월급에서 얼마나 오르나",
-    "targetQuery": "국민연금 보험료율 2027년 10%",
+    "title": "2027년 국민연금 보험료율 0.5%p 인상, 월급에서 얼마나 오르나",
+    "targetQuery": "국민연금 보험료율 2027년 인상",
     "category": "living",
     "cluster": "pension-2027",
     "tags": [
@@ -2392,7 +2392,7 @@
   },
   {
     "slug": "winter-sports-ski-snowboard-sled-safety-rules-guide",
-    "title": "스키·스노보드·눈썰매 안전수칙: 준비운동 15분과 헬멧 착용",
+    "title": "스키·스노보드·눈썰매 안전수칙: 헬멧 착용과 준비운동 순서",
     "targetQuery": "스키 스노보드 눈썰매 안전수칙",
     "category": "travel",
     "cluster": "winter-leisure",
