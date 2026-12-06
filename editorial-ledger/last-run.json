@@ -1,9 +1,10 @@
 {
   "date": "2026-12-06",
-  "published": [],
-  "remaining": 2,
-  "status": "held",
-  "newPost": null,
-  "reason": "검증할 새 질문 소진: 주제 목록 보충 필요",
-  "workflowStatus": "failure"
+  "published": [
+    "soundbar-december-coupang-sales-rank-pc-vs-tv-connection-guide",
+    "75-inch-tv-december-coupang-price-panel-guide"
+  ],
+  "remaining": 0,
+  "status": "daily-limit-reached",
+  "newPost": null
 }
