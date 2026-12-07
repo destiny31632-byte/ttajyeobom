@@ -40,6 +40,7 @@ const pageTitle = current > 1 ? `${title} (${current}페이지)` : title;
     <Breadcrumb items={crumbs} />
     <h1 class="section-title" style="font-size:1.75rem;margin-top:14px">{heading}</h1>
     {intro && <p style="color:var(--muted);max-width:720px;margin:0 0 24px">{intro}</p>}
+    <slot name="after-intro" />
     {posts.length > 0 ? <PostGrid posts={posts} /> : <p>아직 이 목록에 발행된 글이 없습니다.</p>}
     <Pagination current={current} last={last} hrefFor={pageHref} />
   </div>

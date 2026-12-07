@@ -2,10 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import { SITE } from '../../config/site';
-import { getTagCounts, tagUrl } from '../../lib/posts';
+import { getIndexableTagCounts, tagUrl } from '../../lib/posts';
 import { breadcrumbLd, graph } from '../../lib/seo';
 
-const tags = await getTagCounts();
+// 페이지가 있는 태그(2편 이상)만 모읍니다. 글 1편짜리 태그는 페이지가 없으므로 여기에도 넣지 않습니다.
+const tags = await getIndexableTagCounts();
 const crumbs = [
   { name: '홈', href: '/' },
   { name: '태그', href: '/tags/' },
@@ -14,7 +15,7 @@ const crumbs = [
 
 <BaseLayout
   title="태그 모음"
-  description={`${SITE.name}의 글에 붙은 태그 ${tags.length}개를 글 수가 많은 순서로 모았습니다.`}
+  description={`${SITE.name}의 글을 주제별로 모아 둔 태그 ${tags.length}개입니다. 태그를 누르면 관련 글을 한 번에 볼 수 있습니다.`}
   jsonLd={graph(breadcrumbLd(Astro.site!, crumbs))}
 >
   <div class="container page-section">

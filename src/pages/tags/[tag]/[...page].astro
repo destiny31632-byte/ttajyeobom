@@ -1,11 +1,13 @@
 ---
 import ListPage from '../../../components/ListPage.astro';
 import { SITE } from '../../../config/site';
-import { getPublishedPosts, getTagCounts, tagSlug, tagUrl, type Post } from '../../../lib/posts';
+import { getIndexableTagCounts, getPublishedPosts, tagSlug, tagUrl, type Post } from '../../../lib/posts';
 
+// 글 1편짜리 태그는 페이지를 만들지 않습니다 (얇은 페이지 양산 → 크롤링 예산 낭비).
+// 본문에서도 그런 태그는 링크하지 않으므로 이 URL들은 유입 경로가 없습니다.
 export async function getStaticPaths() {
   const all = await getPublishedPosts();
-  const tags = await getTagCounts();
+  const tags = await getIndexableTagCounts();
   const per = SITE.postsPerPage;
   return tags.flatMap(({ tag }) => {
     const posts = all.filter((p) => p.data.tags.includes(tag));
@@ -38,7 +40,7 @@ const base = tagUrl(tag);
   last={last}
   baseHref={base}
   pageHref={(n) => (n === 1 ? base : `${base}${n}/`)}
-  noindex={total < 2}
+  noindex={false}
   crumbs={[
     { name: '홈', href: '/' },
     { name: '태그', href: '/tags/' },

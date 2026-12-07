@@ -134,7 +134,6 @@ sources:
 
 <figure>
 <svg viewBox="0 0 720 300" role="img" aria-label="가습 방식별 3년 유지관리비 범위와 히터 할인액 비교 막대 차트" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>가습 방식별 3년 유지관리비(매년 겨울 6개월 사용)와 이마트 히터 할인액 25,000원 비교</title>
 <text x="0" y="16" font-size="14" font-weight="700" fill="#0f172a">3년 유지관리비(원): 초음파식 13,920원부터 복합식 567,870원까지</text>
 <line x1="200" y1="36" x2="200" y2="244" stroke="#cbd5e1" stroke-width="1"/>
 <line x1="286" y1="36" x2="286" y2="244" stroke="#e2e8f0" stroke-width="1"/>

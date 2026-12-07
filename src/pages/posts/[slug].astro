@@ -19,9 +19,11 @@ import { getOwnAffiliateRanking } from '../../lib/affiliate';
 import { formatDateKo, isoKst, ymdKst } from '../../lib/format';
 import {
   categoryUrl,
+  getLinkedTagSet,
   getPrevNext,
   getPublishedPosts,
   getRelatedPosts,
+  getTopicSiblings,
   lastModified,
   postUrl,
   readingTime,
@@ -54,6 +56,10 @@ const crumbs = [
 ];
 const ownRanking = getOwnAffiliateRanking(post.id);
 const related = await getRelatedPosts(post, 4);
+const linkedTags = await getLinkedTagSet();
+const relatedIds = new Set(related.map((p) => p.id));
+// 관련 글 4편과 겹치지 않는 같은 주제 글을 최대 6편 더 연결합니다 (주제 묶음을 촘촘하게).
+const siblings = (await getTopicSiblings(post, 10)).filter((x) => !relatedIds.has(x.post.id)).slice(0, 6);
 const { prev, next } = await getPrevNext(post);
 const latest = (await getPublishedPosts()).filter((p) => p.id !== post.id).slice(0, 5);
 const jsonLd = graph(
@@ -131,12 +137,25 @@ const jsonLd = graph(
         <ul class="tag-list" aria-label="태그" data-pagefind-ignore>
           {
             d.tags.map((t) => (
-              <li>
-                <a href={tagUrl(t)}>#{t}</a>
-              </li>
+              <li>{linkedTags.has(t) ? <a href={tagUrl(t)}>#{t}</a> : <span class="tag-plain">#{t}</span>}</li>
             ))
           }
         </ul>
+        {
+          siblings.length > 0 && (
+            <section class="topic-links" aria-labelledby="topic-links-title" data-pagefind-ignore>
+              <h2 id="topic-links-title">같은 주제로 함께 보는 글</h2>
+              <ul>
+                {siblings.map(({ post: sib, shared }) => (
+                  <li>
+                    <a href={postUrl(sib)}>{sib.data.title}</a>
+                    <span class="topic-links__why">#{shared.slice(0, 2).join(' #')}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
         <AuthorBox authorId={author.id} />
         <PrevNext prev={prev} next={next} />
         <CommentSection slug={post.id} title={d.title} />

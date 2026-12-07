@@ -166,7 +166,6 @@ author: editor
 
 <figure>
 <svg viewBox="0 0 720 320" role="img" aria-label="소형 식기세척기 6종 1회 소비전력량 비교 막대 차트" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>소형 식기세척기 6종 1회(세척+건조) 소비전력량, 2025년 한국소비자원 시험</title>
 <text x="0" y="16" font-size="15" font-weight="700" fill="#0f172a">1회 소비전력량(Wh): 431부터 808까지, 1.9배 차이</text>
 <text x="0" y="38" font-size="12" fill="#64748b">열풍건조 3종은 660Wh 이상, 송풍·자연건조 3종은 559Wh 이하</text>
 <line x1="190" y1="52" x2="190" y2="286" stroke="#cbd5e1" stroke-width="1"/>

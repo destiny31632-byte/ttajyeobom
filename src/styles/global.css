@@ -1183,6 +1183,50 @@ main {
   color: var(--primary);
 }
 
+/* 페이지가 없는(글 1편짜리) 태그는 링크 대신 글자로만 표시 */
+.tag-list .tag-plain {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* 같은 주제로 함께 보는 글 */
+.topic-links {
+  margin: 32px 0 0;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+}
+
+.topic-links h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.topic-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.topic-links li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: baseline;
+}
+
+.topic-links__why {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .author-box {
   display: flex;
   gap: 16px;

@@ -142,7 +142,6 @@ sources:
 
 <figure>
 <svg viewBox="0 0 720 470" role="img" aria-label="겨울 방한화 10종과 일반 운동화의 미끄럼저항 마찰계수 비교 막대 차트" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>겨울 방한화 10종 미끄럼저항 마찰계수, 2026년 소비자시민모임 시험</title>
 <text x="0" y="18" font-size="15" font-weight="700" fill="#0f172a">미끄럼저항 마찰계수: 0.09부터 0.18까지, 2배 차이</text>
 <text x="0" y="40" font-size="12" fill="#64748b">강철 바닥에 글리세롤을 부은 조건, 클수록 덜 미끄러짐</text>
 <line x1="190" y1="56" x2="190" y2="424" stroke="#cbd5e1" stroke-width="1"/>

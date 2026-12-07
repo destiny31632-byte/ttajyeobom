@@ -2,7 +2,7 @@
 import ListPage from '../../../components/ListPage.astro';
 import { SITE } from '../../../config/site';
 import { CATEGORIES, type Category } from '../../../config/taxonomy';
-import { getPublishedPosts, type Post } from '../../../lib/posts';
+import { getCategoryTopicTags, getPublishedPosts, tagUrl, type Post } from '../../../lib/posts';
 
 export async function getStaticPaths() {
   const all = await getPublishedPosts();
@@ -26,6 +26,8 @@ interface Props {
 }
 const { category, posts, current, last, total } = Astro.props;
 const base = `/category/${category.slug}/`;
+// 이 카테고리에서 실제로 여러 글이 함께 쓰이는 태그만 하단에 모아 둡니다 (주제 허브).
+const topicTags = current === 1 ? await getCategoryTopicTags(category.slug, 10) : [];
 ---
 
 <ListPage
@@ -44,4 +46,21 @@ const base = `/category/${category.slug}/`;
     { name: category.name, href: base },
     ...(current > 1 ? [{ name: `${current}페이지`, href: `${base}${current}/` }] : []),
   ]}
-/>
+>
+  {
+    topicTags.length > 0 && (
+      <section slot="after-intro" aria-labelledby="topic-tags-title" style="margin:0 0 28px">
+        <h2 id="topic-tags-title" style="font-size:1rem;margin:0 0 10px">이 카테고리의 주제 모음</h2>
+        <ul class="tag-list" style="margin:0">
+          {topicTags.map(({ tag, count }) => (
+            <li>
+              <a href={tagUrl(tag)}>
+                #{tag} ({count})
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</ListPage>

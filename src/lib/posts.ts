@@ -43,6 +43,53 @@ export async function getTagCounts(): Promise<{ tag: string; count: number }[]> 
     .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag, 'ko'));
 }
 
+/**
+ * 태그 페이지를 만들고 본문에서 링크할 최소 글 수.
+ * 글이 1개뿐인 태그는 페이지로 만들어도 내용이 없는 얇은 페이지가 되고
+ * 크롤러 예산만 잡아먹으므로 링크하지 않고 페이지도 만들지 않습니다.
+ */
+export const TAG_MIN_POSTS = 2;
+
+/** 실제로 페이지를 만들 태그 목록 (TAG_MIN_POSTS편 이상) */
+export async function getIndexableTagCounts(): Promise<{ tag: string; count: number }[]> {
+  return (await getTagCounts()).filter((t) => t.count >= TAG_MIN_POSTS);
+}
+
+/** 본문 태그가 링크할 수 있는지 (얇은 태그 페이지로 가는 링크를 막는 데 사용) */
+export async function getLinkedTagSet(): Promise<Set<string>> {
+  return new Set((await getIndexableTagCounts()).map((t) => t.tag));
+}
+
+/**
+ * 같은 주제(태그가 실제로 2편 이상에 붙은 경우)로 묶이는 글.
+ * cluster 값이 글마다 제각각이라 신뢰하기 어려워, 실제로 재사용되는 태그를 기준으로 연결합니다.
+ */
+export async function getTopicSiblings(post: Post, limit = 6): Promise<{ post: Post; shared: string[] }[]> {
+  const posts = await getPublishedPosts();
+  const linked = await getLinkedTagSet();
+  const tags = new Set(post.data.tags.filter((t) => linked.has(t)));
+  if (!tags.size) return [];
+  return posts
+    .filter((p) => p.id !== post.id)
+    .map((p) => ({ post: p, shared: p.data.tags.filter((t) => tags.has(t)) }))
+    .filter((x) => x.shared.length > 0)
+    .sort((a, b) => b.shared.length - a.shared.length || b.post.data.pubDate.valueOf() - a.post.data.pubDate.valueOf())
+    .slice(0, limit);
+}
+
+/** 카테고리 안에서 여러 글이 함께 쓰는 태그 (허브 링크용) */
+export async function getCategoryTopicTags(categorySlug: string, limit = 8): Promise<{ tag: string; count: number }[]> {
+  const posts = await getPublishedPosts();
+  const counts = new Map<string, number>();
+  for (const p of posts.filter((x) => x.data.category === categorySlug))
+    for (const t of p.data.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
+  return [...counts.entries()]
+    .filter(([, count]) => count >= 3)
+    .map(([tag, count]) => ({ tag, count }))
+    .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag, 'ko'))
+    .slice(0, limit);
+}
+
 /** 이전 글(더 오래된 글) / 다음 글(더 최신 글) */
 export async function getPrevNext(post: Post): Promise<{ prev?: Post; next?: Post }> {
   const posts = await getPublishedPosts();

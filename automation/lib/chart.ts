@@ -79,8 +79,10 @@ function wrap(body: string, spec: ChartSpec, width: number, height: number): str
     .map((l, i) => `${l}: ${spec.series.map((s) => `${spec.series.length > 1 ? s.name + ' ' : ''}${formatChartValue(s.values[i], spec.valueFormat, spec.unit)}`).join(', ')}`)
     .join(' / ');
   return (
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${Math.ceil(height)}" width="${width}" height="${Math.ceil(height)}" role="img" aria-labelledby="chart-title chart-desc" font-family="${FONT}">` +
-    `<title id="chart-title">${esc(spec.title)}</title><desc id="chart-desc">${esc(desc)}</desc>` +
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${Math.ceil(height)}" width="${width}" height="${Math.ceil(height)}" role="img" aria-label="${esc(spec.title)}" aria-describedby="chart-desc" font-family="${FONT}">` +
+    // SVG의 <title>은 HTML 문서의 <title>과 별개지만, 네이버 검사기는 문서에 <title>이 2개 이상이라고 진단한다.
+    // 접근성은 aria-label 로 유지하고 <title> 요소는 넣지 않는다.
+    `<desc id="chart-desc">${esc(desc)}</desc>` +
     `<rect width="100%" height="100%" fill="#ffffff"/>` +
     body +
     `</svg>\n`

@@ -253,8 +253,8 @@ export function fromStructure(post: ChartInput): PostChart | null {
   body += `<text x="24" y="${height - 14}" font-size="12" fill="#59636e">${esc('소제목을 그대로 옮긴 안내 도해 · 그래픽: 따져봄')}</text>`;
 
   const svg =
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-labelledby="flow-title flow-desc" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">` +
-    `<title id="flow-title">${esc(title)}</title>` +
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(title)}" aria-describedby="flow-desc" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">` +
+    // 문서 <title>과 겹치지 않도록 SVG 안에는 <title> 대신 aria-label 을 쓴다 (네이버 'title 2개 이상' 진단 방지).
     `<desc id="flow-desc">${esc(steps.map((s, i) => `${i + 1}단계 ${s}`).join(', '))}</desc>` +
     body +
     `</svg>\n`;

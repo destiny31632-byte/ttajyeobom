@@ -93,6 +93,7 @@ export function rehypeArticle(options = {}) {
     const links = [];
     const imageParagraphs = [];
     const images = [];
+    const svgs = [];
     const strayBold = [];
 
     const visit = (node, parent, index) => {
@@ -102,6 +103,7 @@ export function rehypeArticle(options = {}) {
         if (node.tagName === 'table' && parent) tables.push({ node, parent });
         if (node.tagName === 'a') links.push(node);
         if (node.tagName === 'img') images.push(node);
+        if (node.tagName === 'svg') svgs.push(node);
         if (node.tagName === 'p' && parent) {
           const meaningful = (node.children ?? []).filter((c) => !isWhitespaceText(c));
           if (meaningful.length === 1 && meaningful[0].type === 'element' && meaningful[0].tagName === 'img') {
@@ -191,6 +193,23 @@ export function rehypeArticle(options = {}) {
       const figure = el('figure', { className: ['figure'] }, [media]);
       if (captionChildren.length) figure.children.push(el('figcaption', {}, captionChildren));
       parent.children[idx] = figure;
+    }
+
+    // 3-3) SVG 안의 <title> 정리
+    //      SVG <title>은 접근성용이지만 문서 <title>과 별개로 세어져 네이버 검사기가
+    //      '<title> 요소가 2개 이상'으로 진단한다. 접근성은 aria-label 로 옮기고 <title>은 지운다.
+    for (const svg of svgs) {
+      const titleChild = (svg.children ?? []).find((c) => c.type === 'element' && c.tagName === 'title');
+      if (!titleChild) continue;
+      const label = textOf(titleChild).trim();
+      svg.children = svg.children.filter((c) => c !== titleChild);
+      const props = svg.properties ?? (svg.properties = {});
+      if (label && !props.ariaLabel && !props['aria-label']) {
+        props.ariaLabel = label;
+        props.role = props.role ?? 'img';
+        delete props.ariaLabelledby;
+        delete props['aria-labelledby'];
+      }
     }
 
     // 4) 본문 중간 광고 (광고 설정이 있을 때만)

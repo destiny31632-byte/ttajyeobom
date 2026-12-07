@@ -125,7 +125,6 @@ author: editor
 
 <figure>
 <svg viewBox="0 0 720 300" role="img" aria-label="김치냉장고 6종 월간소비전력량 비교 막대 차트" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>김치냉장고 6종 월간소비전력량(2023년 한국소비자원 시험)</title>
 <text x="0" y="16" font-size="15" font-weight="700" fill="#0f172a">월간소비전력량(kWh/월): 뚜껑형 8.5~9.4, 스탠드형 14.3~17.7</text>
 <text x="0" y="44" font-size="13" fill="#64748b">뚜껑형</text>
 <text x="0" y="176" font-size="13" fill="#64748b">스탠드형</text>

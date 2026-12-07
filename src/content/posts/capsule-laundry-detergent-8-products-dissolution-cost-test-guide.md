@@ -94,7 +94,6 @@ sources:
 
 <figure>
 <svg viewBox="0 0 720 320" role="img" aria-label="캡슐형 세탁세제 8종 1회 세탁비용 비교 막대 차트" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>캡슐형 세탁세제 8종 1회 세탁비용(1~2인 가구 4kg 기준, 2026년 한국소비자원 시험)</title>
 <text x="0" y="16" font-size="15" font-weight="700" fill="#0f172a">1회 세탁비용(4kg 기준, 원): 커클랜드 157원부터 스너글 950원까지</text>
 <line x1="210" y1="44" x2="210" y2="288" stroke="#cbd5e1" stroke-width="1"/>
 <line x1="315" y1="44" x2="315" y2="288" stroke="#e2e8f0" stroke-width="1"/>

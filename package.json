@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist && node scripts/build-manifest.mjs",
+    "build": "astro build && pagefind --site dist && node scripts/build-manifest.mjs && node scripts/build-redirects.mjs",
     "preview": "astro preview",
     "test": "vitest run",
     "check:dist": "node automation/cli/check-dist.ts",

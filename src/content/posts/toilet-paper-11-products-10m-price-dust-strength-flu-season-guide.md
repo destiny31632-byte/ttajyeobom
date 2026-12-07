@@ -150,7 +150,6 @@ sources:
 
 <figure>
 <svg viewBox="0 0 720 340" role="img" aria-label="화장지 11개 제품의 10m당 가격 비교 가로 막대 차트" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>화장지 11개 제품의 10m당 가격(한국소비자원 2026년 10월 발표, 2026년 6월 평균가 기준)</title>
 <text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">10m당 가격(원): 코지파우더 114.8원부터 클린케어 226.0원까지</text>
 <line x1="200" y1="32" x2="200" y2="296" stroke="#cbd5e1" stroke-width="1"/>
 <line x1="300" y1="32" x2="300" y2="296" stroke="#e2e8f0" stroke-width="1"/>
@@ -205,7 +204,6 @@ sources:
 
 <figure>
 <svg viewBox="0 0 720 220" role="img" aria-label="롤 길이와 팩당 롤 수로 계산한 팩 한 개의 총 길이 비교" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>팩 하나에 든 화장지 총 길이: 25m 곱하기 30롤은 750m, 40m 곱하기 30롤은 1,200m</title>
 <text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">팩 하나의 총 길이(m): 750m부터 1,200m까지</text>
 <line x1="180" y1="40" x2="180" y2="180" stroke="#cbd5e1" stroke-width="1"/>
 <line x1="280" y1="40" x2="280" y2="180" stroke="#e2e8f0" stroke-width="1"/>
@@ -249,7 +247,6 @@ sources:
 
 <figure>
 <svg viewBox="0 0 720 200" role="img" aria-label="화장지 물풀림성 30초 통과 비율 2022년 77퍼센트와 2026년 91퍼센트 비교" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif">
-<title>물풀림성 30초 시험에서 100퍼센트 풀린 제품 비율: 2022년 77퍼센트, 2026년 91퍼센트</title>
 <text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">30초 만에 100% 풀린 제품 비율(%)</text>
 <line x1="140" y1="36" x2="140" y2="160" stroke="#cbd5e1" stroke-width="1"/>
 <line x1="265" y1="36" x2="265" y2="160" stroke="#e2e8f0" stroke-width="1"/>
