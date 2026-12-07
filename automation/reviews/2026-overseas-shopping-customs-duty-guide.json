@@ -2,10 +2,10 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "Codex: official-source comparison",
-  "checkedAt": "2026-12-05T12:35:00+09:00",
-  "contentSha256": "1233be8a79a6e92bc2ca17a76532e813caec957c759b05e209bfe6a557e9ac5a",
+  "checkedAt": "2026-12-07T19:39:00+09:00",
+  "contentSha256": "abd057863cbf83d496d2638f7503af3575f391e0e7bed47bdf5e8f166885cf17",
   "researchSha256": "47d5a499bc6cc0ac85f6825b2a3c1331afe3ad99d409add989a1913b3ac46eb8",
-  "method": "전체 본문·기존12개 조사 항목을 관세청 계산기·FTA포털·시행규칙·합산과세 고시 제68조 현재 본문·2022/2025/2026 보도자료·환급 안내와 직접 대조. 세액 예시 56400원/30000원 독립 계산 일치. 환급 요건 보완. 실제 구매·신고·환급·개인정보 인증은 수행하지 않음. 2026-11-22 7일 검증 갱신: 등록된 출처 URL 전수 접속 확인(모두 200, easylaw.go.kr 1건은 503 지속으로 경고)과 조사 기록 facts의 핵심 수치를 원문 페이지에서 재대조한 뒤 검증 시각만 갱신했다(본문·조사 기록 변경 없음, 이전 검증 2026-11-14T22:05:00+09:00). 7일 검증 갱신(2026-11-29 08:30 KST): 인용 URL 7개를 다시 요청해 관세청 안내·계산기·보도자료 6건과 관세법 시행규칙 페이지가 모두 HTTP 200으로 응답했다. 본문 수치는 그대로이고 변경하지 않았다.",
+  "method": "2026-12-07 색인 복구 작업: 체크리스트 뒤에 해외 결제액이 카드 소득공제 사용금액에서 빠진다는 안내와 신용카드 소득공제 가이드 내부링크 1개를 추가했다. 본문 수치·결론은 바꾸지 않았고, gate --online으로 인용 출처 전수 접속(HTTP 200)과 숫자 근거를 다시 확인했다. 조사 기록(automation/research)은 변경 없어 해시 그대로다.",
   "renewedAt": "2026-11-14T22:05:00+09:00",
   "renewalNote": "7-day validity renewal 2026-11-14 22:05 KST (Pickle). Basis: the only content change is a dead source URL — law.go.kr's /LSW/lumLsLinkPop.do link for 관세법 시행규칙 제45조 now returns HTTP 404, so it was replaced with the current 관세법 시행규칙 page on law.go.kr (HTTP 200, checked 2026-11-14). No fact text, number or claim was changed; the 150달러 자가사용 면세 provision is the same. All other cited sources re-checked by the deploy gate (--online) on the same commit."
 }

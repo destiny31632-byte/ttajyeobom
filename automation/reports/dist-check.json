@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-06T23:36:49.409Z",
+  "checkedAt": "2026-12-07T10:43:06.497Z",
   "site": "https://ttajyeobom.com",
-  "pages": 1109,
+  "pages": 239,
   "indexable": 236,
   "failures": [],
   "warnings": [
@@ -1615,8 +1615,8 @@
   ],
   "sitemapUrls": 214,
   "stats": {
-    "maxHtmlKb": 102.5,
-    "avgHtmlKb": 17.8,
+    "maxHtmlKb": 92.2,
+    "avgHtmlKb": 44.4,
     "scriptsPerPage": 1
   },
   "external": []
