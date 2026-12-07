@@ -2,7 +2,9 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-02T08:15:00+09:00",
+  "checkedAt": "2026-12-08T08:05:13+09:00",
   "contentSha256": "fbb5df019e8f0c1a09b588d7c22beee1b4730f89069f3deb0a4e5d7e9bc5aea9",
-  "researchSha256": "cbcf012d85a06b40fe27efe4c29e1581c027870887b4a9c97ba3310dfd6a1770"
+  "researchSha256": "cbcf012d85a06b40fe27efe4c29e1581c027870887b4a9c97ba3310dfd6a1770",
+  "renewedAt": "2026-12-07T23:05:33Z",
+  "renewalNote": "7일 검증 갱신 2026-12-08 08:05 KST (피클 정기 발행 루틴, 12-08 아침 회차). 본문·조사 기록 해시가 승인본과 동일함을 확인했고 사실 문구·수치는 바꾸지 않았다. gate --online으로 인용 출처 URL을 다시 접속해 확인했다(미달 0개)."
 }

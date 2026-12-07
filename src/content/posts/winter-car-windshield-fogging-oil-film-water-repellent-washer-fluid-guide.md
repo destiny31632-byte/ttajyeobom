@@ -229,3 +229,7 @@ author: editor
 ### 와이퍼가 10초 동안 움직이지 않는데 고장인가?
 
 겨울에 블레이드가 얼어붙었거나 와셔액 없이 계속 작동한 경우라면 고장이 아닐 수 있다. 와이퍼 모터 내부의 과부하 차단 회로가 작동해 약 10초 동안 멈추는 보호 기능이다. 그래도 반복되면 블레이드를 녹이고 와셔액을 채운 뒤 다시 확인한다.
+
+## 겨울 차량 관리로 이어지는 글
+
+김서림의 뿌리가 히터 계통이면 [자동차 히터 찬바람 원인과 점검 순서](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/)를 먼저 본다. 성에와 서리 대비는 [앞유리 성에 방지 커버와 스프레이](/posts/winter-car-windshield-frost-prevention-cover-vs-spray-guide/)에, 타이어 공기압 경고등은 [TPMS 경고등과 휴대용 인플레이터](/posts/winter-car-tire-pressure-tpms-warning-light-portable-inflator-guide/)에 정리했다.

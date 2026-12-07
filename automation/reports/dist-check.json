@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-07T10:43:06.497Z",
+  "checkedAt": "2026-12-07T23:17:07.722Z",
   "site": "https://ttajyeobom.com",
-  "pages": 239,
-  "indexable": 236,
+  "pages": 240,
+  "indexable": 237,
   "failures": [],
   "warnings": [
     {
@@ -697,6 +697,7 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1007481635",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1007508701",
     "https://news.seoul.go.kr/env/archives/521331",
+    "https://news.seoul.go.kr/env/archives/570227",
     "https://news.seoul.go.kr/env/indoor-air",
     "https://newsfield.net/%ec%98%81%ec%9c%a0%ec%95%84-%eb%a6%bd%eb%b0%a4-7%ec%a2%85-%eb%aa%a8%eb%91%90-%ec%95%88%ec%a0%84%ec%a0%9c%ed%92%88-%ea%b0%84-%ea%b0%80%ea%b2%a9-%ec%b5%9c%eb%8c%80-4-5%eb%b0%b0-%ec%b0%a8/",
     "https://nosearch.com/contents/guide/living/lint_remover",
@@ -834,6 +835,8 @@
     "https://www.autoherald.co.kr/news/articleView.html?idxno=45776",
     "https://www.avsec365.or.kr/airsafety/commonPage.do?cntNo=1070",
     "https://www.boannews.com/news/articleView.html?idxno=92926",
+    "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html",
+    "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1310605_1114.html",
     "https://www.bosa.co.kr/news/articleView.html?idxno=2125162",
     "https://www.bosa.co.kr/news/articleView.html?idxno=2162273",
     "https://www.bsbukgu.go.kr/news/board/view.do?boardId=NEWS&categoryCode1=4&dataSid=415195&menuCd=DOM_000000704000000000&paging=ok&startPage=29",
@@ -848,6 +851,7 @@
     "https://www.cdc.gov/naegleria/media/pdfs/naegleria-ritual-ablution-factsheet.pdf",
     "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
     "https://www.celtic.co.kr/?act=info.prevent&ch=customer",
+    "https://www.changwon.go.kr/cwportal/gu/11099/11806/11849.web?amode=view&gcode=1417&idx=879247",
     "https://www.choice.com.au/home-and-living/laundry-and-cleaning/dryers/articles/dryer-ball-review",
     "https://www.ciss.go.kr/DATA/bbs/85/20220921050041856.pdf",
     "https://www.cleantopia.com/kr/customer/faqList.do?searchCondition=3",
@@ -1157,6 +1161,9 @@
     "https://www.energy-news.co.kr/news/articleView.html?idxno=85743",
     "https://www.energy.or.kr/front/board/View21.do?boardMngNo=21&boardNo=10000670",
     "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10024875",
+    "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10024988",
+    "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10025025",
+    "https://www.energyv.or.kr/info/support_info.do?tab=1",
     "https://www.epa.gov/sites/default/files/2014-08/documents/humidifier_factsheet.pdf",
     "https://www.etaxnews.com/news/articleView.html?idxno=10774",
     "https://www.etnews.com/20151105000095",
@@ -1541,6 +1548,7 @@
     "https://www.seoul.co.kr/news/economy/policy/2021/04/20/20210420019008",
     "https://www.seoul.co.kr/news/life/health-news/2024/01/23/20240123019002",
     "https://www.seoul.go.kr/news/news_report.do?nttNo=443846",
+    "https://www.seoulgas.co.kr/common/print/gasPaymentPrint?gaspayArea=01&gaspaySeq=0000000227",
     "https://www.seoulgas.co.kr/front/customer/infoBill",
     "https://www.seoulgas.co.kr/front/customer/infoGasPay",
     "https://www.seoulgas.co.kr/mobile/customer/infoGasPay",
@@ -1613,10 +1621,10 @@
     "https://zdnet.co.kr/view/?no=20150215140612",
     "https://zdnet.co.kr/view/?no=20201012164450"
   ],
-  "sitemapUrls": 214,
+  "sitemapUrls": 215,
   "stats": {
     "maxHtmlKb": 92.2,
-    "avgHtmlKb": 44.4,
+    "avgHtmlKb": 44.5,
     "scriptsPerPage": 1
   },
   "external": []

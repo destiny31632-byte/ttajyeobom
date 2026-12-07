@@ -2,9 +2,11 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-06T08:09:21+09:00",
-  "contentSha256": "4f39966725a1949a14ad75594cec0cca4b4c348bff74f707087cb3ea02842ee0",
+  "checkedAt": "2026-12-08T08:13:34+09:00",
+  "contentSha256": "12004692ed76d886d453b73047f6b02253d48b431273de6b0851b6a2f2342f62",
   "researchSha256": "e63d9b4e047d97c23d3a6a1e0169679529e0bae2c0bc5e3cb89c7f169ae246cb",
   "recheckedAt": "2026-11-29T12:30:00+09:00",
-  "recheck": "2026-11-29 출처 재접속: HTTP 200 확인, 자동 요청 차단(403) 외 404·410 없음"
+  "recheck": "2026-11-29 출처 재접속: HTTP 200 확인, 자동 요청 차단(403) 외 404·410 없음",
+  "renewedAt": "2026-12-07T23:13:34Z",
+  "renewalNote": "색인 복구 보강 2026-12-08 08:13 KST (피클 정기 발행 루틴, 12-08 아침 회차). 히터·성에·TPMS 글로 가는 내부링크 3개를 글 끝에 추가했다. 본문 수치·사실 문구는 바꾸지 않았고, gate --online으로 인용 출처를 다시 접속해 확인했다."
 }
