@@ -7,5 +7,6 @@
   "status": "held",
   "newPost": null,
   "topic": "energy-voucher-2026-winter-application-december-31-usage-guide",
-  "reason": "30일 이내 무료 프로젝트·결제 미연결 재확인 필요"
+  "reason": "30일 이내 무료 프로젝트·결제 미연결 재확인 필요",
+  "workflowStatus": "failure"
 }
