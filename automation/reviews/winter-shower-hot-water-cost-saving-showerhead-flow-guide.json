@@ -2,9 +2,9 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-06T08:09:21+09:00",
-  "contentSha256": "3144653816a0089a13e8cc7f2f0f9bcb0739b720c83b5c38f65ce34d59daabd3",
+  "checkedAt": "2026-12-09T08:15:00+09:00",
+  "contentSha256": "69606279055f662add10eed61917690d9483787612797f5b9212cb5cfbd64657",
   "researchSha256": "34b0c76c5dbf68ab8eeb07e27fd3f2551cbe2d1b6a9ea61f8df6e0efa8dbfef2",
-  "recheckedAt": "2026-11-29T12:30:00+09:00",
-  "recheck": "2026-11-29 출처 재접속: HTTP 200 확인, 자동 요청 차단(403) 외 404·410 없음"
+  "recheckedAt": "2026-12-08T23:16:48.712342Z",
+  "recheck": "제목·설명·검색어를 12월 검색 의도(샤워 가스비)에 맞춰 교체했다. 오늘 서울시 물가정보를 다시 열어 도시가스 주택용 소비자요금 22.5268원/MJ(2026.11.1 시행), 기본요금 1,250원/월, 동절기 구분을 재확인했고 출처 링크 접속도 통과했다."
 }

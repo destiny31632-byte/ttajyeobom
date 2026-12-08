@@ -2,9 +2,9 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-06T08:09:21+09:00",
-  "contentSha256": "aa009b6cd2de6b12ffa585bf99fa4336699dbea52f6e1b930352fe9181c3b8c7",
+  "checkedAt": "2026-12-09T08:15:00+09:00",
+  "contentSha256": "8157654304b8aea6646cddae19b564010b31c4cecefe8bae7167ababf98ddd7f",
   "researchSha256": "88209a50e61bbf907e5185f597d5ad75271b89b4a33724a790c6b28afe1993ff",
-  "recheckedAt": "2026-11-29T12:30:00+09:00",
-  "recheck": "2026-11-29 출처 재접속: HTTP 200 확인, 자동 요청 차단(403) 외 404·410 없음"
+  "recheckedAt": "2026-12-08T23:16:48.712342Z",
+  "recheck": "제목·설명·검색어를 12월 검색 의도(겨울 환기)에 맞춰 교체했다. 본문 수치는 2026-12-06 검증분 그대로이며, 오늘 게이트 온라인 검사로 출처 링크 접속을 다시 확인했다(건강보험 웹진·DOI 2건은 응답 없음·403, 기존 확인분 유지)."
 }
