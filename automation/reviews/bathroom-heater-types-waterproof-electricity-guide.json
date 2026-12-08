@@ -3,12 +3,17 @@
   "slug": "bathroom-heater-types-waterproof-electricity-guide",
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-06T19:54:38+09:00",
-  "contentSha256": "325c5dd26041b4d1e735acf839244ba6806177f201000c1b9056a8a4488afef7",
+  "checkedAt": "2026-12-08T12:40:00.600+09:00",
+  "contentSha256": "83b78e631b56105ff2a907dbd5d391f9625e3fb6308a60afedff9b957c02359e",
   "researchSha256": "9360edf70996b63f262484ab67358553950344205b8a9b7d5d2e87e46ba3d1b8",
   "method": "Reviewed full draft against the Ministry of the Interior and Safety press release on electric heating appliance fires (NFA national fire information system: 2,390 fires over five years, 344 casualties with 48 deaths, 994 fires in December-January equal to 42%, causes: carelessness 45%, electrical factors 31%, mechanical factors 19%), the NKAT/e-Nara standard page for KS C IEC 60529 (IP code, IEC 60529 identical), the Korea Electrical Safety Corporation safety guidance (residual current breaker test button monthly, wet hands ban, caution on using electrical products in bathrooms), the Ministry of Government Legislation easy-law page for the KEPCO residential low-voltage tariff (910/120.0, 1,600/214.6, 7,300/307.3 KRW, fund 2.7%) and the KEPCO bill calculator method page. Product consumption ratings come from the Shinil SEH-B1500WG listing (1,100-1,500W, waterproof, KC HU071837-23019A), a bathroom lamp heater spec (275W x 3 lamps = 825W), the Mill official product page (1,000W, IPX4 approved for bathrooms) and the Danawa explainer on radiant vs convection heating. The monthly incremental bill table (0.5h x 30 days, tariff bands 151.0/257.6/362.1 KRW per kWh including climate 9.0, fuel adjustment 5.0, VAT 10% and fund 2.7%) is reproduced in the research record calculations. Range notations in the draft (1100-1500W, 12-23kWh, 5-10%, 2018-2022) are additionally covered as concatenated tokens in the research values for the gate's range parser.",
-  "renewedAt": "2026-12-06T10:55:30Z",
-  "renewalNote": "7일 검증 갱신 2026-12-06 19:54 KST (피클 정기 발행 루틴, 저녁 회차). 본문·조사 기록 해시가 승인본과 동일함을 확인했고 사실 문구·수치는 바꾸지 않았다. gate --online으로 인용 출처 URL을 다시 접속해 확인했다(미달 0개).",
-  "recheckedAt": "2026-11-30T08:15:00+09:00",
-  "recheck": "2026-11-30 출처 재접속: 200 확인, 자동 요청 차단(403)과 응답 없음 외 404·410 없음"
+  "renewedAt": "2026-12-08T03:40:00Z",
+  "renewalNote": "7일 검증 갱신 2026-12-08 12:40 KST (피클 정기 발행 루틴, 점심 색인 복구 회차). 2026-12-08 점심 색인 복구: 제목을 \"욕실 히터 비교: 온풍기·골드램프·방수 컨벡터 전기세와 IPX\"로 줄이고, 설명에 전열기 화재 2,390건 근거를 넣어 다시 썼다. 도입부에 겨울철 벽면 결로·곰팡이 예방 가이드로 내부링크 1개를 추가했다. 본문 수치와 결론은 바꾸지 않았다. 재확인한 수치: 전열기 화재 2,390건, 사망 48명, 12~1월 42%.",
+  "recheckedAt": "2026-12-08T12:40:00.600+09:00",
+  "recheck": "2026-12-08 12:42 KST 재접근: korea.kr customizedNewsView 148923306(5년 전열기 화재 2,390건, 사망 48명), standard.go.kr KSCIEC60529(IP 코드) 200 확인. gate --online 미달 0개.",
+  "seoRecovery": {
+    "round": "2026-12-08 12:30 KST 점심 회차",
+    "changed": "title, description, targetQuery, internal links, updatedDate",
+    "reason": "GSC 미색인(발견됨·크롤링됨) 상태에서 실제 노출이 확인된 겨울 롱테일 글의 제목과 설명을 검색 의도에 맞춰 CTR을 올리기 위한 보강. 본문 사실·수치·결론 무변경."
+  }
 }

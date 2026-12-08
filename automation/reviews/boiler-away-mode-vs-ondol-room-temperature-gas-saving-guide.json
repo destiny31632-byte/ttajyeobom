@@ -3,12 +3,17 @@
   "slug": "boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide",
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-06T19:54:38+09:00",
-  "contentSha256": "ceca0d8d28d0bc2ce63fc5623c17afa5d7c324745fc7da0d805b6250621a05ca",
+  "checkedAt": "2026-12-08T12:40:00.600+09:00",
+  "contentSha256": "99529ba89e7cd0fdac8a82ca90eb62812b48a13a0fb14cef25ea50ec829eef33",
   "researchSha256": "6b43ccc9185ef9f95945a7136fc5bfff3207b6a4bdc300e7beba558f8407997c",
   "method": "Reviewed full draft against the Yonhap factcheck on winter heating (short outings: lower setpoint 1-2C; away mode for a week or longer; restart consumes the most energy; indoor vs ondol mode selection by insulation and drafts per Kyungdong Navien and Rinnai manuals; district heating 3-day away mode with power always on; 20C setpoint, 7% saving per 1C = 5,150 KRW/month; district heating share 81.8/15.2/3%; gas boiler CO accidents 2017-2021: 21 cases, 46 victims, flue disconnection 9 cases; pipe cleaning +5% efficiency, high-efficiency boiler -10%), the KEA min24 heating operation manual (away mode for well-insulated buildings, 55C or higher when controlling heating by hot-water temperature, frost-protection function needs power, exposed pipe insulation, 2-3 day valve rule) and the KEA efficiency-management knowhow page (full off then restart wastes energy, hot water 55->40C saves 9.4 Nm3 / 8,610 KRW per month, main valve part-close with room valves), the Gas News expert column (ondol 40-50C, 60-65C preheat for 1-2h, indoor 20-22C, hot water 36-42C, cold-wave advisory 15-17C, humidity 40-60%, poorly insulated homes lose heat even at 25-26C setpoint), and the MOLIT policy briefing on CO alarms (2020-08-05 products must ship with an alarm; new gas boiler installations require one). Manufacturer away-mode behaviors (Cuckoo 8C, Rinnai 10 min every 4 h) come from the Seoul Economic Daily. All numbers in the draft are covered by the research record; the Coupang partner link for the CO alarm was issued for the exact product page (6911591845). Range notations in the draft (6-8h, 1-2C, 40-50C, 0.5-1C, 20-22C, 60-65C, 15-17C, 36-42C, 40-60%, 3-4 years, 2017-2021) are additionally covered as concatenated tokens in the research values for the gate's range parser.",
-  "renewedAt": "2026-12-06T10:55:41Z",
-  "renewalNote": "7일 검증 갱신 2026-12-06 19:54 KST (피클 정기 발행 루틴, 저녁 회차). 본문·조사 기록 해시가 승인본과 동일함을 확인했고 사실 문구·수치는 바꾸지 않았다. gate --online으로 인용 출처 URL을 다시 접속해 확인했다(미달 0개).",
-  "recheckedAt": "2026-11-30T08:15:00+09:00",
-  "recheck": "2026-11-30 출처 재접속: 200 확인, 자동 요청 차단(403)과 응답 없음 외 404·410 없음"
+  "renewedAt": "2026-12-08T03:40:00Z",
+  "renewalNote": "7일 검증 갱신 2026-12-08 12:40 KST (피클 정기 발행 루틴, 점심 색인 복구 회차). 2026-12-08 점심 색인 복구: 제목을 \"보일러 외출모드 vs 실내온도 vs 온돌\" 검색 의도로 줄이고 메타 설명을 단기 외출 1~2도, 온수 55→40도 월 8,610원 수치 중심으로 다시 썼다. 도입부에 외출모드 대 끄기(686원 계산), 보일러 동파 에러코드 가이드로 내부링크 2개를 추가했다. 본문 수치와 결론은 바꾸지 않았다. 재확인한 수치: 온수온도 55→40도 절감 8,610원, 온돌 40~50도, 예열 60~65도, 온수 36~42도.",
+  "recheckedAt": "2026-12-08T12:40:00.600+09:00",
+  "recheck": "2026-12-08 12:40 KST 재접근: eep.energy.or.kr knowhow6(온수 55→40도, 월 8,610원), gasnews(온돌 40~50도, 예열 60~65도, 온수 36~42도) 200 확인. gate --online 미달 0개.",
+  "seoRecovery": {
+    "round": "2026-12-08 12:30 KST 점심 회차",
+    "changed": "title, description, targetQuery, internal links, updatedDate",
+    "reason": "GSC 미색인(발견됨·크롤링됨) 상태에서 실제 노출이 확인된 겨울 롱테일 글의 제목과 설명을 검색 의도에 맞춰 CTR을 올리기 위한 보강. 본문 사실·수치·결론 무변경."
+  }
 }

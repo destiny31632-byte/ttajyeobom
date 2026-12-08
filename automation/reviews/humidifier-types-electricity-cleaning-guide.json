@@ -2,12 +2,17 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-06T19:56:32+09:00",
-  "contentSha256": "16ab97fb85a34a09d6f64f72ad864ade7d5dee8acc86d4b50be4ece524a9f700",
+  "checkedAt": "2026-12-08T12:40:00.600+09:00",
+  "contentSha256": "567268ae8e6f4cd82d49f5585b3c3a661ede5afb3e86e1fc7a82603968327ed5",
   "researchSha256": "537ffb196e435ca1aa6655f14b9a9eef3b7685d623e1eaf46e9b1db564e31bc2",
   "method": "Reviewed full draft against official Korea Policy Briefing, Korea Energy Agency, and Korea Electric Power Corporation guidelines. Verified humidity 40-60%, temperature 18-20C, wattage ratings (15W, 30W, 150W, 300W), tiered electricity calculation formulas, cleaning schedules, and safety instructions. All facts match official documentation.",
-  "renewedAt": "2026-12-06T10:56:42Z",
-  "renewalNote": "7일 검증 갱신 2026-12-06 19:56 KST (피클 정기 발행 루틴, 저녁 회차). 본문·조사 기록 해시가 승인본과 동일함을 확인했고 사실 문구·수치는 바꾸지 않았다. gate --online으로 인용 출처 URL을 다시 접속해 확인했다(미달 0개).",
-  "recheckedAt": "2026-11-30T08:15:00+09:00",
-  "recheck": "2026-11-30 출처 재접속: 200 확인, 자동 요청 차단(403)과 응답 없음 외 404·410 없음"
+  "renewedAt": "2026-12-08T03:40:00Z",
+  "renewalNote": "7일 검증 갱신 2026-12-08 12:40 KST (피클 정기 발행 루틴, 점심 색인 복구 회차). 2026-12-08 점심 색인 복구: 45자 제목을 \"가습기 방식 비교: 가열식·초음파 전기세와 세척·소음 차이\"로 줄이고, 설명을 300W와 30W, 월 8,640원과 864원 계산 중심으로 다시 썼다. 초음파 백화와 가열식 화상 위험을 다룬 별도 팩트체크 글로 내부링크 1개를 추가해 두 글의 역할을 나눴다. 본문 수치와 결론은 바꾸지 않았다. 재확인한 수치: 가열식 300W 월 8,640원, 초음파 30W 월 864원, 누진 1단계 120원/kWh.",
+  "recheckedAt": "2026-12-08T12:40:00.600+09:00",
+  "recheck": "2026-12-08 12:42 KST 재접근: cyber.kepco.co.kr 주택용 전력 요금표(120.0, 214.6, 307.3원/kWh), korea.kr 148924892(슬도 40~60%) 200 확인. gate --online 미달 0개.",
+  "seoRecovery": {
+    "round": "2026-12-08 12:30 KST 점심 회차",
+    "changed": "title, description, targetQuery, internal links, updatedDate",
+    "reason": "GSC 미색인(발견됨·크롤링됨) 상태에서 실제 노출이 확인된 겨울 롱테일 글의 제목과 설명을 검색 의도에 맞춰 CTR을 올리기 위한 보강. 본문 사실·수치·결론 무변경."
+  }
 }
