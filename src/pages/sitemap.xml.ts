@@ -1,10 +1,10 @@
 import type { APIContext } from 'astro';
 import { CATEGORIES } from '../config/taxonomy';
-import { categoryUrl, getIndexableTagCounts, getPublishedPosts, lastModified, postUrl, tagUrl } from '../lib/posts';
+import { categoryUrl, getPublishedPosts, lastModified, postUrl } from '../lib/posts';
 import { STATIC_PAGES } from '../lib/static-pages';
 
 // 직접 만든 sitemap.xml: 발행 글은 실제 수정일(updatedDate)을 lastmod 로 사용합니다.
-// 글 1편짜리 태그 페이지처럼 얇은 페이지와 검색/404 페이지는 제외합니다.
+// 자동 태그 목록과 검색/404 페이지는 제외합니다.
 export async function GET(context: APIContext) {
   const site = context.site!;
   const posts = (await getPublishedPosts()).filter((p) => !p.data.draft);
@@ -19,10 +19,7 @@ export async function GET(context: APIContext) {
     const list = posts.filter((p) => p.data.category === c.slug);
     if (list.length) entries.push({ loc: abs(categoryUrl(c.slug)), lastmod: iso(lastModified(list[0])) });
   }
-  for (const { tag } of await getIndexableTagCounts()) {
-    const list = posts.filter((p) => p.data.tags.includes(tag));
-    entries.push({ loc: abs(tagUrl(tag)), lastmod: list.length ? iso(lastModified(list[0])) : undefined });
-  }
+  // 태그 목록은 탐색용으로 남기되, sitemap에는 글과 대표 섹션을 우선 제시합니다.
   for (const page of STATIC_PAGES) entries.push({ loc: abs(page.href), lastmod: page.updated });
   for (const p of posts) entries.push({ loc: abs(postUrl(p)), lastmod: iso(lastModified(p)) });
 

@@ -1,0 +1,76 @@
+---
+import { estimateElectricity } from '../lib/electricity-estimate.mjs';
+interface Props { guide: string; }
+const { guide } = Astro.props;
+const start = estimateElectricity(300)!;
+---
+<section class="bill-tool" aria-labelledby="bill-heading">
+  <span class="eyebrow">따져봄 계산기 · 2026년 4분기 기준</span>
+  <h2 id="bill-heading">우리 집 전기요금은?</h2>
+  <form id="bill-form">
+    <label for="bill-kwh">월 사용량 (kWh)</label>
+    <div class="input-line">
+      <input id="bill-kwh" name="kwh" type="number" min="1" max="1000" step="1" value="300" required />
+      <button type="submit">계산하기</button>
+    </div>
+    <div class="presets" aria-label="사용량 예시">
+      {[200,300,400,500].map((n) => <button type="button" data-kwh={n}>{n} kWh</button>)}
+    </div>
+  </form>
+  <div class="result" aria-live="polite">
+    <span id="bill-label">300 kWh 예상 청구액</span>
+    <strong id="bill-total">{start.total.toLocaleString('ko-KR')}원</strong>
+  </div>
+  <details>
+    <summary>요금 항목별로 보기</summary>
+    <dl id="bill-details">
+      {Object.entries({basic:'기본요금',energy:'전력량요금',climate:'기후환경요금',fuel:'연료비조정요금',vat:'부가가치세',fund:'전력산업기반기금'}).map(([key,label]) => (
+        <div><dt>{label}</dt><dd data-field={key}>{start[key as keyof typeof start].toLocaleString('ko-KR')}원</dd></div>
+      ))}
+    </dl>
+  </details>
+  <p class="note">주택용 저압·비하계 기준. 할인·TV 수신료·아파트 고압 계약은 반영하지 않습니다.</p>
+  <a href={guide}>한전 요금표와 계산 근거 보기 →</a>
+</section>
+<script>
+  import { estimateElectricity } from '../lib/electricity-estimate.mjs';
+  const form = document.querySelector('#bill-form');
+  const input = document.querySelector<HTMLInputElement>('#bill-kwh');
+  const show = () => {
+    if (!input) return;
+    const usage = input.valueAsNumber;
+    const bill = estimateElectricity(usage);
+    if (!bill) return;
+    document.querySelector('#bill-label')!.textContent = `${usage.toLocaleString('ko-KR')} kWh 예상 청구액`;
+    document.querySelector('#bill-total')!.textContent = `${bill.total.toLocaleString('ko-KR')}원`;
+    for (const item of document.querySelectorAll<HTMLElement>('#bill-details [data-field]')) {
+      const amount = bill[item.dataset.field as keyof typeof bill];
+      item.textContent = `${amount.toLocaleString('ko-KR')}원`;
+    }
+  };
+  form?.addEventListener('submit', (event) => { event.preventDefault(); show(); });
+  form?.querySelectorAll<HTMLButtonElement>('[data-kwh]').forEach((button) =>
+    button.addEventListener('click', () => { if (input) input.value = button.dataset.kwh ?? ''; show(); })
+  );
+</script>
+<style>
+  .bill-tool {background:#fff;color:#12352f;border:1px solid #c6e1d9;border-radius:1.3rem;padding:clamp(1rem,4vw,1.65rem);box-shadow:0 16px 36px #0b5c4512}
+  .eyebrow {font-size:.81rem; font-weight:700;color:#106653}
+  h2 {margin:.35rem 0 .8rem;font-size:clamp(1.3rem,4vw,1.8rem);letter-spacing:-.04em}
+  label {display:block;font-size:.85rem;margin-bottom:.35rem;font-weight:700}
+  .input-line {display:flex;gap:.45rem}
+  input {min-width:0;width:100%;font:inherit;border:1px solid #82afa3;border-radius:.55rem;background:white;color:#12352f;padding:.55rem .65rem}
+  button {font:inherit;cursor:pointer;border:1px solid #a0c9be;border-radius:.55rem;min-height:44px;padding:.32rem .6rem;white-space:nowrap}
+  button[type="submit"] {background:#075748;border-color:#075748;color:white;font-weight:700}
+  .presets {display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 .8rem}
+  .presets button {background:#eff8f4;color:#12352f;font-size:.81rem}
+  .result {display:grid;gap:.1rem;background:#e8f6ee;padding:.75rem .9rem;border-radius:.72rem}
+  .result span {font-size:.82rem}
+  strong {font-variant-numeric:tabular-nums;font-size:clamp(1.7rem,5vw,2.45rem);letter-spacing:-.04em}
+  details {font-size:.86rem;margin-top:.6rem}
+  summary {cursor:pointer}
+  dl div {display:flex;justify-content:space-between;gap:1rem}
+  dd {margin:0}
+  .note {font-size:.78rem;margin:.6rem 0;color:#365951}
+  a {font-size:.84rem;color:#075748;text-underline-offset:.19em}
+</style>

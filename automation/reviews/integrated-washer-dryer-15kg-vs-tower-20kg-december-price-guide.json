@@ -3,7 +3,8 @@
   "factsVerified": true,
   "reviewer": "따져봄 에디터",
   "checkedAt": "2026-12-05T12:35:00+09:00",
-  "contentSha256": "bbe4c87d4f81fe0ec0ad31009708e340d69eea92b35274e21be266dfd3ec901a",
-  "researchSha256": "f1eb265abe4800bfc2f05587bcdf2924a42ab3133ae1dd68b58b112cbc0e50b1",
-  "publishedFromSha256": "b91b2514cbb20fc6ec1ec84c066e7bfd614118289e6757f4c50d4c16842106bb"
+  "contentSha256": "618aee523b74c804e95b1466aab1363ea764ec84c96fcb55cdc1afabdefa3fa1",
+  "researchSha256": "0e54ecd2cc8ef28cf96c1334f096559948a9bed79569a9a8f68c29ca19c8fca2",
+  "publishedFromSha256": "b91b2514cbb20fc6ec1ec84c066e7bfd614118289e6757f4c50d4c16842106bb",
+  "correctionNote": "한국소비자원 공식 시험의 모델 WD25DB8995BB·FH25EAE를 판매 모델 WD90H25BHY·FH25VA와 분리하고, 모델이 다른 회수 기간 및 총비용 주장을 삭제했다."
 }

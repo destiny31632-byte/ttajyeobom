@@ -1,11 +1,11 @@
 {
   "approved": true,
   "factsVerified": true,
-  "reviewer": "피클 자동화(정기 발행 루틴)",
+  "reviewer": "피클 자동화(정기 발행 루틴); ChatGPT dot(변경분 검증)",
   "checkedAt": "2026-12-06T12:50:00+09:00",
-  "contentSha256": "9f240aed07d4efed4d708d5a61366b5420935a2bf613cf9ebb5b4eedc1f4c881",
-  "researchSha256": "e3670526f0924110647b572411b01168be941c36d29ee4d93dcdb0b85b75cf76",
+  "contentSha256": "76130cc5db9a1ffb4d1d4e33e61bd4460d690566efa7c0da16975d72e42e1976",
+  "researchSha256": "2de1c2dfe2912474378fb2b03f6172ec3abe905bcce6dbef79b26eede3051177",
   "method": "쿠팡 판매량순 화면(2026-12-06 12:36) 36개 판매가·상품평을 직접 읽어 표로 옮겼고, TCL·삼성·LG 제조사 공식 사양의 채널·소비전력·폭 수치를 대조했다. 한국전력 요금표(2026년 4분기)로 전기요금을 계산하고 HDMI 라이선싱 eARC 설명으로 ARC와 eARC 차이를 확인했다. 쿠팡 화면은 시간이 지나면 순위와 가격이 바뀌므로 7일 뒤 재확인이 필요하다.",
-  "recheckedAt": "2026-12-06T12:50:00+09:00",
-  "recheck": "발행 시점 최초 검증"
+  "recheckedAt": "2026-12-08T19:15:13+09:00",
+  "recheck": "판매량순 표본과 별도 특가를 분리하고, 삼성전자와 Dolby 공식 문서로 ARC·CEC 및 애트모스 호환 조건을 추가 확인했다."
 }

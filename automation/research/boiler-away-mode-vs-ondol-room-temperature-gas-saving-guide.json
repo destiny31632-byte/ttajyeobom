@@ -176,6 +176,13 @@
       "sourceUrl": "https://k-gascashback.or.kr/ko/guide/",
       "evidence": "도시가스 절약 가이드 실내 적정 온도·보온용품 항목",
       "asOf": "2026-10-29"
+    },
+    {
+      "claim": "개별 가스보일러 외출모드 판단 시 모델별 동파 조건 확인",
+      "value": "이틀은 일부 제품 기사 예시; 일주일은 별도 팩트체크 인용",
+      "sourceUrl": "https://www.asiae.co.kr/article/2023012609261662806",
+      "evidence": "서로 다른 적용 사례로 일반화 금지; 제시된 온수 절감 계산은 조건부 예시",
+      "asOf": "2026-12-08"
     }
   ],
   "calculations": [

@@ -61,6 +61,7 @@ export function checkDist(siteUrl: string): DistReport {
   const indexablePages = new Set<string>();
   const noindexPages = new Set<string>();
   const anchorCache = new Map<string, Set<string>>();
+  let homepageAdAccount = '';
   let totalKb = 0;
   let maxKb = 0;
   let scriptCount = 0;
@@ -81,6 +82,7 @@ export function checkDist(siteUrl: string): DistReport {
     maxKb = Math.max(maxKb, kb);
     if (kb > 250) warn(url, `HTML 크기 ${kb.toFixed(0)}KB (250KB 초과)`);
     const { document } = parseHTML(html);
+    if (url === '/') homepageAdAccount = document.querySelector('meta[name="google-adsense-account"]')?.getAttribute('content') ?? '';
     const robots = document.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '';
     const noindex = /noindex/i.test(robots) || url === '/404.html';
     (noindex ? noindexPages : indexablePages).add(url);
@@ -197,6 +199,19 @@ export function checkDist(siteUrl: string): DistReport {
     }
     for (const p of indexablePages) {
       if (/^\/posts\/(?!page\/)[^/]+\/$/.test(p) && !inSitemap.has(decodeURI(p))) fail('/sitemap.xml', `발행 글 누락: ${p}`);
+    }
+  }
+
+  // Match the publisher declaration to the metadata in the actual production HTML.
+  if (homepageAdAccount) {
+    const file = path.join(DIST_DIR, 'ads.txt');
+    const pub = homepageAdAccount.replace(/^ca-/, '');
+    if (!fs.existsSync(file)) fail('/ads.txt', '공개 ads.txt 파일 없음');
+    else {
+      const expectedLine = ['google.com', pub, 'DIRECT', 'f08c47fec0942fa0'].join(',');
+      const content = fs.readFileSync(file, 'utf8');
+      const match = content.split(/\r?\n/).some((line) => line.split(',').map((part) => part.trim()).join(',') === expectedLine);
+      if (!match) fail('/ads.txt', '홈 AdSense 계정과 일치하는 Google DIRECT 항목 없음');
     }
   }
 

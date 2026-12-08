@@ -2,7 +2,8 @@
 export const STATIC_PAGES = [
   { href: '/about/', title: '블로그 소개', updated: '2026-10-10' },
   { href: '/author/editor/', title: '작성자 소개', updated: '2026-10-10' },
-  { href: '/editorial-policy/', title: '편집 원칙·작성 방식', updated: '2026-10-10' },
+  { href: '/editorial-policy/', title: '편집 원칙·작성 방식', updated: '2026-12-08' },
+  { href: '/guides/home-energy/', title: '겨울 생활비 가이드', updated: '2026-12-08' },
   { href: '/contact/', title: '문의', updated: '2026-10-01' },
   { href: '/privacy/', title: '개인정보처리방침', updated: '2026-10-01' },
   { href: '/terms/', title: '이용약관', updated: '2026-10-01' },

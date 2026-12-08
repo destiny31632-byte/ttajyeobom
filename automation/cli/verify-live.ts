@@ -24,7 +24,9 @@ const actual = await waitForBuild(async () => {
 }, local?.buildId, process.argv.includes('--wait'));
 const expected = local ?? actual;
 const posts = loadPosts({ includeDrafts: false });
-for (const route of ['/', '/contact/', '/privacy/', '/search/', '/sitemap.xml', '/rss.xml', ...posts.map((p) => `/posts/${p.slug}/`)]) {
+// Older live manifests did not contain ads.txt; new deploys validate the exact public asset.
+const adFiles = expected.pages['/ads.txt'] ? ['/ads.txt'] : [];
+for (const route of ['/', '/contact/', '/privacy/', '/search/', '/sitemap.xml', '/rss.xml', ...adFiles, ...posts.map((p) => `/posts/${p.slug}/`)]) {
   let digest = '';
   let body = '';
   for (let attempt = 0; attempt < 6; attempt++) {
@@ -37,6 +39,9 @@ for (const route of ['/', '/contact/', '/privacy/', '/search/', '/sitemap.xml', 
     });
     if (!res.ok) throw new Error(`라이브 확인 실패 ${res.status}: ${route}`);
     if (res.headers.get('x-content-type-options') !== 'nosniff') throw new Error(`보안 헤더 누락: ${route}`);
+    if (route === '/ads.txt' && (res.status !== 200 || !/^text\/plain(?:;|$)/i.test(res.headers.get('content-type') ?? ''))) {
+      throw new Error('공개 ads.txt는 HTTP 200과 text/plain으로 제공되어야 합니다.');
+    }
     body = await res.text();
     digest = crypto.createHash('sha256').update(body).digest('hex');
     if (digest === expected.pages[route]) break;

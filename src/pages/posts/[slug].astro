@@ -1,6 +1,8 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomeBillCalculator from '../../components/HomeBillCalculator.astro';
+import HeaterCostCalculator from '../../components/HeaterCostCalculator.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import SourceList from '../../components/SourceList.astro';
@@ -119,6 +121,14 @@ const jsonLd = graph(
           )
         }
 
+        {post.id === '2026-household-electricity-bill-calculation-guide' && !d.draft && (
+          <div class="bill-calculator-entry" data-pagefind-ignore>
+            <HomeBillCalculator guide="#bill-calculation-sources" />
+          </div>
+        )}
+
+        {post.id === 'winter-electric-heater-fan-ptc-electricity-bill-safety-guide' && !d.draft && <HeaterCostCalculator />}
+
         <PostChart post={{ id: post.id, title: d.title, body: post.body ?? '' }} />
 
         <TableOfContents headings={headings} variant="inline" />
@@ -131,6 +141,7 @@ const jsonLd = graph(
         {ownRanking && <AffiliateBox slug={post.id} />}
 
         <div data-pagefind-ignore><ArticleBottomAd /></div>
+        {post.id === '2026-household-electricity-bill-calculation-guide' && <span id="bill-calculation-sources"></span>}
         <SourceList sources={d.sources} images={d.images} />
         <Disclosure method={d.generation.method} />
 
@@ -186,3 +197,7 @@ const jsonLd = graph(
   </div>
 </BaseLayout>
 
+
+<style>
+  .bill-calculator-entry {margin:1.4rem 0 1.75rem;max-width:38rem}
+</style>

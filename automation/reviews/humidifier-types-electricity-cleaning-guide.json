@@ -1,18 +1,11 @@
 {
   "approved": true,
   "factsVerified": true,
-  "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-08T12:40:00.600+09:00",
-  "contentSha256": "567268ae8e6f4cd82d49f5585b3c3a661ede5afb3e86e1fc7a82603968327ed5",
-  "researchSha256": "537ffb196e435ca1aa6655f14b9a9eef3b7685d623e1eaf46e9b1db564e31bc2",
-  "method": "Reviewed full draft against official Korea Policy Briefing, Korea Energy Agency, and Korea Electric Power Corporation guidelines. Verified humidity 40-60%, temperature 18-20C, wattage ratings (15W, 30W, 150W, 300W), tiered electricity calculation formulas, cleaning schedules, and safety instructions. All facts match official documentation.",
-  "renewedAt": "2026-12-08T03:40:00Z",
-  "renewalNote": "7일 검증 갱신 2026-12-08 12:40 KST (피클 정기 발행 루틴, 점심 색인 복구 회차). 2026-12-08 점심 색인 복구: 45자 제목을 \"가습기 방식 비교: 가열식·초음파 전기세와 세척·소음 차이\"로 줄이고, 설명을 300W와 30W, 월 8,640원과 864원 계산 중심으로 다시 썼다. 초음파 백화와 가열식 화상 위험을 다룬 별도 팩트체크 글로 내부링크 1개를 추가해 두 글의 역할을 나눴다. 본문 수치와 결론은 바꾸지 않았다. 재확인한 수치: 가열식 300W 월 8,640원, 초음파 30W 월 864원, 누진 1단계 120원/kWh.",
-  "recheckedAt": "2026-12-08T12:40:00.600+09:00",
-  "recheck": "2026-12-08 12:42 KST 재접근: cyber.kepco.co.kr 주택용 전력 요금표(120.0, 214.6, 307.3원/kWh), korea.kr 148924892(슬도 40~60%) 200 확인. gate --online 미달 0개.",
-  "seoRecovery": {
-    "round": "2026-12-08 12:30 KST 점심 회차",
-    "changed": "title, description, targetQuery, internal links, updatedDate",
-    "reason": "GSC 미색인(발견됨·크롤링됨) 상태에서 실제 노출이 확인된 겨울 롱테일 글의 제목과 설명을 검색 의도에 맞춰 CTR을 올리기 위한 보강. 본문 사실·수치·결론 무변경."
-  }
+  "reviewer": "따져봄 편집 보완 (Dot)",
+  "checkedAt": "2026-12-08T10:19:31+00:00",
+  "contentSha256": "af48a877f1c26b902b44333c59a0e36064ea302d0441e3692cab9814f6c6befe",
+  "researchSha256": "8a9a0b57b1d716ca545672781eb60d956662ceceea8b9dd146d23391b0014ece",
+  "method": "한전 주택용 저압 요금 구간 및 월 전력량 계산식 대조, EPA 가정용 가습기 관리 권고로 세척 문단 교체. 모든 유형의 실측치가 아님을 표시.",
+  "recheckedAt": "2026-12-08T10:19:31+00:00",
+  "recheck": "한전 주택용 저압 요금 구간 및 월 전력량 계산식 대조, EPA 가정용 가습기 관리 권고로 세척 문단 교체. 모든 유형의 실측치가 아님을 표시. 추가 본문은 모델별 설명서 및 동일 조건 비교에 집중했으며 제품별 새 효능을 주장하지 않음."
 }

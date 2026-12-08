@@ -6,7 +6,7 @@ function walk(dir) {
   for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
     const file = path.join(dir, item.name);
     if (item.isDirectory()) walk(file);
-    else if (item.name.endsWith('.html') || ['rss.xml', 'sitemap.xml'].includes(item.name)) {
+    else if (item.name.endsWith('.html') || ['rss.xml', 'sitemap.xml', 'ads.txt'].includes(item.name)) {
       const relative = path.relative('dist', file).replaceAll('\\', '/');
       const route = '/' + relative.replace(/index\.html$/, '');
       pages[route] = crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');

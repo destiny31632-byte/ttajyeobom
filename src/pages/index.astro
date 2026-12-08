@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PostGrid from '../components/PostGrid.astro';
 import { SITE } from '../config/site';
 import { CATEGORIES } from '../config/taxonomy';
-import { readBillPreview } from '../lib/bill-preview';
+import HomeBillCalculator from '../components/HomeBillCalculator.astro';
 import { categoryUrl, getPopularPosts, getPublishedPosts, postUrl } from '../lib/posts';
 import { graph, organizationLd, websiteLd } from '../lib/seo';
 
@@ -13,20 +13,24 @@ const { posts: popular, basis } = await getPopularPosts(5);
 const byCategory = CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.slug) }));
 const site = Astro.site!;
 
-// 첫 화면 미리보기: 전기요금 글의 계산표를 그대로 읽어 옴 (글이 없거나 표가 바뀌어 못 읽으면 숨김)
 const billPost = posts.find((p) => p.id === '2026-household-electricity-bill-calculation-guide');
-const bill = billPost ? readBillPreview(billPost.body ?? '') : null;
-const billMax = bill ? Math.max(...bill.rows.map((r) => r.amount)) : 0;
-const billJump = bill ? Math.max(...bill.rows.map((r) => r.delta ?? 0)) : 0;
-const won = (n: number) => n.toLocaleString('ko-KR');
+const paths = [
+  { number: '01', title: '난방비가 걱정된다면', text: '보일러를 끌지, 외출 모드를 쓸지 집을 비우는 시간부터 따져봐요.', id: 'boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide' },
+  { number: '02', title: '온풍기를 사기 전이라면', text: '난방 방식과 소비전력을 비교하고, 얼마나 자주 켤지에 맞춰 골라요.', id: 'winter-electric-heater-fan-ptc-electricity-bill-safety-guide' },
+  { number: '03', title: '고지서가 평소보다 높다면', text: '누진 구간, 기본요금, 부가세를 나눠서 어디에서 달라졌는지 확인해요.', id: '2026-household-electricity-bill-calculation-guide' },
+].flatMap((item) => {
+  const post = posts.find((p) => p.id === item.id);
+  return post ? [{ ...item, href: postUrl(post) }] : [];
+});
 ---
 
 <BaseLayout title={SITE.name} description={SITE.description} jsonLd={graph(websiteLd(site), organizationLd(site))}>
-  <section class:list={['hero', { 'hero--split': bill }]}>
+  <section class:list={['hero', { 'hero--split': billPost }]}>
     <div class="container hero-grid">
       <div class="hero-copy">
-        <h1>결정하기 전에, 숫자로 따져보세요</h1>
-        <p>생활요금·공공서비스·가전·여행 비용을 공식 자료로 확인하고, 요금·비용·기간은 직접 계산한 표로 비교합니다</p>
+        <span class="home-kicker">따져봄 · 생활비와 가전 선택</span>
+        <h1>내가 낼 돈부터<br />따져보세요.</h1>
+        <p>전기요금부터 난방비, 가전 유지비까지. 내 조건을 넣고 계산하거나, 구매 전에 확인할 기준을 찾아보세요.</p>
         <form class="search-form" action="/search/" method="get" role="search">
           <label class="sr-only" for="home-q">사이트 검색</label>
           <input id="home-q" name="q" type="search" placeholder="예: 전기요금, 여권 재발급, 배터리 교체" autocomplete="off" />
@@ -34,48 +38,26 @@ const won = (n: number) => n.toLocaleString('ko-KR');
         </form>
       </div>
 
-      {
-        bill && billPost && (
-          <figure class="calc-card">
-            <figcaption>
-              <span class="calc-card__label">직접 계산한 표 · 전기요금</span>
-              <span class="calc-card__title">{bill.heading}</span>
-            </figcaption>
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">월 사용량</th>
-                  <th scope="col" class="calc-bar-col">
-                    <span class="sr-only">비율</span>
-                  </th>
-                  <th scope="col">예상 청구액</th>
-                  <th scope="col" class="calc-delta-col">앞 구간 대비</th>
-                </tr>
-              </thead>
-              <tbody>
-                {bill.rows.map((r) => (
-                  <tr class:list={{ 'is-jump': r.delta === billJump }}>
-                    <th scope="row">{r.usage}</th>
-                    <td class="calc-bar-col" aria-hidden="true">
-                      <span class="calc-bar" style={`--w:${((r.amount / billMax) * 100).toFixed(1)}%`} />
-                    </td>
-                    <td>{won(r.amount)}원</td>
-                    <td class="calc-delta-col">{r.delta === null ? '—' : `+${won(r.delta)}`}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <div class="calc-card__foot">
-              {bill.basis && <span>{bill.basis}</span>}
-              <a href={postUrl(billPost)}>계산 과정 보기 →</a>
-            </div>
-          </figure>
-        )
-      }
+      {billPost && <HomeBillCalculator guide={postUrl(billPost)} />}
     </div>
   </section>
 
   <div class="container">
+    {paths.length > 0 && <section class="page-section" aria-labelledby="decision-title">
+      <div class="section-head">
+        <h2 id="decision-title" class="section-title">지금 뭘 결정해야 하세요?</h2>
+        <a href="/guides/home-energy/" class="more-link">겨울 생활비 한눈에 보기 →</a>
+      </div>
+      <div class="decision-grid">
+        {paths.map((p) => (
+          <a class="decision" href={p.href}>
+            <span>{p.number} / 생활비</span><h3>{p.title}</h3><p>{p.text}</p>
+            <span class="decision-go">판단 기준 보기 →</span>
+          </a>
+        ))}
+      </div>
+    </section>}
+
     <section class="page-section" aria-labelledby="latest-title">
       <div class="section-head">
         <h2 id="latest-title" class="section-title">최신 글</h2>
@@ -151,3 +133,16 @@ const won = (n: number) => n.toLocaleString('ko-KR');
     </section>
   </div>
 </BaseLayout>
+
+<style>
+  .hero {background:radial-gradient(ellipse at 12% 5%,#d2eee4,transparent 60%),#f1f8f4}
+  .home-kicker {display:inline-block;color:#0a6554;font-weight:750;letter-spacing:.02em;font-size:.83rem;margin-bottom:.6rem}
+  .hero-copy h1 {font-size:clamp(2.45rem,6vw,4.55rem);line-height:1.06;letter-spacing:-.075em;margin:.1em 0 .35em}
+  .decision-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+  .decision {display:block;padding:1.25rem;border:1px solid #b6d5cb;border-radius:1rem;color:#183a34;background:#f7fbf8;text-decoration:none}
+  .decision:hover,.decision:focus-visible {border-color:#0f766e;background:#ecf8f2}
+  .decision h3 {margin:.4rem 0;font-size:1.15rem}
+  .decision p {font-size:.9rem;margin:.3rem 0 .9rem}
+  .decision span {color:#0e6152;font-size:.8rem;font-weight:700}
+  @media (max-width: 690px) {.decision-grid {grid-template-columns:1fr}}
+</style>

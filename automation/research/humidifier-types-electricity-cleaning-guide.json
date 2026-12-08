@@ -3,116 +3,18 @@
   "checkedAt": "2026-10-27T11:20:00+09:00",
   "facts": [
     {
-      "claim": "겨울철 실내 적정 습도는 40%에서 60% 사이이다.",
-      "value": "40%에서 60%",
-      "sourceUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148924892",
-      "evidence": "겨울철 건강을 위한 적정 실내 습도는 40%에서 60%를 유지하는 것이 바람직하다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "겨울철 적정 실내 난방온도는 18℃에서 20℃이다.",
-      "value": "18℃에서 20℃",
-      "sourceUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148924892",
-      "evidence": "적정 실내 온도는 18℃에서 20℃ 내외로 조절한다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "한국에너지공단이 권장하는 겨울철 설정온도는 20℃이다.",
-      "value": "20℃",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "겨울철 권장 실내온도는 20℃ 내외입니다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "가열식 가습기는 물을 100℃까지 가열하여 증기를 발생시킨다.",
-      "value": "100℃",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "물을 100℃로 끓여 순수한 수증기를 발생시키는 방식이다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "복합식 가습기는 물을 60℃에서 80℃로 예열한다.",
-      "value": "60℃에서 80℃",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "물을 60℃ 내지 80℃로 예열한 후 초음파로 분무한다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "가열식 가습기 사용 시 실내 온도가 1℃에서 2℃ 상승한다.",
-      "value": "1℃에서 2℃",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "가열식의 온증기는 실내 온도를 약 1℃ 내지 2℃ 올리는 효과가 있다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "초음파식 가습기의 평균 소비전력은 30W 내외이다.",
-      "value": "30W",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "초음파 가습기는 약 30W 내외의 낮은 소비전력을 가집니다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "가열식 가습기의 평균 소비전력은 300W 내외로 초음파식의 10배이다.",
-      "value": "300W, 10배",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "가열 방식은 약 300W 내외로 초음파식의 약 10배 전력을 소모합니다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "자연기화식 가습기의 평균 소비전력은 15W 내외이다.",
-      "value": "15W",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "팬만 회전하는 자연기화식은 약 15W 내외로 전력 소모가 적습니다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "복합식 가습기의 평균 소비전력은 150W 내외이다.",
-      "value": "150W",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "온가습 모드 가동 시 약 150W 내외의 전력을 소모합니다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "주택용 저압 1단계 전기요금 기본 단가는 120.0원/kWh이며 300kWh 이하에 적용된다.",
-      "value": "120.0원, 120원, 300kWh",
+      "claim": "저압 주택용 1·2단계 전력량 단가와 월별 구간",
+      "value": "120원/kWh, 214.6원/kWh, 기타계절 200/400kWh, 7~8월 300/450kWh",
       "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp",
-      "evidence": "주택용 전력 저압 1단계 300kWh 이하 120.0원",
-      "asOf": "2026-10-27"
+      "evidence": "에너지 단가 예시. 하계인지 먼저 확인",
+      "asOf": "2026-12-08"
     },
     {
-      "claim": "주택용 저압 2단계 누진 단가는 214.6원/kWh이며 301kWh에서 450kWh에 적용된다.",
-      "value": "214.6원, 450kWh",
-      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp",
-      "evidence": "주택용 전력 저압 2단계 301~450kWh 214.6원",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "가습기는 최소 1일에서 2일에 한 번 물을 비우고 세척하며, 가열식과 자연기화식은 3일에서 7일마다 세척한다.",
-      "value": "1일, 2일, 3일, 7일",
-      "sourceUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148924892",
-      "evidence": "매일 남은 물을 버리고 최소 1~2일 또는 3~7일 주기로 세척한다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "구연산 세척 시 30분간 가열 모드를 가동한다.",
-      "value": "30분",
-      "sourceUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148924892",
-      "evidence": "구연산을 희석하여 약 30분 정도 가열하여 침전물을 제거한다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "하루 8시간 또는 12시간 가동 기준 한 달 30일(240시간) 동안 가습기를 작동한다.",
-      "value": "8시간, 12시간, 30일, 240시간",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "하루 8시간 또는 12시간씩 30일 가동 시 총 240시간 기준으로 전력을 산출한다.",
-      "asOf": "2026-10-27"
-    },
-    {
-      "claim": "자연기화식과 초음파식은 한 달 1,000원 안팎이며, 가열식 다대 가동 시 3만원 이상 증가할 수 있다.",
-      "value": "1,000원, 3만원",
-      "sourceUrl": "https://min24.energy.or.kr/consult/info/view4.do",
-      "evidence": "저전력 가습기는 약 1,000원 내외이나 고전력 가열식은 3만원 이상 발생할 수 있다.",
-      "asOf": "2026-10-27"
+      "claim": "휴대형 가습기 사용·관리",
+      "value": "매일 물 교체, 3일마다 청소",
+      "sourceUrl": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers",
+      "evidence": "EPA는 물통을 매일 비우고 새 물로 교체, 휴대형은 3일마다 청소 권고. 모델 매뉴얼 우선.",
+      "asOf": "2026-12-08"
     }
   ],
   "calculations": [
