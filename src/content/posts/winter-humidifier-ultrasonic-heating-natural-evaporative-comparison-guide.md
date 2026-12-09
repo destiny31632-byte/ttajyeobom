@@ -1,6 +1,6 @@
 ---
-title: "겨울 가습기 방식별 팩트: 초음파 백분현상, 가열식 전기세와 화상 비교"
-description: "초음파 가습기에 수돗물을 넣으면 왜 공기청정기 미세먼지 수치가 뻗치는지, 가열식은 왜 전기세와 화상 조건이 붙는지. 한국소비자원 13개 제품 시험, 미국 EPA 백분현상 연구, 질병관리청 감염 수칙으로 방식별 차이를 전부 따졌다."
+title: "가습기 초음파·가열식 차이, 13개 시험에서 갈린 백분현상과 전기세"
+description: "초음파 가습기에 수돗물을 넣으면 공기청정기 미세먼지 수치가 오르는 이유, 가열식이 전기세와 화상 조건을 함께 갖는 이유를 한국소비자원 13개 제품 시험으로 갈랐습니다. 방식별 세척 주기와 소음 차이까지 정리했습니다."
 pubDate: 2026-11-06T13:10:00+09:00
 updatedDate: 2026-11-06T13:10:00+09:00
 category: home
@@ -14,7 +14,7 @@ tags:
   - 공기청정기미세먼지오류
   - 실내습도
 cluster: winter-heating
-targetQuery: "가습기 방식별 비교 초음파 백분현상 가열식 전기세 기화식 세척 주기"
+targetQuery: "가습기 초음파 가열식 차이"
 secondaryQueries:
   - "초음파 가습기 수돗물 백분현상 원인"
   - "공기청정기 미세먼지 수치 오류 가습기"
@@ -258,3 +258,4 @@ sources:
 - [겨울 전기히터·온풍기 전기세 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/) — 난방기 누진 계산의 기본
 - [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 습도와 체감온도를 함께 다루는 절약 구조
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 난방 주전자인 보일러 관리
+- [겨울 공기청정기 CADR·필터값 계산](/posts/winter-air-purifier-cadr-filter-cost-guide/) — 가습기와 함께 돌리는 공기청정기의 용량과 유지비

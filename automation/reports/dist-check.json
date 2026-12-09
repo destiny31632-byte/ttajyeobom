@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-09T03:54:33.095Z",
+  "checkedAt": "2026-12-09T23:16:53.725Z",
   "site": "https://ttajyeobom.com",
-  "pages": 242,
-  "indexable": 239,
+  "pages": 245,
+  "indexable": 242,
   "failures": [],
   "warnings": [
     {
@@ -179,6 +179,9 @@
     "https://eep.energy.or.kr/certification/certi_intro.aspx",
     "https://eep.energy.or.kr/certification/certi_list_296.aspx",
     "https://eep.energy.or.kr/certification/certi_list_306.aspx",
+    "https://eep.energy.or.kr/certification/certi_list_309.aspx",
+    "https://eep.energy.or.kr/certification/certi_view_261.aspx?no=261260027",
+    "https://eep.energy.or.kr/common/fnc/file_download.aspx?code=262&type=pds",
     "https://eep.energy.or.kr/more/knowhow6.aspx",
     "https://eep.energy.or.kr/more/knowhow7.aspx",
     "https://eep.energy.or.kr/notice/view.aspx?cate=1&no=294",
@@ -239,6 +242,7 @@
     "https://github.com/destiny31632-byte/ttajyeobom/actions/workflows/editorial.yml",
     "https://gola4u.com/onsumat-hub-size-heating-emf-cover/",
     "https://govbrief.kr/scan/007531/22%EC%9D%984/",
+    "https://gscs-b2c.lge.com/downloadFile?fileId=JGyfGeOjLKb14SKQ7QYwiQ",
     "https://gscs-manual.lge.com/PNZ/S95TRDKORLLK005/Korean/content36.html",
     "https://guard.lion.co.jp/eleguard/qa/",
     "https://guideblogger.co.kr/kdnavien-error/",
@@ -852,6 +856,7 @@
     "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_080/",
     "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20241225/",
     "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/silica-gel-relative-humidity.html",
+    "https://www.carriermall.co.kr/board/?id=faq&page=8",
     "https://www.cdc.gov/naegleria/about/index.html",
     "https://www.cdc.gov/naegleria/media/pdfs/naegleria-ritual-ablution-factsheet.pdf",
     "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
@@ -1231,6 +1236,7 @@
     "https://www.herbalgram.org/resources/herbclip/issues/2021/issue-657/propolis-oral-spray-improves-symptoms-of-upper-respiratory-tract-infections/",
     "https://www.hkcos.org.hk/Position_Statement/HKCOS_Position_Statement_OA_KNEE_20221201.pdf",
     "https://www.hometax.go.kr/",
+    "https://www.hvacrj.co.kr/news/articleView.html?idxno=30276",
     "https://www.i-se.co.kr/service44",
     "https://www.imaeil.com/page/view/2026091609343493756",
     "https://www.imaeil.com/page/view/2026110608592295711",
@@ -1315,6 +1321,7 @@
     "https://www.kfpa.or.kr/webzine/202211/sub/insurance1.html",
     "https://www.kfpa.or.kr/webzine/202510/disaster8.html",
     "https://www.kgs.or.kr/kgs/abac/view.do",
+    "https://www.kharn.kr/news/article.html?no=31831",
     "https://www.kjfm.or.kr/upload/pdf/Jkafm024-12-04.pdf",
     "https://www.kjg.or.kr/journal/download_pdf.php?doi=10.4166/kjg.2011.57.2.100",
     "https://www.koras-krc.or.kr/ksboard/skin/cert_product_2/basic/download.php?bid=12&file=1&id=362",
@@ -1433,6 +1440,7 @@
     "https://www.lge.co.kr/product/microwaves-and-ovens/mwj20edn",
     "https://www.lge.co.kr/product/tvs/75nano80aea-wall",
     "https://www.lge.co.kr/story/newsroom/236223",
+    "https://www.lge.co.kr/support/solutions-20150247630430",
     "https://www.lorealdermatologicalbeauty.com/vichy/poster-pages/12-eadv2021-dercos-ds-vs-zinc",
     "https://www.m-i.kr/news/articleView.html?idxno=1305775",
     "https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks",
@@ -1636,10 +1644,10 @@
     "https://zdnet.co.kr/view/?no=20150215140612",
     "https://zdnet.co.kr/view/?no=20201012164450"
   ],
-  "sitemapUrls": 150,
+  "sitemapUrls": 151,
   "stats": {
-    "maxHtmlKb": 95.7,
-    "avgHtmlKb": 46.3,
+    "maxHtmlKb": 95.8,
+    "avgHtmlKb": 46.1,
     "scriptsPerPage": 1.02
   },
   "external": []
