@@ -1,8 +1,8 @@
 ---
-title: "겨울 타이어 공기압 경고등 팩트: 영하권 TPMS 주황불 원인, 자연감압과 스탠딩 웨이브 위험, 휴대용 전동 에어펌프 비교"
-description: "겨울 아침 계기판의 TPMS 경고등은 펑크가 아니라 자연감압일 수 있습니다. 기온 10도 하강 시 1에서 2psi 감소 공식, 자동차안전기준 점등 기준 20퍼센트와 150kPa, 스탠딩 웨이브 파열 위험, 젖은 노면 제동거리 실측, 휴대용 전동 에어펌프 고르는 법까지 교통안전공단과 제조사 공식 근거로 따졌습니다."
+title: "타이어 공기압 경고등, 영하권 아침에 켜지는 이유와 20퍼센트 기준"
+description: "영하권 아침 계기판의 타이어 공기압 경고등은 펑크가 아니라 기온 때문에 켜질 수 있습니다. 기온 10도 하강에 1에서 2psi 감소, 점등 기준 20퍼센트와 150kPa, 스탠딩 웨이브 파열 위험, 휴대용 전동 에어펌프 고르는 법까지 공식 자료로 따졌습니다."
 pubDate: 2026-11-05T08:35:00+09:00
-updatedDate: 2026-11-05T08:35:00+09:00
+updatedDate: 2026-12-09T12:50:00+09:00
 category: travel
 tags:
   - 타이어공기압경고등
@@ -14,7 +14,7 @@ tags:
   - 타이어공기압주입기
   - 겨울철차량관리
 cluster: winter-warming
-targetQuery: "겨울 타이어 공기압 경고등 원인 영하권 TPMS 자연감압 스탠딩 웨이브 휴대용 전동 에어펌프 비교 팩트 가이드"
+targetQuery: "타이어 공기압 경고등"
 secondaryQueries:
   - "타이어 공기압 경고등 겨울 아침에 켜지는 이유"
   - "기온 10도 내려가면 타이어 공기압 감소"
@@ -294,3 +294,4 @@ summary:
 - [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 집안 온도 관리 비용
 - [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/) — 습기 관리
 - [전기요·전기매트 비교 가이드](/posts/winter-electric-heating-pad-mat-fire-safety-emf-care-guide/) — 겨울잠 안전 수칙
+- [겨울철 히터 냉각수·서모스탯 점검](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/) — 한파 아침 차량 점검 순서
