@@ -1,8 +1,8 @@
 ---
-title: "섬유탈취제 8종 시험, 고기 냄새 잡는 건 2종뿐 값은 2.3배"
-description: "소비자원이 섬유탈취제 8종을 시험했습니다. 고기구이 냄새를 가장 잘 잡은 제품은 2종뿐이고, 100mL당 가격은 656원과 1,479원으로 2.3배 벌어졌습니다. 겨울 코트·니트에 쓸 제품 고르는 기준과 오늘 쿠팡 가격을 정리했습니다."
+title: "섬유탈취제 추천 8종 시험, 고기 냄새 잡는 건 2종 · 100mL당 656원과 1,479원"
+description: "소비자원 시험에서 고기구이 냄새를 가장 잘 잡은 섬유탈취제는 8종 중 2종뿐이었습니다. 100mL당 가격은 656원과 1,479원으로 2.3배 벌어졌고, 겨울 코트·니트에 뿌릴 제품은 냄새 종류부터 골라야 합니다. 고르는 기준과 쿠팡 가격을 정리했습니다."
 pubDate: 2026-11-27T08:10:00+09:00
-updatedDate: 2026-11-27T08:10:00+09:00
+updatedDate: 2026-12-11T08:20:00+09:00
 category: living
 tags:
   - 섬유탈취제
@@ -167,7 +167,7 @@ images:
 
 첫째, 10cm에서 20cm 거리를 두고 뿌린다. 한곳에 몰아 뿌리면 옷감이 젖고 얼룩이 남는다. 둘째, 가죽과 모피, 스웨이드에는 쓰지 않는다. 셋째, 눈에 띄지 않는 안쪽에 먼저 뿌려 변색이 없는지 본다. 넷째, 뿌린 뒤에는 마를 때까지 걸어 두고 그 사이에 창문을 연다. 실내에서 바로 입으면 알코올 냄새가 옷에 남는다.
 
-세탁을 대신하지도 못한다. 땀이 밴 옷은 탈취제로 냄새만 가려질 뿐 염분과 피지는 그대로다. 패딩과 구스다운은 한 철에 한 번 물세탁하고, 그 사이 냄새만 잡는 용도로 쓰는 편이 옷을 오래 입는 방법이다. 패딩 세탁은 [겨울 패딩 물세탁과 드라이클리닝 차이](/posts/winter-down-jacket-padding-laundry-water-wash-vs-dry-cleaning-guide/)에, 세탁 뒤 보온율 복원은 [구스다운 패딩 세탁과 보온율](/posts/winter-goose-down-padding-wash-dry-cleaning-laundry-care-guide/)에 정리했다. 니트에 뿌린 뒤 생기는 정전기는 [겨울 정전기 없애는 법](/posts/winter-static-electricity-clothes-knit-anti-static-spray-dryer-wool-balls-guide/)에서 따로 다뤘다.
+세탁을 대신하지도 못한다. 땀이 밴 옷은 탈취제로 냄새만 가려질 뿐 염분과 피지는 그대로다. 패딩과 구스다운은 한 철에 한 번 물세탁하고, 그 사이 냄새만 잡는 용도로 쓰는 편이 옷을 오래 입는 방법이다. 패딩 세탁은 [겨울 패딩 물세탁과 드라이클리닝 차이](/posts/winter-down-jacket-padding-laundry-water-wash-vs-dry-cleaning-guide/)에, 세탁 뒤 보온율 복원은 [구스다운 패딩 세탁과 보온율](/posts/winter-goose-down-padding-wash-dry-cleaning-laundry-care-guide/)에 정리했다. 니트에 뿌린 뒤 생기는 정전기는 [겨울 정전기 없애는 법](/posts/winter-static-electricity-clothes-knit-anti-static-spray-dryer-wool-balls-guide/)에서 따로 다뤘고, 탈취제를 뿌려도 보풀은 그대로라면 [니트 보풀제거기 비교](/posts/winter-knit-sweater-fabric-shaver-lint-remover-comparison-guide/)를 보면 된다.
 
 ## 섬유탈취제 추천, 2026년 11월 27일 쿠팡에서 확인한 3종
 

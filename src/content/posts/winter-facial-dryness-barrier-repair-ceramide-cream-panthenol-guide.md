@@ -1,8 +1,8 @@
 ---
-title: "겨울철 얼굴 속건조 없애는 법: 세라마이드 장벽 크림 vs 판테놀 vs 히알루론산"
+title: "겨울 얼굴 속건조, 세라마이드 vs 판테놀 vs 히알루론산 — 각질층 16.8㎛와 습도 35.4%"
 description: "겨울이면 볼은 겉기름이 그대로인데 장벽만 무너집니다. 얼굴 각질층 16.8㎛, 겨울 아파트 실내습도 35.4%, 히알루론산 분자량별 수분손실까지 숫자로 갈라 오늘 무엇을 발라야 하는지 정리했습니다."
 pubDate: 2026-11-13T08:00:00+09:00
-updatedDate: 2026-11-13T08:00:00+09:00
+updatedDate: 2026-12-11T08:20:00+09:00
 category: living
 tags:
   - 얼굴속건조
@@ -16,7 +16,7 @@ tags:
   - 겨울피부건조
   - 각질들뜸
 cluster: winter-skin-barrier
-targetQuery: "겨울철 얼굴 속건조 없애는 법 세라마이드 판테놀 히알루론산 비교"
+targetQuery: "겨울철 얼굴 속건조"
 secondaryQueries:
   - "얼굴이 겉은 기름진데 속이 당겨요"
   - "히터 켜면 얼굴이 건조해요"
@@ -361,3 +361,4 @@ author: editor
 - [겨울철 입술 트고 갈라짐: 립밤과 구순염 관리](/posts/winter-dry-chapped-lips-lip-balm-cheilitis-care-guide/)
 - [겨울철 손끝 갈라짐: 핸드크림·바세린·우레아 비교](/posts/winter-cracked-hands-dry-fingertips-hand-cream-urea-panthenol-guide/)
 - [가습기 방식별 비교: 초음파 vs 가열식 vs 기화식](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)
+- [난방기 켜면 얼굴 빨개짐: 시카·비타민K·판테놀 비교](/posts/winter-facial-flushing-redness-cica-vitamin-k-rosacea-guide/)

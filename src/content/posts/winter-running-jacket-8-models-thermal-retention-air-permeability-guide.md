@@ -1,8 +1,8 @@
 ---
-title: "겨울 러닝 재킷 8종, 바람 1.8m/s에 보온성 14.8% 날아갔다"
-description: "한국소비자원이 러닝 재킷 8종을 15℃·63% 조건에서 1.8m/s 바람으로 시험했습니다. 보온성은 평균 14.8% 줄었고, 4종은 5회 세탁에 발수 5급이 3급으로 떨어졌습니다. 무게 173g부터 243g까지와 2026년 11월 20일 쿠팡 가격을 정리했습니다."
+title: "겨울 러닝 재킷 추천 8종, 바람 1.8m/s에 보온성 14.8% 빠지고 5회 세탁에 발수 3급"
+description: "소비자원이 러닝 재킷 8종을 15℃·63%에서 1.8m/s 바람으로 시험했습니다. 보온성은 평균 14.8% 줄고, 4종은 5회 세탁에 발수 5급이 3급으로 떨어졌습니다. 무게 173g부터 243g까지, 12월 아침 러닝 전에 볼 기준입니다."
 pubDate: 2026-11-20T08:40:00+09:00
-updatedDate: 2026-11-20T08:40:00+09:00
+updatedDate: 2026-12-11T08:20:00+09:00
 category: living
 tags:
   - 러닝재킷
@@ -164,7 +164,7 @@ author: editor
 
 셋째, 세탁을 자주 한다면 세탁기 표시 제품을 고른다. 나이키, 뉴발란스, 아디다스, 언더아머, 휠라 5종이다. 발수 유지력까지 같이 보면 나이키와 휠라가 남는다. 이 조합은 표에 적힌 등급을 그대로 따라가면 나오는 결과이고, 실제 착용감은 원단 두께와 핏에서 갈린다.
 
-러닝 재킷과 함께 신는 신발은 [카본 러닝화 7종 시험](/posts/carbon-running-shoes-7-knee-impact-outsole-wear-guide/)에, 재킷 안에 받쳐 입을 옷은 [겨울 발열내의 비교](/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/)에 정리해 두었다. 달리고 나서 손이 시릴 때 쓸 물건은 [포켓 핫팩과 충전식 손난로 비교](/posts/winter-portable-hand-warmer-heat-pack-comparison-guide/)를 참고하면 된다.
+러닝 재킷과 함께 신는 신발은 [카본 러닝화 7종 시험](/posts/carbon-running-shoes-7-knee-impact-outsole-wear-guide/)에, 재킷 안에 받쳐 입을 옷은 [겨울 발열내의 비교](/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/)에 정리해 두었다. 달리고 나서 손이 시릴 때 쓸 물건은 [포켓 핫팩과 충전식 손난로 비교](/posts/winter-portable-hand-warmer-heat-pack-comparison-guide/)를 참고하면 된다. 발이 시린 문제는 [메리노 양말·발열 깔창 비교](/posts/winter-cold-feet-foot-warmer-merino-wool-socks-heated-insoles-guide/)에 따로 정리했다.
 
 ## 자주 묻는 질문
 
