@@ -1,8 +1,8 @@
 ---
-title: "겨울 보일러 온수 안 나옴 팩트: 기사 출장비 15만원 아끼는 배관 해빙법과 3사 에러코드 자가해결"
-description: "첫 영하권 아침에 온수가 안 나오면 고장이 아니라 배관 결빙일 확률이 큽니다. 찬물·온수 증상 3분류부터 60도 미만 물수건 해빙 순서, 경동나비엔·귀뚜라미·린나이 에러코드 자가해결 표, 물보충 압력계 기준, 사설 업체 해빙비 50만원 바가지 피해 실태까지 공식 근거로 따졌습니다."
+title: "보일러 온수 안 나옴·동파: 배관 해빙 순서와 출장비 23,000원"
+description: "첫 영하권 아침 온수가 안 나오면 고장보다 배관 결빙이 먼저입니다. 찬물·온수 증상 3분류, 60도 미만 물수건 해빙, 경동나비엔·귀뚜라미·린나이 에러코드, 압력계 1~1.5bar 물보충, 사설 7만~50만원 대신 출장비 23,000원 기준까지 정리했습니다."
 pubDate: 2026-11-05T12:55:00+09:00
-updatedDate: 2026-11-05T12:55:00+09:00
+updatedDate: 2026-12-10T12:40:00+09:00
 category: home
 tags:
   - 보일러온수안나옴
@@ -14,13 +14,13 @@ tags:
   - 겨울철보일러
   - 동파방지열선
 cluster: winter-freezing
-targetQuery: "겨울 보일러 온수 안 나옴 배관 동결 해빙 에러코드 자가해결 출장비"
+targetQuery: "보일러 온수 안 나옴 배관 해빙"
 secondaryQueries:
   - "보일러 온수 안 나올 때 자가진단 순서"
   - "보일러 배관 얼었을 때 해빙 방법"
   - "경동나비엔 귀뚜라미 린나이 에러코드 의미"
   - "보일러 물보충 압력계 정상 범위"
-  - "보일러 출장비 사설 업체 바가지 피해"
+  - "보일러 출장비 23,000원 사설 해빙 차이"
 sources:
   - title: "겨울철 난방설비 운전관리 매뉴얼"
     url: "https://min24.energy.or.kr/consult/file/%EA%B2%A8%EC%9A%B8%EC%B2%A0_%EB%82%9C%EB%B0%A9%EC%84%A4%EB%B9%84_%EC%9A%B4%EC%A0%84%EA%B4%80%EB%A6%AC_%EB%A7%A4%EB%89%B4%EC%96%BC.pdf"
@@ -302,6 +302,7 @@ summary:
 
 - [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/) — 보온재와 정온 전열선 선택 기준
 - [보일러 외출 모드 vs 온돌 유지 가스요금 비교](/posts/boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide/) — 장기 외출 난방비 절약
+- [보일러 외출모드 vs 완전히 끄기 손익분기](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/) — 8시간 외출에 아끼는 686원 계산
 - [창문 문풍지·뽁뽁이 단열 비교](/posts/window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide/) — 보일러실 냉기 차단
 - [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 집안 온도 관리 비용
 - [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/) — 겨울 습기 관리
