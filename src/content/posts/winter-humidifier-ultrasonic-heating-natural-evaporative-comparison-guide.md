@@ -237,7 +237,6 @@ sources:
 
 ## 같이 보면 좋은 글
 
-- [겨울 가습기 종류별 전기세·세척 가이드](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/) — 방식별 전기요금 계산과 세척법
 - [겨울 피부 건조증 바디로션 가이드](/category/home/) — 건조함을 몸 쪽에서 막는 보습
 - [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 과습이 만드는 벽면 피해와 대처
 - [겨울 전기히터·온풍기 전기세 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/) — 난방기 누진 계산의 기본

@@ -218,4 +218,4 @@ KC 인증은 유리잔류염소·색도·탁도·클로로포름 네 가지 의�
 
 첫째, 본체 가격이 아니라 권장 교체주기와 필터 단가를 본다. 이 두 숫자가 3년 총비용의 대부분을 결정한다. 둘째, 제거 대상 항목을 본다. 세 항목을 모두 넘긴 제품은 드물고, 대장균은 어느 제품도 걸러 주지 못한다. 셋째, 수돗물만 넣는다. 물이 나쁜 곳에서 쓰려고 산 제품이 아니라, 수돗물의 냄새와 흐림을 줄이는 제품이라는 점을 기억해야 한다.
 
-수돗물의 잔류염소와 녹물을 줄이는 방법은 [샤워기 필터로 본 수돗물 염소·녹물](/posts/portable-water-purifier-5-products-filter-annual-cost-8-5x-guide/)에, 정수한 물을 쓰는 가습기 관리법은 [가습기 종류별 전기요금과 세척](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)에, 물병과 텀블러 위생은 [보온 텀블러 비교와 세척](/category/home/)에 정리했다.
+수돗물의 잔류염소와 녹물을 줄이는 필터 원리는 이 글에서 다룬 것과 같다. 정수한 물을 쓰는 가습기 관리법은 [가습기 종류별 전기요금과 세척](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)에, 물병과 텀블러 위생은 [생활용품 안내](/category/home/)에 정리했다.

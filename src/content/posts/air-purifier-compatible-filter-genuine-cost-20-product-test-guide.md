@@ -180,7 +180,7 @@ author: editor
 3. 미세먼지 제거성능이 표시값의 90% 이상인지 본다. 8개가 여기 들어간다.
 4. 교체주기로 연간 비용을 계산한다. 13,000원짜리 필터가 3개월 주기면 연 73,848원이 된다.
 
-집의 공기 흐름까지 같이 보려면 [겨울 실내 환기 기준](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)을, 기기 용량을 다시 따져볼 생각이라면 [공기청정기 적용면적과 필터값 5년 계산](/posts/air-purifier-compatible-filter-genuine-cost-20-product-test-guide/)을 함께 보면 된다. 창문에 결로가 끼는 집이라면 [겨울 결로와 곰팡이 대책](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)도 같은 계절 문제다.
+창문에 결로가 끼는 집이라면 [겨울 결로와 곰팡이 대책](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)도 같은 계절 문제다.
 
 ## 자주 묻는 질문
 

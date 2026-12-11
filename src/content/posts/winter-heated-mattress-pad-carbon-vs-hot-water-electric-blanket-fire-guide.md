@@ -385,4 +385,4 @@ sources:
 
 오늘 밤 할 일은 세 가지다. 침대 위 매트 아래에 라텍스나 메모리폼이 깔려 있지 않은지 확인하고, 있다면 매트를 치운다. 온도조절기를 37℃ 이하로 낮추고 타이머를 건다. 접힌 채 보관했던 매트라면 펴서 열이 몰리는 곳이 없는지 확인한다.
 
-겨울 난방비를 아끼려고 산 매트가 침대와 보증금을 함께 태우는 경우가 실제로 있다. 그 청구서는 매트 값의 열 배에서 스무 배다. 더 자세한 전기요금 비교는 [겨울 난방비 절약 계산 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에, 온수매트 물 관리와 누수 대응은 [온수매트 누수·세균 관리 가이드](/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/)에, 세 방식의 전기세 비교는 [전기장판·온수매트·카본매트 비교](/posts/electric-heating-blanket-carbon-mat-comparison-guide/)에 정리해 뒀다.
+겨울 난방비를 아끼려고 산 매트가 침대와 보증금을 함께 태우는 경우가 실제로 있다. 그 청구서는 매트 값의 열 배에서 스무 배다.

@@ -2,12 +2,12 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(2026-12-09 점심 회차)",
-  "checkedAt": "2026-12-11T13:05:00+09:00",
-  "contentSha256": "09723c1a65d5d853d0de0c5378798935dea7cd2ebb96503f59e515fe70693776",
+  "checkedAt": "2026-12-11T13:11:20+09:00",
+  "contentSha256": "61833ac28b061af500daa8db5a5dbc0d30dfa88ff3dd189d608a8567b600e644",
   "researchSha256": "188231d986e60f27087d4c64eb2e67463e112e13e7edab7adfd12abd90cf4b12",
   "method": "2026-12-05 08:05 KST 7일 정기 재확인: 출처 링크를 다시 열어 접속 상태를 확인했고(쿠팡·학술지 등 자동 접속 차단 403은 경고로 통과), 본문 수치 근거를 재대조했다. 본문·조사 기록 수치는 바꾸지 않고 검증 시각만 갱신했다. Renewed on 2026-11-13: the post and research file are byte-identical to the previously approved versions (content and research hashes match), the government policy briefing page and the Yonhap article were re-fetched and return HTTP 200, and the condensation, bubble-wrap insulation and mould figures were re-read from the source notes, so the approval is renewed without changing any claim. 7일 검증 갱신(2026-11-20 19:45 KST): 인용 URL 16개를 다시 요청해 15개 정상 응답(200), 법제처 easylaw 1건이 503으로 응답했다. 정책브리핑 문풍지 자료에서 창문 열손실 30%·지붕 16%·벽체 15%, 한국에너지공단 난방비 절약 실천요령에서 에어캡·커튼·문풍지로 실내 2~3℃ 상승, 적정 20℃, 1℃ 절감 7%, 환기 1회 5~10분·장시간 환기 결로 주의를 다시 확인해 본문 수치가 그대로임을 확인했다. 본문 변경 없음.",
   "recheckedAt": "2026-12-09T03:51:32.327539Z",
   "recheck": "색인 복구(2026-12-09 점심). 제목·설명·검색어를 \"창문 뽁뽁이\"로 교체하고 핵심 요약 3개를 새로 넣었으며, 난방비 계산 링크를 추가하고 본문의 어색한 인용 문장(\"잠깐, 이 사안에서는\")을 정리했다. 오늘 SBS 실험 기사(2013)를 다시 열어 난로를 끄고 1시간 뒤 7.0도 대비 에어캡 9.2도(2.2도 차이), 문풍지 7.2도·커튼 7.5도·방풍필름 7.7도를 재대조했다. 솔로몬의 재판(도배·청소비 50만원 청구) 페이지는 스크립트 렌더링이라 본문 추출이 안 됐고, 기존 인용 문구를 그대로 두었다. gate --online 출처 전부 통과.",
-  "renewedAt": "2026-12-11T04:05:00.945567Z",
-  "renewalNote": "2026-12-11 13:05 KST 따져봄 핵심 55편 품질 대개편(얇은 중복 글 내림) 검증 갱신. 이 글은 유지 대상으로 남겨 본문에서 카카오 선물 추천·중복 제휴 문구를 걷어내고 내부링크를 남는 글로 바꿨으며, 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처 16개를 다시 확인했고 404는 없었다. 경고 없이 모두 응답했다. 조사 기록(research)과 본문 해시를 새 값으로 맞춰 승인한다."
+  "renewedAt": "2026-12-11T04:11:20.822026Z",
+  "renewalNote": "2026-12-11 13:11 KST 따져봄 핵심 55편 품질 대개편(얇은 중복 글 내림) 검증 갱신. 이 글은 유지 대상으로 남겨 본문에서 카카오 선물 추천·중복 제휴 문구를 걷어내고 내부링크를 남는 글로 바꿨으며, 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처 16개를 다시 확인했고 404는 없었다. 경고는 응답 없음 doi.org 정도였다. 조사 기록(research)과 본문 해시를 새 값으로 맞춰 승인한다."
 }

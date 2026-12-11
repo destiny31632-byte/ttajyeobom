@@ -300,4 +300,4 @@ sources:
 
 온도를 지키는 것이다. 추위는 사용 시간을 잠시 줄일 뿐이지만, 35℃를 넘는 열은 수명을 영구히 깎는다. 핫팩·전기장판·차 안 직사광선을 피하고, 충전 중에는 케이스를 벗겨 열을 빼는 편이 낫다.
 
-겨울철 손난로와 저온화상 기준은 [핫팩·충전식 손난로 비교](/posts/winter-heated-vest-types-battery-safety-guide/)에서, 차량 배터리 방전은 [자동차 배터리 점프스타터 비교](/posts/winter-car-battery-jump-starter-vs-charger-guide/)에서 더 자세히 다뤘다. 충전 습관은 [스마트폰 배터리 80% 충전 가이드](/posts/winter-smartphone-battery-cold-weather-power-bank-guide/)를 함께 보면 정리된다.
+겨울철 손난로와 저온화상 기준은 [핫팩·충전식 손난로 비교](/posts/winter-heated-vest-types-battery-safety-guide/)에서, 차량 배터리 방전은 [자동차 배터리 점프스타터 비교](/posts/winter-car-battery-jump-starter-vs-charger-guide/)에서 더 자세히 다뤘다.

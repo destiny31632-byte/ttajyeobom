@@ -303,4 +303,4 @@ author: editor
 
 분배기 밸브다. 에너지공단 계산으로 월 25,923원으로 이 글의 항목 중 가장 크고, 비용이 0원이며, 5분이면 끝난다. 그다음이 온수 40℃(8,610원), 그다음이 1℃ 하향(5,150원) 순이다. 틈새 차단은 재료비가 들지만 두 달이면 회수되고, 남는 효과는 그 뒤로 계속 간다.
 
-겨울철 배관이 얼어 보일러가 멈추는 경우는 [보일러 온수·동파 대응 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/)에서, 난방비 전체 구조는 [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에서 이어서 볼 수 있다.
+겨울철 배관이 얼어 보일러가 멈추는 경우는 [보일러 온수·동파 대응 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/)에서 이어서 볼 수 있고, 난방을 켠 채 창을 닫아 두면 이산화탄소와 습도가 함께 올라가므로 하루 몇 번 얼마나 환기할지는 [겨울 환기·실내 적정온도 가이드](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)에 숫자로 정리했다.

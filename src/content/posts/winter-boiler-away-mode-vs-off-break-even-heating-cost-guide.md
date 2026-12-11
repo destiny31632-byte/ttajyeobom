@@ -252,6 +252,5 @@ sources:
 ## 더 볼 글
 
 - [가스비 3배 폭탄, 외출모드 탓이 아니다: 도시가스 고지서 계산](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)
-- [보일러 외출모드 vs 온돌 vs 실내온도: 가스비 절약 3대 설정 공식](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)
 - [겨울 창문 단열 뽁뽁이 vs 단열필름 vs 문풍지 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)
 - [겨울 벽 결로 곰팡이 원인과 해결법](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)

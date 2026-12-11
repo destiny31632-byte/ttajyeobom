@@ -259,8 +259,6 @@ sources:
 
 ## 같이 보면 좋은 글
 
-- [창문 단열 뽁뽁이 vs 투명 단열필름 vs 창틀 문풍지 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 세 가지 소재 선택 기준의 전체 비교
-- [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 벽면 결로의 원인과 대처
 - [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 단열과 난방 요금을 함께 잡는 구조
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 한파 주의보의 다른 적, 보일러 동결
 - [겨울 전기히터·온풍기 전기세 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/) — 보조 난방기 누진 계산
