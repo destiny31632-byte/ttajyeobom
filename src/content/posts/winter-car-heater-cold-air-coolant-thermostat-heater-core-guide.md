@@ -1,8 +1,8 @@
 ---
-title: "겨울철 자동차 히터 찬바람 원인 4가지: 냉각수·서모스탯·히터코어 점검 순서"
-description: "자동차 히터에서 찬바람이 나오는 건 난방 장치가 아니라 엔진 열이 실내로 오지 않는다는 신호입니다. 냉각수·서모스탯·히터코어·온도조절 도어 네 갈래를 수온계로 가르는 순서와, 견적서·무상 재정비 기간으로 수리비를 지키는 법을 정리했습니다."
+title: "자동차 히터 안 나올 때 원인 4가지: 냉각수·서모스탯·히터코어 점검 순서"
+description: "히터를 켜도 찬바람이 나온다면 난방 장치가 아니라 엔진 열이 실내로 오지 않는다는 신호입니다. 계기판 수온계로 냉각수·서모스탯·히터코어·온도조절 도어 네 갈래를 가르는 순서와, 견적서·무상 재정비 기간으로 수리비를 지키는 법을 정리했습니다."
 pubDate: 2026-11-14T23:30:00+09:00
-updatedDate: 2026-11-14T23:30:00+09:00
+updatedDate: 2026-12-11T12:45:00+09:00
 category: travel
 tags:
   - 자동차히터
@@ -242,4 +242,4 @@ author: editor
 
 ## 히터와 함께 점검할 겨울 차량 글
 
-같은 찬바람이라도 원인이 유리에 있으면 히터를 뜯을 일이 아니다. 앞유리가 뿌옇게 흐려지는 문제는 [앞유리 김서림·유막·발수코팅 비교](/posts/winter-car-windshield-fogging-oil-film-water-repellent-washer-fluid-guide/)에서, 성에와 서리 예방은 [앞유리 성에 방지 커버와 스프레이](/posts/winter-car-windshield-frost-prevention-cover-vs-spray-guide/)에서 갈랐다. 시동이 걸리지 않아 히터를 켜지 못하는 상황은 [점프스타터와 배터리 충전기](/posts/winter-car-battery-jump-starter-vs-charger-guide/)에 정리했다.
+같은 찬바람이라도 원인이 유리에 있으면 히터를 뜯을 일이 아니다. 앞유리가 뿌옇게 흐려지는 문제는 [앞유리 김서림·유막·발수코팅 비교](/posts/winter-car-windshield-fogging-oil-film-water-repellent-washer-fluid-guide/)에서, 성에와 서리 예방은 [앞유리 성에 방지 커버와 스프레이](/posts/winter-car-windshield-frost-prevention-cover-vs-spray-guide/)에서 갈랐다. 시동이 걸리지 않아 히터를 켜지 못하는 상황은 [점프스타터와 배터리 충전기](/posts/winter-car-battery-jump-starter-vs-charger-guide/)에 정리했다. 히터를 고친 뒤 연료비가 걱정된다면 난방을 켜 둔 시간과 실내온도 설정이 연비와 가스비에 어떻게 붙는지 [도시가스 요금 계산](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)과 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)에서 같은 방식으로 따져 두었다.

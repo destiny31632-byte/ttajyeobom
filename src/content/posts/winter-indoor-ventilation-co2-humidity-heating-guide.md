@@ -1,8 +1,8 @@
 ---
-title: "겨울 환기 하루 3번, 실내 18~20℃와 CO2 1,000ppm 기준"
-description: "창문 닫고 공기청정기만 돌리면 이산화탄소가 2,000ppm까지 올라갑니다. 실내 18~20℃, 습도 40~50퍼센트, 하루 3번 5~15분 환기라는 기준이 어디서 나왔는지 숫자로 정리했습니다."
+title: "겨울철 실내 적정온도 18~20℃·습도 40~50%, 환기는 하루 3번"
+description: "겨울철 실내 적정온도 18~20℃와 습도 40~50%가 어디서 나온 기준인지 숫자로 정리했습니다. 창문 닫고 공기청정기만 돌리면 이산화탄소가 2,000ppm까지 올라가므로 하루 3번 5~15분 환기하는 방법과, 환기로 빠지는 난방비를 줄이는 순서까지."
 pubDate: 2026-11-09T12:30:00+09:00
-updatedDate: 2026-11-09T12:30:00+09:00
+updatedDate: 2026-12-11T12:45:00+09:00
 category: living
 tags:
   - 실내환기
@@ -342,4 +342,4 @@ sources:
 
 18–20℃는 건강과 에너지 절감을 함께 고려한 범위다. 추우면 온도를 올리기보다 내복을 입고 양말을 신어 체감온도를 높이는 편이 난방비에 유리하다. 다만 어르신, 영유아, 만성질환자가 있는 집은 더 높은 온도가 필요할 수 있으므로 이 기준을 그대로 적용하지 않는다.
 
-겨울철 결로와 곰팡이 대응이 궁금하다면 [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/)와 [창문 뽁뽁이·단열시트 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)를 함께 보면 순서가 잡힌다. 가습기 방식별 전기요금은 [가습기 종류별 비교](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)에서 더 자세히 다뤘다.
+겨울철 결로와 곰팡이 대응이 궁금하다면 [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/)와 [창문 뽁뽁이·단열시트 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)를 함께 보면 순서가 잡힌다. 가습기 방식별 전기요금은 [가습기 종류별 비교](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)에서 더 자세히 다뤘다. 환기로 빠져나가는 열이 고지서에 얼마로 붙는지는 [도시가스 요금 계산](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)과 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)에서 같은 방식으로 계산해 두었다.

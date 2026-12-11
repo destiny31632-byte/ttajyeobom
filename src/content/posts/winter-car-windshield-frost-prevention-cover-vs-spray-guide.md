@@ -1,8 +1,8 @@
 ---
-title: "앞유리 성에 제거, 커버·스프레이·스크래퍼 중 아침에 남는 것"
-description: "영하 아침 앞유리 성에에 뜨거운 물을 부으면 유리가 갈 수 있습니다. 도로교통공단과 현대·기아 매뉴얼 기준으로 성에방지 커버, 성에제거 스프레이, 스크래퍼의 속도와 비용을 비교하고, 결빙 전에 막는 순서를 정리했습니다."
+title: "자동차 앞유리 성에 제거, 커버·스프레이·스크래퍼 중 아침에 남는 것"
+description: "영하 아침 자동차 앞유리 성에에 뜨거운 물을 부으면 유리가 갈 수 있습니다. 도로교통공단과 현대·기아 매뉴얼 기준으로 성에방지 커버, 성에제거 스프레이, 스크래퍼의 걸리는 시간과 비용을 비교하고, 결빙 전에 막는 순서를 정리했습니다."
 pubDate: 2026-11-01T12:50:00+09:00
-updatedDate: 2026-11-01T12:50:00+09:00
+updatedDate: 2026-12-11T12:45:00+09:00
 category: travel
 tags:
   - 차량성에제거
@@ -196,4 +196,4 @@ sources:
 - 장비: 커버(예방), 스프레이(해빙), 롱핸들 브러시·스크래퍼(물리 제거) 세 가지로 시즌을 대비한다. 세 수단의 역할 분담은 위 비교표 기준이다.
 - 집도 함께 준비한다. 창문 틈새는 [창문 단열 뽁뽁이·문풍지 가이드](/posts/window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide/), 벽 결로·곰팡이는 [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/), 수도·배관은 [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/)로 이어 점검한다.
 - 겨울철 전기·난방 지출 전체는 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)와 [고용량 멀티탭·과부하 가이드](/posts/overload-protection-high-capacity-power-strip-guide/)에 정리돼 있다.
-- 성에를 막았는데도 히터에서 찬바람이 나온다면 유리가 아니라 냉각수·히터코어 문제다. 점검 순서는 [겨울철 자동차 히터 찬바람 원인](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/)에 있다.
+- 성에를 막았는데도 히터에서 찬바람이 나온다면 유리가 아니라 냉각수·히터코어 문제다. 점검 순서는 [자동차 히터 안 나올 때 원인](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/)에 있다. 반대로 바깥은 멀쩡한데 안쪽 유리에 김과 유막이 끼면 [앞유리 김서림·유막·발수코팅 가이드](/posts/winter-car-windshield-fogging-oil-film-water-repellent-washer-fluid-guide/)에서 실내 습기 쪽을 본다.

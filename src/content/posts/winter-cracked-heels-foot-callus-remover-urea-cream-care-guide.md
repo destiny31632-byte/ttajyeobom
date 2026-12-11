@@ -1,8 +1,8 @@
 ---
-title: "겨울철 발뒤꿈치 갈라짐·굳은살: 유레아 20% 연고 vs 전동 각질제거기 vs 바세린 팩"
-description: "겨울철 발뒤꿈치 각질은 체중 압박과 수분 부족으로 두꺼워져 균열이 생깁니다. 손톱깎이로 뜯다 생기는 2차 감염 위험, 식약처 유레아 20% 연고의 작용 원리, 방수 전동 각질제거기 선택 기준과 바세린 밀폐 팩을 공식 근거로 따졌습니다."
+title: "발뒤꿈치 갈라짐·굳은살, 유레아 20% 연고 vs 전동 각질제거기 vs 바세린 팩"
+description: "겨울철 발뒤꿈치 갈라짐은 체중 압박과 수분 부족으로 각질이 두꺼워져 생깁니다. 손톱깎이로 뜯다 생기는 2차 감염 위험, 식약처 유레아 20% 연고의 작용 원리, 방수 전동 각질제거기 선택 기준과 바세린 밀폐 팩을 공식 근거로 따졌습니다. 균열을 가르는 기준선은 피부 수분 20%."
 pubDate: 2026-11-10T19:30:00+09:00
-updatedDate: 2026-11-10T19:30:00+09:00
+updatedDate: 2026-12-11T12:45:00+09:00
 category: home
 tags:
   - 발뒤꿈치갈라짐
@@ -284,4 +284,4 @@ author: editor
 
 갈라짐이 이미 생겼다면 유레아 20% 연고와 바세린 조합이 비용 대비 효율이 높다. 두꺼운 굳은살이 주문제라면 방수 전동 각질제거기를 주 1–2회 더한다. 세 가지를 다 사기 전에, 발가락 사이와 상처 여부를 먼저 확인하는 것이 순서다.
 
-발뒤꿈치 관리는 없애는 일이 아니라 유지하는 일이다. 각질을 불리고, 두꺼운 부분만 갈고, 수분을 막아두는 세 단계를 겨울 내내 반복하면 갈라짐이 반복되는 폭이 줄어든다. 겨울철 전신 건조까지 함께 다루려면 [건조증·가려움 보습 가이드](/posts/winter-dry-skin-itch-body-lotion-ceramide-urea-care-guide/)와 [발 시림·풋워머 비교](/posts/winter-cold-feet-foot-warmer-merino-wool-socks-heated-insoles-guide/)를 이어서 보면 좋다. 난방으로 실내가 마르는 문제는 [겨울 환기·습도 가이드](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)에서 숫자로 정리했다.
+발뒤꿈치 관리는 없애는 일이 아니라 유지하는 일이다. 각질을 불리고, 두꺼운 부분만 갈고, 수분을 막아두는 세 단계를 겨울 내내 반복하면 갈라짐이 반복되는 폭이 줄어든다. 손끝이 갈라지는 문제는 [손끝 갈라짐·한포진 핸드크림 가이드](/posts/winter-cracked-hands-dry-fingertips-hand-cream-urea-panthenol-guide/)에서 유레아·판테놀 성분으로 한 번 더 갈랐다. 겨울철 전신 건조까지 함께 다루려면 [건조증·가려움 보습 가이드](/posts/winter-dry-skin-itch-body-lotion-ceramide-urea-care-guide/)와 [발 시림·풋워머 비교](/posts/winter-cold-feet-foot-warmer-merino-wool-socks-heated-insoles-guide/)를 이어서 보면 좋다. 난방으로 실내가 마르는 문제는 [겨울 환기·습도 가이드](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)에서 숫자로 정리했다.
