@@ -273,3 +273,5 @@ generation:
 ## 마지막으로 확인할 숫자
 
 2026년분에 포함하려면 기부처의 결제수단별 마감일을 확인하자. 세액공제는 기부 종류를 구분한 뒤 한도와 공제할 수 있는 세액을 확인해 계산하면 된다. 연말정산에서 놓친 공제를 되찾는 방법은 [연말정산 경정청구 5년](/posts/year-end-tax-correction-claim-5-year-refund-guide/)에, 12월 31일까지 넣어야 하는 연금저축·IRP 세액공제는 [연금저축·IRP 900만 원](/posts/pension-savings-irp-tax-credit-900-man-december-31-guide/)에, 의료비 3퍼센트 기준은 [의료비 세액공제](/posts/medical-expense-tax-credit-december-31-threshold-50man-guide/)에 정리해 두었다.
+
+기부금과 함께 12월 31일 기준으로 판정되는 항목이 하나 더 있다. 무주택 세대주가 보증금 대출 원리금을 갚았다면 40퍼센트를 연 400만 원까지 소득공제받는다. [전세자금대출 이자 소득공제 400만 원](/posts/jeonse-loan-interest-income-deduction-400man-guide/)에 세대 요건과 대출 조건을 따로 정리했다.

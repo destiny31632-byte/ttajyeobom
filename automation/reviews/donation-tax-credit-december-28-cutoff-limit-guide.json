@@ -2,8 +2,8 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "따져봄 정정 검토 (Dot)",
-  "checkedAt": "2026-12-12T08:14:03+09:00",
-  "contentSha256": "3ef27e8926a171e2dff436c99a7bc679e59b64b4a07563dc8e74c293131cc21d",
+  "checkedAt": "2026-12-12T08:20:00+09:00",
+  "contentSha256": "49b8f9643aad75d9a85482360de116c8d7f0d53f4c94723be96cfd1bb282d5cd",
   "researchSha256": "ffabffcafe80ff1bddc8b5f64c7d05444f21ee7d855df1c48c6cc78d2896011c",
   "method": "정정 범위에서 양 기관의 공식 결제 공지, 행정안전부 고향사랑기부금 구간, 국세청 순서와 소득세법 일반기부금 혼합 한도를 대조했다. 미변경 내용의 기존 검토 이력을 보존한다.",
   "previousReview": {
@@ -11,5 +11,6 @@
     "checkedAt": "2026-12-11T13:11:20+09:00",
     "contentSha256": "e98f0aade8742f4ed18e212cbbb8644e917d3c4000634c1c4e2fab12cef26224",
     "researchSha256": "14342c8f76794484005ecfaa932e47ae2efc18ea88c9488a9a1b27765d804c01"
-  }
+  },
+  "renewalNote": "2026-12-12 08:30 KST 아침 색인 복구 회차. 138탄(전세자금대출 이자 소득공제) 공개에 맞춰 본문에 새 글 내부링크 1건을 더했고 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처를 다시 확인했고 404는 없었다. 본문 해시를 새 값으로 맞춰 승인한다."
 }
