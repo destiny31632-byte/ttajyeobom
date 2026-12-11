@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-11T04:12:23.217Z",
+  "checkedAt": "2026-12-11T23:16:10.508Z",
   "site": "https://ttajyeobom.com",
-  "pages": 108,
-  "indexable": 105,
+  "pages": 109,
+  "indexable": 106,
   "failures": [],
   "warnings": [
     {
@@ -71,6 +71,7 @@
     "https://call.nts.go.kr/call/qna/selectHomeQnaInfo.do?mi=3555",
     "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11906&mi=1318",
     "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11910&mi=1318",
+    "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11914&mi=1318",
     "https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11927&mi=1318",
     "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css",
     "https://cellion.net/product/27%EB%85%84%ED%98%95-%EC%85%80%EB%A6%AC%EC%98%A8-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%96%91%EB%AA%A8-%EB%AA%A8%EB%8B%AC-%EC%B9%B4%EB%B3%B8-%ED%83%84%EC%86%8C%EB%A7%A4%ED%8A%B8%EC%8B%B1%EA%B8%80-spc-dcem-c26/11/",
@@ -605,9 +606,11 @@
     "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=88c482e8d69eb1653515871654a4ab42",
     "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=a7fc48c4a29d980e6e034943b5b6dc64",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=6645",
+    "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239021",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239022&mi=2304",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239024",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025",
+    "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239033",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040&mi=40978",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=2304",
@@ -672,10 +675,10 @@
     "https://www2.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
     "https://zdnet.co.kr/view/?no=20201012164450"
   ],
-  "sitemapUrls": 71,
+  "sitemapUrls": 72,
   "stats": {
     "maxHtmlKb": 91.7,
-    "avgHtmlKb": 43.1,
+    "avgHtmlKb": 43.4,
     "scriptsPerPage": 1.04
   },
   "external": []
