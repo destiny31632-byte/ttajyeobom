@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T23:16:10.508Z",
+  "checkedAt": "2026-12-11T23:17:45.671Z",
   "site": "https://ttajyeobom.com",
   "pages": 109,
   "indexable": 106,
@@ -109,6 +109,7 @@
     "https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=6595",
     "https://g.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2205&nttSn=1355059",
     "https://github.com/destiny31632-byte/ttajyeobom/actions/workflows/editorial.yml",
+    "https://giving.kaist.ac.kr/ko/sub04/sub0401_view.php?idx=142",
     "https://gola4u.com/onsumat-hub-size-heating-emf-cover/",
     "https://gscs-b2c.lge.com/downloadFile?fileId=JGyfGeOjLKb14SKQ7QYwiQ",
     "https://guideblogger.co.kr/kdnavien-error/",
@@ -590,6 +591,7 @@
     "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=122012",
     "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=128567",
     "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131027",
+    "https://www.mois.go.kr/frt/sub/a06/b06/hometownLovedonation/screen.do",
     "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/166685/view?mno=&pageIndex=500",
     "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170521/view",
     "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170927/view",
@@ -611,6 +613,7 @@
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239024",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239033",
+    "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040&mi=40978",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7873&mi=2227",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=2304",
@@ -678,7 +681,7 @@
   "sitemapUrls": 72,
   "stats": {
     "maxHtmlKb": 91.7,
-    "avgHtmlKb": 43.4,
+    "avgHtmlKb": 43.3,
     "scriptsPerPage": 1.04
   },
   "external": []
