@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/carbon-mat-10-products-temperature-deviation-heating-speed-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "전기찜질기 19종 중 7개가 표면온도 초과, 61℃와 100℃ 사이"
 description: "한국소비자원이 전기찜질기 19종을 시험했습니다. 축열형 4개와 일반형 3개, 모두 7개가 표면온도 기준을 넘었고 최고는 100℃입니다. 2023년 리콜 5개와 11월 19일 쿠팡 확인가 3종도 정리했습니다."
 pubDate: 2026-11-19T12:45:00+09:00

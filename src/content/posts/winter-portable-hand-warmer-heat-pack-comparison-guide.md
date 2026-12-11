@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-heated-vest-types-battery-safety-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "포켓 핫팩 vs 충전식 손난로 vs 붙이는 핫팩, 저온화상 예방과 기내반입 기준 비교"
 description: "포켓 핫팩과 충전식 손난로, 붙이는 파스형 핫팩의 지속시간·최고온도·비용을 공식 안전기준과 소비자원 통계로 비교했습니다. 저온화상 예방 수칙과 비행기 기내반입·위탁수하물 규정까지 정리했습니다."
 pubDate: 2026-10-31T20:05:00+09:00

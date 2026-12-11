@@ -16,7 +16,7 @@ secondaryQueries:
   - 크롬 느려짐 해결
   - 크롬 에너지 절약 모드
 author: editor
-draft: false
+draft: true
 ymyl: low
 volatility: medium
 reviewBy: 2027-01-10

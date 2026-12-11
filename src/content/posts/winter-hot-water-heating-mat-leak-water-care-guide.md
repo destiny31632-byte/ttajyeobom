@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "겨울철 온수매트 누수·세균 팩트: 수돗물 vs 정수기물 주입 기준, 보일러 소음과 아래층 누수 배상 예방, 잔수 제거 보관법"
 description: "온수매트는 5년간 684건의 안전사고에 누수·온도조절기 화상이 몰려 있습니다. 한국소비자원·질병관리청·국립전파연구원·환경부 수돗물 기준·판례 자료로 수돗물과 정수기물 주입 기준, 보일러 모터 소음·전자파 위치, 아래층 누수 배상 리스크와 잔수 제거 보관법까지 따져봤습니다."
 pubDate: 2026-11-04T08:30:00+09:00

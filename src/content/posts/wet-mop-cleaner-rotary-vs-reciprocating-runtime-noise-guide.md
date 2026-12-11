@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/cordless-vacuum-battery-replacement-cost-runtime-warranty-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "물걸레청소기 회전식과 왕복식, 사용시간 3.5배의 대가는 소음 9dB"
 description: "무선 물걸레청소기는 회전식과 왕복식으로 갈립니다. 한국소비자원이 8종을 시험한 결과 사용시간은 28분에서 1시간 38분까지 3.5배, 소음은 9dB 이상 벌어졌습니다. 2026년 11월 쿠팡에서 왕복식 신품은 찾기 어려워, 지금은 회전식 안에서 고르는 문제가 됐습니다."
 pubDate: 2026-11-16T12:40:00+09:00

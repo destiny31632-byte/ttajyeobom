@@ -237,33 +237,6 @@ summary:
 
 피해를 줄이는 방법은 세 가지로 요약된다. 첫째, 접수는 반드시 보일러 본체나 조절기에 적힌 제조사 콜센터 번호로 한다. 경동나비엔 1588-1144, 귀뚜라미 1588-9000, 린나이 1544-3651이다. 번호안내 서비스나 포털 검색 상위 업체는 제조사 이름을 걸었어도 사설일 수 있으므로, 유니폼과 간판만으로 직영이라고 믿지 않는다. 둘째, 사전 견적 회피하는 업체는 피한다. 확인 후 비용을 책정하겠다며 전화로 답을 회피하다가 수리 후 고가를 청구하는 패턴이 반복 보도됐다. 셋째, 자가조치가 어렵다면 무작정 사설 대신 보일러 설비 자격을 갖춘 전문가 단체, 예컨대 귀뚜라미가 안내하는 전국보일러설비협회 같은 경로를 통해 적정 가격의 서비스를 받는다.
 
-## 오늘의 선물 추천: 이번 주 눈길 1티어 큐레이션 3선
-
-보일러 앞에서 서성이는 겨울 대신, 집을 따뜻하게 만들어 줄 선물도 곁들이면 좋습니다. 카카오톡 선물하기 실시간 데이터와 큐레이터 구매 지표 기준으로 이번 주 1티어 3가지를 골랐습니다.
-
-### 1. 종근당건강 아임비타 멀티비타민 이뮨샷 10입 + 행운부적 키캡 증정
-
-환절기와 급랭기에 가장 많이 찾는 건강 선물. 확인일 기준 27,900원이라 회사·학교 선물 가격대의 정답이고, 최근 구매 지표가 꾸준한 1티어입니다.
-
-- **추천 대상**: 수험생, 야근 많은 직장 동료, 환절기 건강 챙기는 부모님
-- **선물하기 링크**: [카카오 선물하기로 아임비타 이뮨샷 선물하기 (27,900원)](https://gift-link.kakao.com/c/scq1Oivc)
-
-### 2. 단미 고구마 핫군밤 듀얼 손난로 2개 세트(휴대용 보조배터리 전기 핫팩)
-
-귀엽고 실용적이라 겨울 선물에서 빠지지 않는 템. 충전식 듀얼 구성으로 확인일 기준 36,800원(최대혜택가 33,800원)입니다.
-
-- **추천 대상**: 출퇴근생, 한파 대비 아이 방울, 답례선물
-- **선물하기 링크**: [카카오 선물하기로 단미 듀얼 손난로 선물하기](https://gift-link.kakao.com/c/4wmjoO73)
-
-### 3. 농협안심한우 1등급 불고기·국거리 세트 2kg(최대혜택가 적용)
-
-급랭기 밤 보양 선물의 왕. 확인일 기준 50,000원을 최대혜택가 40,500원(27퍼센트)에 담을 수 있어 격이 갑니다.
-
-- **추천 대상**: 부모님 명절 선물, 신혼·집들이, 가족 모임
-- **선물하기 링크**: [카카오 선물하기로 농협안심한우 세트 선물하기](https://gift-link.kakao.com/c/0bXCJtUl)
-
-이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.
-
 ## 자주 묻는 질문
 
 ### 보일러를 다시 켰는데도 온수가 안 나오면 어떻게 하나요?
@@ -301,9 +274,8 @@ summary:
 ## 같이 보면 좋은 글
 
 - [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/) — 보온재와 정온 전열선 선택 기준
-- [보일러 외출 모드 vs 온돌 유지 가스요금 비교](/posts/boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide/) — 장기 외출 난방비 절약
-- [보일러 외출모드 vs 완전히 끄기 손익분기](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/) — 8시간 외출에 아끼는 686원 계산
-- [창문 문풍지·뽁뽁이 단열 비교](/posts/window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide/) — 보일러실 냉기 차단
-- [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 집안 온도 관리 비용
-- [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/) — 겨울 습기 관리
-- [전기요·전기매트 화재 안전 가이드](/posts/winter-electric-heating-pad-mat-fire-safety-emf-care-guide/) — 겨울잠 안전 수칙
+- [보일러 외출 모드 vs 온돌 유지 가스요금 비교](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/) — 장기 외출 난방비 절약
+- [창문 문풍지·뽁뽁이 단열 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 보일러실 냉기 차단
+- [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 집안 온도 관리 비용
+- [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 겨울 습기 관리
+- [전기요·전기매트 화재 안전 가이드](/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/) — 겨울잠 안전 수칙

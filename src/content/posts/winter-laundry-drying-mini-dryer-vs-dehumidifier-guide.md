@@ -69,7 +69,7 @@ featured: true
 ymyl: low
 volatility: medium
 reviewBy: 2027-01-31
-draft: false
+draft: true
 summary:
   - "빨래 쉰내의 원인은 모락셀라균으로, 냄새 물질 4M3H를 만들고 건조와 자외선에 강해 잘 말려도 살아남는다. 답은 건조 시간을 줄이는 것이다."
   - "세탁물 한 바가지 실내건조는 물 약 2L를 방에 내놓는다. 환기·제습이 없으면 습도가 포화 쪽으로 치닫고 못 흡수한 물이 벽 결로가 된다."

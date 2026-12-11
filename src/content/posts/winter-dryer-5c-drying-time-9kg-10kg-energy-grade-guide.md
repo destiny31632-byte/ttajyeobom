@@ -215,7 +215,7 @@ author: editor
 - 두꺼운 빨래는 설명서의 코스별 적재량을 확인한다. 시험 7종은 최대용량에서 1회 전력을 더 썼지만, 빨래 1kg당 비용이 늘었다는 뜻은 아니다.
 - 보유 기간을 정한 뒤 두 후보의 같은 조건 1회 소비전력량과 구매가를 비교한다.
 
-원룸이라면 대형 건조기보다 [겨울철 원룸 빨래 건조 해결법](/posts/winter-laundry-drying-mini-dryer-vs-dehumidifier-guide/)처럼 미니건조기와 제습기를 나눠 쓰는 편이 나을 수 있다. 난방비까지 같이 줄이려면 [겨울 난방비 절약법](/posts/winter-heating-cost-saving-guide/)도 함께 보자.
+원룸이라면 대형 건조기보다 [겨울철 원룸 빨래 건조 해결법](/posts/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide/)처럼 미니건조기와 제습기를 나눠 쓰는 편이 나을 수 있다. 난방비까지 같이 줄이려면 [겨울 난방비 절약법](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)도 함께 보자.
 
 ## 자주 묻는 질문
 

@@ -105,7 +105,7 @@ featured: true
 ymyl: low
 volatility: medium
 reviewBy: 2027-01-31
-draft: false
+draft: true
 summary:
   - "다운의 보온성은 오리·거위털의 천연 유지분이 만드는 공기층에서 나온다. 드라이클리닝의 유기용제는 이 유지분을 녹일 수 있다."
   - "보도된 공인시험기관 실험에서 5회 반복세탁 후 보온율은 전용 중성세제 물세탁 99.8%, 드라이클리닝 87.3%로 갈렸다."

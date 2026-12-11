@@ -246,4 +246,4 @@ firstPublishedAt: 2026-12-09T08:40:00+09:00
 
 같은 12월 31일에 끝나는 제도가 하나 더 있다. 기초생활수급 세대의 난방비를 대신 내주는 [에너지바우처 12월 31일 신청 마감](/posts/2026-energy-voucher-december-31-application-amount-guide/)도 같은 날 끝나고, 12월 말에는 신청이 일시 중단되는 날이 있다. 검진을 받으러 가는 길에 주민센터에서 함께 처리할 일이 없는지 확인해 보면 좋다.
 
-검진 결과로 운전면허를 갱신해야 한다면 [2026년 운전면허 갱신·적성검사 안내](/posts/2026-driver-license-renewal-guide/)에서 기간과 수수료를 확인하면 되고, 가족관계증명서나 등본이 필요하면 [2026년 민원서류 온라인 발급 안내](/posts/2026-civil-documents-online-issuance-guide/)에 수수료와 발급 경로를 정리해 두었다.
+검진 결과로 운전면허를 갱신해야 한다면 [공공서비스 카테고리 안내](/category/public/)에서 기간과 수수료를 확인하면 되고, 가족관계증명서나 등본이 필요하면 같은 곳에 수수료와 발급 경로를 정리해 두었다. 검진을 받은 뒤 진료비가 나왔다면 [연말정산 의료비 세액공제](/posts/medical-expense-tax-credit-december-31-threshold-50man-guide/)의 총급여 3퍼센트 기준을 함께 보고, 검진 때문에 쓴 반차는 [미사용 연차수당 계산](/posts/annual-leave-allowance-2026-december-31-calculation-guide/)에 들어간다.

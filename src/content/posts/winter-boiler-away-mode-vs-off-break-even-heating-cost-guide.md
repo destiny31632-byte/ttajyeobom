@@ -208,16 +208,6 @@ sources:
 2. **일월 워셔블 카본 온열 전기매트 싱글, 39,900원.** 정가 81,000원에서 50% 내린 값이고 상품평 4,994건, 한 달간 2,000명 이상 구매, 소비전력 59W다. 보일러를 20℃에서 18℃로 낮추고 앉아 있는 시간만 매트로 데우는 방식이다. 59W는 하루 8시간 써도 0.5kWh가 안 되는 소비전력이라, 보일러 1℃를 낮추는 것과 방향이 다르다.
 3. **나비엔 스마트폰 원격제어 무선온도 조절기 NR-40D, 79,000원.** 상품평 178건, 무료배송, 확인일 기준 재고 3개에 11월 17일 도착 예정이다. 집에 도착하기 전에 미리 켜 두면 과설정을 줄일 수 있다. 다만 보일러 제조사와 모델 호환을 먼저 확인해야 하고, 일부 모델은 중계기가 따로 필요하다. 값이 가장 비싼 만큼 1·2위를 먼저 사고 마지막에 검토할 물건이다.
 
-* 이 글은 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.
-
-## 겨울 방한은 선물이 더 빠르다
-
-부모님 댁 보일러를 낮추자고 말하기는 어렵다. 대신 손이 시린 사람에게 쓸 수 있는 것을 보내는 편이 낫다. 충전식 듀얼 손난로는 출퇴근 가방에 들어가고, 방한을 부탁하는 말보다 부담이 적다.
-
-- [카카오 선물하기로 단미 고구마 핫군밤 듀얼 손난로 2개 세트 선물하기](https://gift-link.kakao.com/c/4wmjoO73)
-
-가격과 재고는 선물하기 페이지에서 확인해야 한다. 이 글은 카카오 선물하기 큐레이터 활동의 일환으로, 주문이 발생하면 일정액의 수수료를 제공받는다.
-
 ## 자주 묻는 질문
 
 ### 외출모드와 완전히 끄는 것 중 어느 쪽이 돈이 덜 드나?
@@ -262,6 +252,6 @@ sources:
 ## 더 볼 글
 
 - [가스비 3배 폭탄, 외출모드 탓이 아니다: 도시가스 고지서 계산](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)
-- [보일러 외출모드 vs 온돌 vs 실내온도: 가스비 절약 3대 설정 공식](/posts/boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide/)
+- [보일러 외출모드 vs 온돌 vs 실내온도: 가스비 절약 3대 설정 공식](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)
 - [겨울 창문 단열 뽁뽁이 vs 단열필름 vs 문풍지 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)
-- [겨울 벽 결로 곰팡이 원인과 해결법](/posts/winter-wall-condensation-mold-prevention-guide/)
+- [겨울 벽 결로 곰팡이 원인과 해결법](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)

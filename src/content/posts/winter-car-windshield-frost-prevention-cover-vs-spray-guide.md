@@ -21,6 +21,11 @@ secondaryQueries:
   - "성에제거 스프레이 에탄올 희석 비율"
   - "성에방지 커버 필요성 주차 와이퍼 세우기"
   - "앞유리 서리 제거 모드 사용법"
+summary:
+  - "성에는 실내외 온도와 습도 차이로 생기므로, 아침에 녹이는 일보다 전날 차 안 습기를 줄이는 쪽이 먼저다."
+  - "뜨거운 물을 붓는 방법은 유리 열충격으로 크랙을 만들 수 있어 수리비를 부른다."
+  - "커버·스프레이·스크래퍼는 준비 시간과 비용이 달라 주차 환경과 아침 출발 시간으로 고른다."
+  - "커버가 성에 자체를 막고, 스프레이와 히터는 이미 생긴 성에를 녹이며, 스크래퍼는 마무리용이다."
 sources:
   - title: "겨울운전의 골칫거리인 성에제거법"
     url: "https://m.blog.naver.com/koroadblog/171367420"
@@ -152,7 +157,7 @@ sources:
 
 ## 실내 유리 결로는 또 다른 문제다
 
-밖에서 얼고 안에서 김이 서리는 현상은 같은 습기의 두 얼굴이다. 도로교통공단은 주행 중 성에·김서림이 계속되면 어디선가 물이 새는 것으로 판단하고, 바닥이 축축하면 신문지를 깔아 습기를 잡는 요령을 안내한다. 시야 쪽 결로에는 앞유리 서리제거 모드(외기 유입+에어컨 자동 작동)가 정석이고, 매우 습한 날 앞유리 바깥 표면에 물이 맺히면 와이퍼로 닦아낸 뒤 바람 방향을 바꾸라고 매뉴얼은 정리한다. 블랙박스·내비게이션 같은 장치도 실내 습기와 무관하지 않으니, 겨울 차량 관리 전체는 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)와 함께 잡는 편이 빠르다.
+밖에서 얼고 안에서 김이 서리는 현상은 같은 습기의 두 얼굴이다. 도로교통공단은 주행 중 성에·김서림이 계속되면 어디선가 물이 새는 것으로 판단하고, 바닥이 축축하면 신문지를 깔아 습기를 잡는 요령을 안내한다. 시야 쪽 결로에는 앞유리 서리제거 모드(외기 유입+에어컨 자동 작동)가 정석이고, 매우 습한 날 앞유리 바깥 표면에 물이 맺히면 와이퍼로 닦아낸 뒤 바람 방향을 바꾸라고 매뉴얼은 정리한다. 블랙박스·내비게이션 같은 장치도 실내 습기와 무관하지 않으니, 겨울 차량 관리 전체는 [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)와 함께 잡는 편이 빠르다.
 
 ## 오늘 밤 5분 예방 루틴
 
@@ -194,6 +199,6 @@ sources:
 - 밤: 와이퍼 세우기 → 성에방지 커버 덮기 → 실내 습기원 제거 → 와이퍼 스위치 OFF 확인.
 - 아침: 와이퍼 AUTO 해제 확인 → 시동 → 약 2,000rpm으로 냉각수 승온 → 서리제거 모드+최대 온도·풍량 → 필요시 에탄올 2:1 → 스크래퍼·수건 마무리 → 시야 확보 후 출발.
 - 장비: 커버(예방), 스프레이(해빙), 롱핸들 브러시·스크래퍼(물리 제거) 세 가지로 시즌을 대비한다. 세 수단의 역할 분담은 위 비교표 기준이다.
-- 집도 함께 준비한다. 창문 틈새는 [창문 단열 뽁뽁이·문풍지 가이드](/posts/window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide/), 벽 결로·곰팡이는 [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/), 수도·배관은 [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/)로 이어 점검한다.
-- 겨울철 전기·난방 지출 전체는 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)와 [고용량 멀티탭·과부하 가이드](/posts/overload-protection-high-capacity-power-strip-guide/)에 정리돼 있다.
-- 성에를 막았는데도 히터에서 찬바람이 나온다면 유리가 아니라 냉각수·히터코어 문제다. 점검 순서는 [자동차 히터 안 나올 때 원인](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/)에 있다. 반대로 바깥은 멀쩡한데 안쪽 유리에 김과 유막이 끼면 [앞유리 김서림·유막·발수코팅 가이드](/posts/winter-car-windshield-fogging-oil-film-water-repellent-washer-fluid-guide/)에서 실내 습기 쪽을 본다.
+- 집도 함께 준비한다. 창문 틈새는 [창문 단열 뽁뽁이·문풍지 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/), 벽 결로·곰팡이는 [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/), 수도·배관은 [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/)로 이어 점검한다.
+- 겨울철 전기·난방 지출 전체는 [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)와 [고용량 멀티탭·과부하 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/)에 정리돼 있다.
+- 성에를 막았는데도 히터에서 찬바람이 나온다면 유리가 아니라 냉각수·히터코어 문제다. 점검 순서는 [겨울철 자동차 히터 찬바람 원인](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/)에 있다.

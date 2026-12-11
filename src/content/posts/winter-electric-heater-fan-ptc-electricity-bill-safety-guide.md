@@ -22,6 +22,12 @@ secondaryQueries:
   - "카본 히터 할로겐 히터 화재 위험"
   - "PTC 세라믹 히터 안전한 이유"
   - "원룸 겨울 전기요금 아끼는 법"
+summary:
+  - "평소 300kWh를 쓰는 원룸에서 2,000W 온풍기를 하로 5시간씩 30일 돌리면 300kWh가 더해져 주택용 누진 3단계로 들어간다."
+  - "그때 전기요금은 57,760원에서 162,370원으로 오르고, 하로 8시간이면 227,550원이 된다."
+  - "2만 원짜리 온풍기도 사용 시간에 따라 한 달 요금을 4배 이상으로 만든다."
+  - "석영관·카본·할로겐·PTC·컨벡터는 발열 방식과 화재 위험이 달라 제품 표시와 안전장치를 확인한다."
+  - "2,000W 온풍기는 30분 타이머용 보조 난방으로 한정하는 편이 전기세와 화재 두 측면에서 안전하다."
 sources:
   - title: "한글 전기요금표(주택용 저압·고압)"
     url: "https://home.kepco.co.kr/kepco/front/html/CY/E/E/CYEEHP00101.html"
@@ -212,38 +218,18 @@ PTC(Positive Temperature Coefficient) 소자는 온도가 일정 수준 이상 �
 
 전기히터 화재의 절반은 기기 자체가 아니라 '꽂는 곳'에서 시작된다. 멀티탭의 정격전류는 보통 16A로 220V 기준 약 3,500W가 한계다. 2,000W 온풍기 하나를 꽂으면 절반이 사라진다. 여기에 노트북 충전기, 조명, 휴대폰 충전기까지 문어발식으로 연결하면 과부하 상태가 되고, 멀티탭 분기 차단기(20A)는 멀티탭 정격 16A를 초과해도 끊어지지 않기 때문에 전선이 녹을 때까지 통전된다. 실제로 2024년 콘센트·스위치 멀티탭 화재는 841건이며 스위치 멀티탭 화재는 2020년 206건에서 337건으로 5년 새 60% 이상 늘었고, 원인의 89.4%가 전기적 요인이었다.
 
-소방청 통계도 같은 방향을 가리킨다. 최근 5년 멀티탭·콘센트·플러그 관련 소비자 안전사고는 총 387건으로 매년 증가했고, 위해 사고 240건 중 84.6%가 주택에서 발생했다. 고소비전력 제품은 벽면의 전용·단독 콘센트에 직결하라는 것이 소방청·기표원·소비자원 합동 권고다. 전기히터를 멀티탭에 꽂아야 하는 상황 자체가 위험 신호이고, 불가피하다면 과부하 차단 기능이 있는 고용량 제품을 단독으로 쓰는 것이 최소한의 선이다. [고용량 멀티탭 과부하 방지 가이드](/posts/overload-protection-high-capacity-power-strip-guide/)에서 멀티탭 정격 계산과 선택 기준을 따로 정리해 두었다.
+소방청 통계도 같은 방향을 가리킨다. 최근 5년 멀티탭·콘센트·플러그 관련 소비자 안전사고는 총 387건으로 매년 증가했고, 위해 사고 240건 중 84.6%가 주택에서 발생했다. 고소비전력 제품은 벽면의 전용·단독 콘센트에 직결하라는 것이 소방청·기표원·소비자원 합동 권고다. 전기히터를 멀티탭에 꽂아야 하는 상황 자체가 위험 신호이고, 불가피하다면 과부하 차단 기능이 있는 고용량 제품을 단독으로 쓰는 것이 최소한의 선이다. [고용량 멀티탭 과부하 방지 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/)에서 멀티탭 정격 계산과 선택 기준을 따로 정리해 두었다.
 
 ## 전기세를 아끼면서 따뜻하게: 현실적 대안 전략
 
 누진 3단계까지 가지 않고 겨울을 넘기는 전략은 '방을 데우지 말고 몸을 데우는 것'으로 수렴한다. 100W급 전기요는 하루 8시간씩 한 달 써도 6,190원 수준이고, 온수매트·발난로·온열방석 같은 저전력 템은 300에서 500W급으로 몸 주변만 데운다. 컨벡터·오일히터는 예열이 느려 시간당 요금을 계속 내야 하고, 온풍기는 순간 출력이 강해 짧게 쓰는 게 정답이다. 정리하면 이렇다.
 
-- 방 전체 난방: 보일러(가스)가 여전히 단가 면에서 유리하다. [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/)와 [난방비 절약 설정 가이드](/posts/winter-heating-cost-saving-guide/)에서 보일러 쪽 절약법을 다룬다.
-- 몸 국소 난방: 전기요·온수매트·발난로·온열방석(100에서 500W). [전기요·전기매트 비교 가이드](/posts/electric-heating-blanket-carbon-mat-comparison-guide/), [손난로·핫팩 비교 가이드](/posts/winter-portable-hand-warmer-heat-pack-comparison-guide/) 참고.
+- 방 전체 난방: 보일러(가스)가 여전히 단가 면에서 유리하다. [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/)와 [난방비 절약 설정 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에서 보일러 쪽 절약법을 다룬다.
+- 몸 국소 난방: 전기요·온수매트·발난로·온열방석(100에서 500W). [전기요·전기매트 비교 가이드](/posts/electric-heating-blanket-carbon-mat-comparison-guide/), [손난로·핫팩 비교 가이드](/posts/winter-heated-vest-types-battery-safety-guide/) 참고.
 - 창가 냉기 차단: 난방텐트·단열커튼으로 난방 부하 자체를 줄인다. [실내 난방텐트 vs 단열커튼 가이드](/posts/indoor-heating-tent-vs-thermal-curtain-comparison-guide/).
 - 외출 30분 전 예열 후 끄기, 외출 시 전원 차단(소방청 권고). 재실 시간에만 짧게 쓰는 온풍기가 누진 트리거를 피하는 핵심이다.
 
 요약하면 2,000W 온풍기는 '30분 타이머용 보조 난방'으로 한정하는 것이 전기세와 화재 두 측면에서 모두 안전한 쓰임이다.
-
-## 🎁 오늘의 선물 추천: 전기세 걱정 없는 저전력 난방템 2선
-
-이번 글 주제와 100% 직결되는, 전기를 조금만 먹는 난방 선물 두 가지를 골랐다. 카카오 선물하기 큐레이터 전용 링크로 발급해 둔 상품이다.
-
-### 1. 룸디 스누피 3단계 온열 USB 발난로 풋워머(HR-SM20형)
-
-책상 아래 발 난방용으로 위시 수가 1만 개를 넘긴 인기템. USB 저전력 방식이라 2,000W 온풍기와 비교도 안 되는 전기로 발을 데우고, 3단계 온도조절과 선물포장 패키지가 기본이다. 확인일 기준 49,900원, 선물용으로 격이 맞는 가격이다.
-
-- **추천 대상**: 사무실·원룸에서 발이 시린 직장인, 캠핑·독서실 파티션 난방
-- **선물하기 링크**: [카카오 선물하기로 스누피 USB 발난로 풋워머 선물하기 (49,900원)](https://gift-link.kakao.com/c/Mf9ewUGR)
-
-### 2. 모리츠 양한마리 충전식 온수 발 찜질기 화이트
-
-위시 1.8만 개, 선물후기 231건을 쌓은 발 찜질기 1티어. 충전식 온수 방식이라 화재·과열 걱정이 큰 발난로 대신 물 온기로 발을 데우는 구조다. 확인일 기준 22,900원(정상가 26,900원에서 14% 할인), 전기히터보다 절전이면서 화상 위험이 낮은 대안이다.
-
-- **추천 대상**: 족냉이 심한 사람, 한파 시즌 아침 출근 전 발 예열, 부모님 효도 선물
-- **선물하기 링크**: [카카오 선물하기로 모리츠 양한마리 발 찜질기 선물하기 (22,900원)](https://gift-link.kakao.com/c/h6TjVmdP)
-
-이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.
 
 ## 자주 묻는 질문
 
@@ -285,10 +271,10 @@ PTC(Positive Temperature Coefficient) 소자는 온도가 일정 수준 이상 �
 
 ## 같이 보면 좋은 글
 
-- [고용량 멀티탭 과부하 방지 가이드](/posts/overload-protection-high-capacity-power-strip-guide/) — 정격 계산과 차단 기능 선택 기준
+- [고용량 멀티탭 과부하 방지 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/) — 정격 계산과 차단 기능 선택 기준
 - [전기요·전기매트 비교 가이드](/posts/electric-heating-blanket-carbon-mat-comparison-guide/) — 저전력 난방의 기본기
-- [손난로·핫팩 비교 가이드](/posts/winter-portable-hand-warmer-heat-pack-comparison-guide/) — 충전식 온열템 선택법
+- [손난로·핫팩 비교 가이드](/posts/winter-heated-vest-types-battery-safety-guide/) — 충전식 온열템 선택법
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 방 전체 난방의 주전자
-- [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 보일러 설정 절약법
+- [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 보일러 설정 절약법
 - [실내 난방텐트 vs 단열커튼 가이드](/posts/indoor-heating-tent-vs-thermal-curtain-comparison-guide/) — 난방 부하를 줄이는 구조 개선
-- [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/) — 난방과 습기 관리
+- [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 난방과 습기 관리

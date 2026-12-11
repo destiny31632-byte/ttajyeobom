@@ -251,4 +251,4 @@ firstPublishedAt: 2026-12-08T08:40:00+09:00
 
 ## 난방비가 모자라면 함께 볼 글
 
-바우처로 모자라는 부분은 사용 습관에서 나온다. 보일러를 외출 모드로 두는 것과 완전히 끄는 것 중 어느 쪽이 싼지는 [보일러 외출 모드와 끄기의 손익분기 계산](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)에서 가스 사용량으로 비교했다. 전기요금 구조가 궁금하면 [2026년 주택용 전기요금 계산](/posts/2026-household-electricity-bill-calculation-guide/)과 [겨울 난방비 절약 순서](/posts/winter-heating-cost-saving-guide/)를 이어서 보면 된다.
+바우처로 모자라는 부분은 사용 습관에서 나온다. 보일러를 외출 모드로 두는 것과 완전히 끄는 것 중 어느 쪽이 싼지는 [보일러 외출 모드와 끄기의 손익분기 계산](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)에서 가스 사용량으로 비교했다. 전기요금 구조가 궁금하면 [2026년 주택용 전기요금 계산](/posts/2026-household-electricity-bill-calculation-guide/)과 [겨울 난방비 절약 순서](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)를 이어서 보면 된다.

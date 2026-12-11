@@ -2,10 +2,10 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "Codex: official-source comparison",
-  "checkedAt": "2026-12-07T19:39:00+09:00",
-  "contentSha256": "abd057863cbf83d496d2638f7503af3575f391e0e7bed47bdf5e8f166885cf17",
+  "checkedAt": "2026-12-11T13:05:00+09:00",
+  "contentSha256": "b0bae749c1042648a379c483fd9cd703ffea33783bfc6564b25137f5ea2547a6",
   "researchSha256": "47d5a499bc6cc0ac85f6825b2a3c1331afe3ad99d409add989a1913b3ac46eb8",
   "method": "2026-12-07 색인 복구 작업: 체크리스트 뒤에 해외 결제액이 카드 소득공제 사용금액에서 빠진다는 안내와 신용카드 소득공제 가이드 내부링크 1개를 추가했다. 본문 수치·결론은 바꾸지 않았고, gate --online으로 인용 출처 전수 접속(HTTP 200)과 숫자 근거를 다시 확인했다. 조사 기록(automation/research)은 변경 없어 해시 그대로다.",
-  "renewedAt": "2026-11-14T22:05:00+09:00",
-  "renewalNote": "7-day validity renewal 2026-11-14 22:05 KST (Pickle). Basis: the only content change is a dead source URL — law.go.kr's /LSW/lumLsLinkPop.do link for 관세법 시행규칙 제45조 now returns HTTP 404, so it was replaced with the current 관세법 시행규칙 page on law.go.kr (HTTP 200, checked 2026-11-14). No fact text, number or claim was changed; the 150달러 자가사용 면세 provision is the same. All other cited sources re-checked by the deploy gate (--online) on the same commit."
+  "renewedAt": "2026-12-11T04:05:00.945567Z",
+  "renewalNote": "2026-12-11 13:05 KST 따져봄 핵심 55편 품질 대개편(얇은 중복 글 내림) 검증 갱신. 이 글은 유지 대상으로 남겨 본문에서 카카오 선물 추천·중복 제휴 문구를 걷어내고 내부링크를 남는 글로 바꿨으며, 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처 7개를 다시 확인했고 404는 없었다. 경고는 응답 없음 customs.go.kr 정도였다. 조사 기록(research)과 본문 해시를 새 값으로 맞춰 승인한다."
 }

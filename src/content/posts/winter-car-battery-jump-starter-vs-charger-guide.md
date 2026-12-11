@@ -222,5 +222,5 @@ summary:
 - 블랙박스는 상시전원 대신 주차 모드로 전환하고, 장기 주차 시에는 일주일에 한 번 이상 10분 이상 운행한다.
 - 점프 케이블 연결 순서(+극 먼저, -극 접지, 역순 분리)를 숙지하고, 지하주차장이 많다면 스마트 집게 달린 점프스타터를, 집에 콘센트 환경이 있다면 펄스 복구 충전기를 먼저 장만한다.
 - 점프스타터·보조배터리는 KC 인증 제품으로 고르고 완충 후에는 플러그를 뽑아 직사광선을 피해 보관한다.
-- 겨울철 차비 절약 전체 계획은 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)에 정리돼 있고, 블랙박스·대시캠 등 차량 전장품을 늘릴 때는 [고용량 멀티탭·과부하 가이드](/posts/overload-protection-high-capacity-power-strip-guide/)로 콘센트 쪽 안전도 함께 점검한다.
-- 차와 함께 집도 겨울 준비가 필요하다. [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/), [창문 단열 뽁뽁이·문풍지 가이드](/posts/window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide/), [벽 결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/)가 이어진다.
+- 겨울철 차비 절약 전체 계획은 [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에 정리돼 있고, 블랙박스·대시캠 등 차량 전장품을 늘릴 때는 [고용량 멀티탭·과부하 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/)로 콘센트 쪽 안전도 함께 점검한다.
+- 차와 함께 집도 겨울 준비가 필요하다. [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/), [창문 단열 뽁뽁이·문풍지 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/), [벽 결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)가 이어진다.

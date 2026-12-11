@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-heated-vest-types-battery-safety-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "겨울 발 시림 팩트: 수면양말 신을수록 발 시린 기화열 역풍, 사무실 충전식 발열 깔창 vs 풋워머 비교"
 description: "발 시림의 원인을 공식 자료로 따졌습니다. 두꺼운 수면양말이 발을 더 시리게 만드는 기화열 원리, 수족냉증 방치와 레이노증후군 위험, 메리노울 울 양말의 흡습발열 구조, USB 발열 깔창과 온열 풋워머의 소비전력·저온화상·화재 안전 비교까지 정리했습니다."
 pubDate: 2026-11-07T08:30:00+09:00

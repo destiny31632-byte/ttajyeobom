@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-car-windshield-frost-prevention-cover-vs-spray-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "겨울철 앞유리 김서림·유막 제거: 발수코팅 vs 김서림 방지제 vs 동계 워셔액"
 description: "현대·기아 취급설명서는 앞유리 발수 코팅을 '바를 것'이 아니라 '지울 것'으로 적었습니다. 김서림·유막·성에를 갈라서 처리하는 순서와, 김서림 방지제 21개 중 10개가 기준을 넘었던 조사, 세 제품의 단가 계산을 정리했습니다."
 pubDate: 2026-11-15T08:30:00+09:00

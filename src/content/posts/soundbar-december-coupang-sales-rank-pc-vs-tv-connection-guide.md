@@ -135,7 +135,7 @@ images:
 generation:
   method: manual
 author: editor
-draft: false
+draft: true
 firstPublishedAt: 2026-12-06T12:55:00+09:00
 ---
 

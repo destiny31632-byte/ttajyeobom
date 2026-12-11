@@ -2,13 +2,13 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(정기 발행 루틴)",
-  "checkedAt": "2026-12-10T08:00:00+09:00",
-  "contentSha256": "7593e51c920d2c19e5bb3726b012c4fd8e40a66e854fddca3d0f560601275bec",
+  "checkedAt": "2026-12-11T13:05:00+09:00",
+  "contentSha256": "b72c3bdc9066f3485b491261ab983a91b894b554aaac8aec112aab2da118a2ea",
   "researchSha256": "0dc75bf04990aeba92894aa6f58bbf1a4df6cc9f0d73f0d3523019382bacc398",
   "method": " Renewed on 2026-11-13: the post and research file are byte-identical to the previously approved versions (content and research hashes match), the KCA comparison page and the EPA humidifier fact sheet were re-fetched and return HTTP 200, and the key figures were re-read from the source notes - 13 products tested, humidification output 182 to 606 ml/h (3.3 times spread), annual maintenance cost 4,640 to 6,420 won for ultrasonic versus 72,750 to 91,070 won for steam, steam at 99 degrees, noise 37 to 62 dB - so the approval is renewed without changing any claim. Re-checked on 2026-11-20 for the seven-day window: all 15 source URLs answered 200, and the Korea Consumer Agency consumer-magazine page was read again, still showing the 13-product test (1,000-consumer survey, 182 to 606 ml/h, up to 3.3 times, 12.9 to 42.9 square metres of coverage), the annual upkeep ranges (ultrasonic 4,640 to 6,420 won, heating 72,750 to 91,070 won, evaporative 5,330 to 108,330 won, hybrid 15,780 to 189,290 won), 37 to 62 dB noise and the 99 degree steam of the three heating models with 55 degree surfaces. Body and research files are unchanged.",
   "note": "2026-11-27 12:40 KST 7일 검증 갱신: 공식 출처를 gate --online으로 재확인했다. 한전 페이지 1건은 응답 없음 경고가 남았으나 다른 출처는 정상이며, 본문·조사 기록 해시는 바꾸지 않았다.",
-  "renewedAt": "2026-12-04T03:33:00.000Z",
-  "renewalNote": "2026-12-04 12:33 KST 7일 검증 갱신(피클 점심 발행 루틴): 승인본과 본문·조사 기록 해시 동일, gate --online 재접속에서 한전 요금 안내 페이지(home.kepco.co.kr) 1건이 응답 없음으로 표시됐으나 같은 수치를 담은 다른 인용 출처는 정상 응답했고 404는 없었다. 본문 수치는 유지한다.",
+  "renewedAt": "2026-12-11T04:05:00.945567Z",
+  "renewalNote": "2026-12-11 13:05 KST 따져봄 핵심 55편 품질 대개편(얇은 중복 글 내림) 검증 갱신. 이 글은 유지 대상으로 남겨 본문에서 카카오 선물 추천·중복 제휴 문구를 걷어내고 내부링크를 남는 글로 바꿨으며, 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처 15개를 다시 확인했고 404는 없었다. 경고는 응답 없음 home.kepco.co.kr 정도였다. 조사 기록(research)과 본문 해시를 새 값으로 맞춰 승인한다.",
   "recheckedAt": "2026-12-09T23:14:01.682604Z",
   "recheck": "12-10 색인 복구: 제목을 가습기 초음파·가열식 차이로 앞자리 배치하고 설명을 소비자원 13개 제품 시험 기준으로 다시 썼다. 같이 보면 좋은 글에 공기청정기 CADR·필터 계산 내부링크를 추가했고, 본문 수치는 12-04 확인분 그대로다."
 }

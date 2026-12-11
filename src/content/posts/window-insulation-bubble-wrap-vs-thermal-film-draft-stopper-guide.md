@@ -62,7 +62,7 @@ featured: true
 ymyl: low
 volatility: medium
 reviewBy: 2027-01-28
-draft: false
+draft: true
 summary:
   - "창문을 통한 열손실은 30%로 지붕(16%)과 벽체(15%)보다 크고, 창호의 열관류율은 벽체보다 7배 이상 큽니다."
   - "에어캡(뽁뽁이)과 두꺼운 커튼·문풍지 단열은 실내 온도를 약 2~3℃ 높이는 효과가 한국에너지공단에 의해 안내됩니다."

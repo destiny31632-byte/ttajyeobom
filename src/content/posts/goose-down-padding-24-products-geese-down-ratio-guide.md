@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-bedding-microfiber-vs-goose-down-vs-allergy-care-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "구스다운 패딩 24종 중 5종은 거위털 80% 미달, 2종은 오리털이었다"
 description: "소비자원이 패션플랫폼 4사 구스다운 패딩 24종을 시험했다. 거위털 80% 기준에 5종이 미달했고 2종은 오리털이었다. 라벨에서 걸러내는 순서와 2026년 11월 쿠팡 실판매 3종 가격을 정리했다."
 pubDate: 2026-11-17T08:05:00+09:00

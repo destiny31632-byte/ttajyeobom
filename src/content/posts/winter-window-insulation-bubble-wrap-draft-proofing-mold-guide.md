@@ -219,26 +219,6 @@ sources:
 | 7. 환기·닦기 | 맞통풍 하루 2번 이상, 아침 결로수 즉시 닦기 | 24에서48시간 건조 룰 |
 | 8. 봄철 철거 | 습한 날 피해 그늘 건조 후 보관, 실리콘·벽지 상태 재촬영 | 퇴실 대비 |
 
-## 🎁 오늘의 선물 추천: 틈새바람을 잡는 방한 케어템 2선
-
-이번 글 주제와 직결되는 틈막이·방한 아이템 두 가지를 카카오 선물하기 큐레이터 전용 링크로 발급해 뒀다. 혼자 사는 방의 겨울 준비물로, 부모님 방 창문 선물로 모두 격이 맞는 구성이다.
-
-### 1. 레토 실리콘 문풍지 5M 사계절 외풍차단
-
-미닫이창 중첩부와 개폐부에 잘리지 않고 필요한 만큼 잘라 쓰는 실리콘 문풍지다. 이번 글의 실측 논리(기밀 부자재로 침기 82에서89% 저감)를 가장 싼 비용으로 재현하는 조합이고, 잘라 쓰는 길이 방식이라 창틀 두께를 실측해 붙이는 이번 글의 요령과 그대로 맞물린다. 확인일 기준 7,900원, 무료배송.
-
-- **추천 대상**: 미닫이창 자취방, 창가가 유독 춥다고 느끼는 방
-- **선물하기 링크**: [카카오 선물하기로 레토 실리콘 문풍지 선물하기 (7,900원)](https://gift-link.kakao.com/c/DhNi0g6j)
-
-### 2. 카르닉 후드 넥워머 GW 바라클라바
-
-창가 바람을 막았어도 목에서 열이 빠지면 체감온도는 그대로다. 후드와 바라클라바가 결합된 넥워머로 위시 수가 4,034개가 쌓인 겨울 생존템이고, M에서 XL까지 사이즈를 고를 수 있다. 확인일 기준 15,900원, 무료배송.
-
-- **추천 대상**: 창가 책상에서 공부하는 사람, 겨울 출퇴근·등교 선물
-- **선물하기 링크**: [카카오 선물하기로 카르닉 후드 넥워머 선물하기 (15,900원)](https://gift-link.kakao.com/c/12crFPXn)
-
-이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.
-
 ## 자주 묻는 질문
 
 ### 뽁뽁이만 붙이면 외풍이 막히나요?
@@ -279,9 +259,9 @@ sources:
 
 ## 같이 보면 좋은 글
 
-- [창문 단열 뽁뽁이 vs 투명 단열필름 vs 창틀 문풍지 비교](/posts/window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide/) — 세 가지 소재 선택 기준의 전체 비교
-- [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/) — 벽면 결로의 원인과 대처
-- [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 단열과 난방 요금을 함께 잡는 구조
+- [창문 단열 뽁뽁이 vs 투명 단열필름 vs 창틀 문풍지 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 세 가지 소재 선택 기준의 전체 비교
+- [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 벽면 결로의 원인과 대처
+- [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 단열과 난방 요금을 함께 잡는 구조
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 한파 주의보의 다른 적, 보일러 동결
 - [겨울 전기히터·온풍기 전기세 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/) — 보조 난방기 누진 계산
 - [보일러 외출모드·재가동 난방비 계산](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 단열 다음에 새는 돈, 난방비로 확인

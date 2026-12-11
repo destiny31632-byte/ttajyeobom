@@ -110,12 +110,6 @@ sources:
     type: government
     accessed: 2026-11-09
     note: "가습량 182–606ml/h, 연간 전기요금 초음파 4,640–6,420원·가열식 72,750–91,070원, 가열식 99℃, 세균 방출 시험 결과, 물 외 첨가물 금지"
-  - title: "선물하기 큐레이터"
-    url: "https://gift.kakao.com/curator"
-    publisher: "카카오 선물하기"
-    type: official
-    accessed: 2026-11-09
-    note: "큐레이터 수수료 9% 프로모션, 오아 무선 미니 가습기 선물패키지 27,900원"
 ---
 
 겨울이 되면 아침에 머리가 지끈거린다는 사람이 늘어난다. 창문은 꼭 닫혀 있고, 공기청정기는 밤새 돌아가고 있었다. "공기 좋게 해놨는데 왜?" 싶지만, 공기청정기가 잘하는 일과 못하는 일은 정확히 갈린다. 미세먼지는 걸러도, 사람이 내쉰 이산화탄소는 거의 그대로 방 안에 남는다.
@@ -299,15 +293,6 @@ sources:
 4. 가습기 수조를 비우고 중성 세제로 닦는다. 물은 매일 갈아준다.
 5. 환기 후 습도가 40–50%에 들어오는지 확인한다. 60%를 넘으면 가습 시간을 줄인다.
 
-## 오늘의 선물 추천: 습도 관리 선물
-
-겨울에 집들이나 직장 동료 선물을 준비한다면, 습도와 온도를 관리하는 물건이 실용적이다. 확인일 기준으로 카카오 선물하기에서 판매 중인 무선 미니 가습기 선물패키지(27,900원)를 골랐다. 조명 무드등이 붙어 있어 책상이나 침실에 두기 좋고, 선물 포장이 기본이다.
-
-- **추천 대상**: 집들이, 신혼부부, 건조한 사무실에서 일하는 직장 동료
-- **선물하기 링크**: [카카오 선물하기로 오아 무선 미니 가습기 선물패키지 보기 (27,900원)](https://gift-link.kakao.com/c/9rNUCeSC)
-
-이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.
-
 ## 자주 묻는 질문
 
 ### Q1. 공기청정기만으로 하루를 보내도 괜찮나요?
@@ -342,4 +327,4 @@ sources:
 
 18–20℃는 건강과 에너지 절감을 함께 고려한 범위다. 추우면 온도를 올리기보다 내복을 입고 양말을 신어 체감온도를 높이는 편이 난방비에 유리하다. 다만 어르신, 영유아, 만성질환자가 있는 집은 더 높은 온도가 필요할 수 있으므로 이 기준을 그대로 적용하지 않는다.
 
-겨울철 결로와 곰팡이 대응이 궁금하다면 [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/)와 [창문 뽁뽁이·단열시트 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)를 함께 보면 순서가 잡힌다. 가습기 방식별 전기요금은 [가습기 종류별 비교](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)에서 더 자세히 다뤘다. 환기로 빠져나가는 열이 고지서에 얼마로 붙는지는 [도시가스 요금 계산](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)과 [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/)에서 같은 방식으로 계산해 두었다.
+겨울철 결로와 곰팡이 대응이 궁금하다면 [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)와 [창문 뽁뽁이·단열시트 비교](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)를 함께 보면 순서가 잡힌다. 가습기 방식별 전기요금은 [가습기 종류별 비교](/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/)에서 더 자세히 다뤘다.

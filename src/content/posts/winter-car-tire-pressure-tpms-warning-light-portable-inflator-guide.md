@@ -255,33 +255,6 @@ summary:
 
 최대 압력 150psi, 배터리 2000mAh 이상(대용량은 6000에서 8000mAh), 설정 압력 자동 정지, Type-C 충전, 노즐 3종 구성이 표준이고, 승용차 기준이라면 오토스톱 정밀도가 가장 큰 차이를 만든다.
 
-## 오늘의 선물 추천: 이번 주 눈길 1티어 큐레이션 3선
-
-차를 정비해두는 일과 별개로, 겨울밤 집을 따뜻하게 만드는 선물도 곁들이면 좋습니다. 카카오톡 선물하기 실시간 데이터와 큐레이터 구매 지표를 기준으로 이번 주 1티어 3가지를 골랐습니다.
-
-### 1. 한일의료기 탄소열선 카본 물세탁 고급형 전기요 전기매트
-
-겨울잠 준비의 정답. 탄소열선 카본 발열에 물세탁이 되는 관리성까지 갖췄고, 확인일 기준 최대혜택가 30,000원(판매가 33,000원, 17% 할인)이라 첫 겨울용 선물 부담이 없습니다.
-
-- **추천 대상**: 새집·자취 지인, 부모님 방한 용품
-- **선물하기 링크**: [카카오 선물하기로 한일의료기 전기요 선물하기](https://gift-link.kakao.com/c/YPj7XdaD)
-
-### 2. 부이 바디 에어 드라이어(+헤어타올 증정)
-
-욕실 문턱을 없애는 선물. 저소음 4계절용으로 어린이 목욕과 산후 관리에 쓰이는 대표 겨울 가전이고, 확인일 기준 최대혜택가 36,810원(판매가 43,900원, 12% 할인)입니다.
-
-- **추천 대상**: 아기 있는 집, 산모·조산후보, 어르신 간병 가정
-- **선물하기 링크**: [카카오 선물하기로 부이 바디 에어 드라이어 선물하기](https://gift-link.kakao.com/c/lHJeWpFr)
-
-### 3. 단미 휴대용 미니 라면포트 멀티쿠커
-
-자취방의 1인 가구 필수템. 라면부터 계란찜까지 되는 미니 멀티쿠커로, 확인일 기준 25,900원(10% 할인)이라 회사 조르기 선물 가격대의 정답입니다.
-
-- **추천 대상**: 자취생, 대학생, 1인 가구 동료
-- **선물하기 링크**: [카카오 선물하기로 단미 미니 라면포트 선물하기](https://gift-link.kakao.com/c/VnClYJ1S)
-
-이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.
-
 ## 결론: 경고등은 무시하지 말고, 재서 넣는다
 
 정리하면 이렇습니다. 겨울 아침의 TPMS 경고등은 기온이 10도 내려갈 때마다 1에서 2psi씩 빠지는 자연감압이 흔한 원인이지만, 점등 기준이 20퍼센트나 150kPa라는 것은 이미 상당한 양이 빠졌다는 뜻입니다. 저공기압 상태로 고속도로에 오르면 150km/h 전후에서 스탠딩 웨이브가 만들어 파열과 전복으로 이어지고, 젖은 노면 제동거리는 28.6퍼센트 부족만으로 2.2m가 늘어난 실측값이 있습니다. 대응은 단 세 가지입니다. 주행 3시간 뒤 냉간 상태에서 재고, 겨울철에는 기준보다 10퍼센트 높이되 45psi를 넘기지 않고, 월 1회 점검을 습관으로 만듭니다. 그 세 가지가 번거로운 날을 위해 트렁크에 두는 것이 오토스톱 기능의 휴대용 전동 에어펌프입니다.
@@ -291,7 +264,7 @@ summary:
 - [겨울철 스노우체인 비교 가이드](/posts/winter-car-snow-chains-fabric-socks-spray-winter-tires-comparison-guide/) — 빙판길 제동거리와 체인 선택
 - [겨울철 자동차 배터리 방전 대비 가이드](/posts/winter-car-battery-jump-starter-vs-charger-guide/) — 급랭기 배터리 관리
 - [앞유리 성에·결로 예방 가이드](/posts/winter-car-windshield-frost-prevention-cover-vs-spray-guide/) — 아침 출근길 시야 확보
-- [겨울 난방비 절약 가이드](/posts/winter-heating-cost-saving-guide/) — 집안 온도 관리 비용
-- [결로·곰팡이 예방 가이드](/posts/winter-wall-condensation-mold-prevention-guide/) — 습기 관리
-- [전기요·전기매트 비교 가이드](/posts/winter-electric-heating-pad-mat-fire-safety-emf-care-guide/) — 겨울잠 안전 수칙
+- [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 집안 온도 관리 비용
+- [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 습기 관리
+- [전기요·전기매트 비교 가이드](/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/) — 겨울잠 안전 수칙
 - [겨울철 히터 냉각수·서모스탯 점검](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/) — 한파 아침 차량 점검 순서

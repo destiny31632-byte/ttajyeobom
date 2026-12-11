@@ -45,7 +45,7 @@ featured: true
 ymyl: low
 volatility: medium
 reviewBy: 2027-01-28
-draft: false
+draft: true
 summary:
   - "미니 온풍기는 3초 발열이 장점이지만 소비전력이 1,000W~2,000W로 가장 크고 팬 소음이 40~50dB에 달합니다."
   - "컨벡터는 자연 대류 방식이라 무소음·무취이고 1,000W~1,500W로 유지비가 가장 낮습니다."

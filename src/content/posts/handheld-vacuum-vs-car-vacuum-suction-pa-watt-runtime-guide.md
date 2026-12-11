@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/cordless-vacuum-battery-replacement-cost-runtime-warranty-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "핸디 청소기 vs 차량용 청소기: 18,000Pa·35분 표기가 반씩 어긋나는 이유"
 description: "차량용 청소기의 6,000mAh·100W·최대 35분은 동시에 성립하지 않습니다. 배터리 22.2Wh로 계산하면 최대 출력에서 13분, 35분은 평균 38W일 때입니다. Pa와 W의 차이, 시거잭 180W 한계, 3만원대와 9만원대의 차이를 숫자로 정리했습니다."
 pubDate: 2026-11-15T19:40:00+09:00

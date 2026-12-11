@@ -16,7 +16,7 @@ secondaryQueries:
   - 저장소 센스 다운로드 폴더
   - OneDrive 공간 확보
 author: editor
-draft: false
+draft: true
 ymyl: low
 volatility: medium
 reviewBy: 2027-01-10

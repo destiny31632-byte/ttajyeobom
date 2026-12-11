@@ -198,7 +198,7 @@ generation:
 
 **둘째, 실외기가 숨 쉬게 두는 것이다.** LG 매뉴얼은 실외기 공기토출구가 장애물로 막히면 소음이 커지고 찬바람이 나오지 않으며 에너지가 낭비된다고 적고 있다. 원룸 베란다 실외기실에 에어컨을 넣어 두고 루버를 닫아 버리면 히트펌프가 열을 버릴 곳이 없어진다. 난방할 때는 실외기실 환기구를 열어 두는 편이 낫다.
 
-**셋째, 문풍지와 단열로 필요한 열 자체를 줄이는 것이다.** 같은 20도를 유지해도 새는 틈이 많으면 에어컨은 더 오래 돌아간다. 창문 틈새와 유리 표면 온도를 다루는 방법은 [창문 뽁뽁이 단열과 결로 대응](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)에, 보일러 설정별 가스비 차이는 [보일러 외출모드와 실내온도 비교](/posts/boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide/)에 정리해 두었다.
+**셋째, 문풍지와 단열로 필요한 열 자체를 줄이는 것이다.** 같은 20도를 유지해도 새는 틈이 많으면 에어컨은 더 오래 돌아간다. 창문 틈새와 유리 표면 온도를 다루는 방법은 [창문 뽁뽁이 단열과 결로 대응](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)에, 보일러 설정별 가스비 차이는 [보일러 외출모드와 실내온도 비교](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)에 정리해 두었다.
 
 ## 영하 10도 아래에서 계산이 뒤집힌다
 
@@ -232,7 +232,7 @@ generation:
 | 하루 종일 방을 비우고 저녁에만 쓴다 | 보일러 |
 | 한두 시간만 한 곳을 데운다 | 에어컨 난방 |
 
-숫자만 보면 에어컨 난방은 "전기요금이 2단계 이하일 때만 쓰는 보조 난방"이다. 누진 3단계에 걸쳐 있는 집이라면 보일러를 켜고, 대신 보일러 설정과 단열로 가스 사용량을 줄이는 쪽이 낫다. 보일러 가스비 계산 방식은 [도시가스 고지서 계산과 설정별 차이](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에, 난방비 전반의 절약 순서는 [겨울 난방비 절약법](/posts/winter-heating-cost-saving-guide/)에 정리해 두었다.
+숫자만 보면 에어컨 난방은 "전기요금이 2단계 이하일 때만 쓰는 보조 난방"이다. 누진 3단계에 걸쳐 있는 집이라면 보일러를 켜고, 대신 보일러 설정과 단열로 가스 사용량을 줄이는 쪽이 낫다. 보일러 가스비 계산 방식은 [도시가스 고지서 계산과 설정별 차이](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에, 난방비 전반의 절약 순서는 [겨울 난방비 절약법](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에 정리해 두었다.
 
 ## 자주 묻는 질문
 

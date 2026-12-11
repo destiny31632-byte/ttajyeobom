@@ -173,7 +173,7 @@ author: editor
 - 배터리를 살 때는 정품인지, 셀이 같은 규격인지 확인한다. 호환 배터리는 보증이 적용되지 않는 경우가 많다.
 - 겨울에는 충전기를 난방이 되는 실내에 두고, 완전 방전 상태로 오래 두지 않는다.
 
-거실 청소를 로봇에 맡기고 핸디는 틈새용으로 쓰는 식으로 역할을 나누면 배터리 부담도 줄어든다. [겨울철 원룸 빨래 건조 해결법](/posts/winter-laundry-drying-mini-dryer-vs-dehumidifier-guide/)처럼 집 안 가전을 용도로 나눠 고르는 방법은 다른 글에서 다뤘다.
+거실 청소를 로봇에 맡기고 핸디는 틈새용으로 쓰는 식으로 역할을 나누면 배터리 부담도 줄어든다. [겨울철 원룸 빨래 건조 해결법](/posts/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide/)처럼 집 안 가전을 용도로 나눠 고르는 방법은 다른 글에서 다뤘다.
 
 ## 자주 묻는 질문
 
@@ -203,11 +203,11 @@ author: editor
 
 ### Q7. 흡입력 표시가 Pa인 제품은 배터리도 약한가?
 
-표시 단위와 배터리는 별개다. 다만 파스칼(Pa)은 진공도라 흡입력 비교에 쓸 수 없고, 2025년 소비자원 시험에서 Pa로 18,000에서 48,000까지를 표시한 6개 제품의 실제 최대흡입력은 58W에서 160W였다. 표시 단위를 읽는 법은 [핸디 청소기와 차량용 청소기의 Pa·W 차이](/posts/handheld-vacuum-vs-car-vacuum-suction-pa-watt-runtime-guide/)에 정리했다.
+표시 단위와 배터리는 별개다. 다만 파스칼(Pa)은 진공도라 흡입력 비교에 쓸 수 없고, 2025년 소비자원 시험에서 Pa로 18,000에서 48,000까지를 표시한 6개 제품의 실제 최대흡입력은 58W에서 160W였다. 표시 단위를 읽는 법은 [핸디 청소기와 차량용 청소기의 Pa·W 차이](/posts/cordless-vacuum-battery-replacement-cost-runtime-warranty-guide/)에 정리했다.
 
 ### Q8. 물걸레 겸용 제품도 배터리 값이 비슷한가?
 
-물걸레 겸용은 회전 구동이 붙어 전력 사용이 늘고, 배터리 용량이 큰 제품이 많아 교체비도 올라가는 경향이 있다. 물걸레청소기의 사용시간과 소음 차이는 [물걸레청소기 회전식·왕복식 비교](/posts/wet-mop-cleaner-rotary-vs-reciprocating-runtime-noise-guide/)에서 따로 다뤘다.
+물걸레 겸용은 회전 구동이 붙어 전력 사용이 늘고, 배터리 용량이 큰 제품이 많아 교체비도 올라가는 경향이 있다. 물걸레청소기의 사용시간과 소음 차이는 [물걸레청소기 회전식·왕복식 비교](/posts/cordless-vacuum-battery-replacement-cost-runtime-warranty-guide/)에서 따로 다뤘다.
 
 ## 마무리
 

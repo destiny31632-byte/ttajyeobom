@@ -237,4 +237,4 @@ sources:
 - 1회 세탁비용을 내 세탁량으로 다시 계산한다. 4kg 기준 157원부터 950원, 7kg 기준 314원부터 950원이다.
 - 2026년 11월 23일 기준 퍼실 17,820원(40개입), 비트 15,900원(42개입), 커클랜드 25,560원(140개입)이며, 결제 전에 할인 조건과 배송일을 당일로 다시 확인한다.
 
-겨울철 패딩과 다운 제품의 세탁·건조 방법은 [겨울 패딩 세탁 가이드](/posts/winter-goose-down-padding-wash-dry-cleaning-laundry-care-guide/)에, 실내 건조와 곰팡이 냄새 대응은 [미니 건조기와 제습기 비교](/posts/winter-laundry-drying-mini-dryer-vs-dehumidifier-guide/)에 정리했다. 기능성 내복처럼 소재가 예민한 옷의 세탁 기준은 [히트텍 계열 내복 세탁 가이드](/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/)에서 이어서 볼 수 있다.
+겨울철 패딩과 다운 제품의 세탁·건조 방법은 [겨울 패딩 세탁 가이드](/category/home/)에, 실내 건조와 곰팡이 냄새 대응은 [미니 건조기와 제습기 비교](/posts/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide/)에 정리했다. 기능성 내복처럼 소재가 예민한 옷의 세탁 기준은 [히트텍 계열 내복 세탁 가이드](/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/)에서 이어서 볼 수 있다.

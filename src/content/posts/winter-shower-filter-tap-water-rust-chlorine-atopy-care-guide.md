@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/portable-water-purifier-5-products-filter-annual-cost-8-5x-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "겨울 등드름·가려움 원인, 뜨거운 물? 수돗물 잔류염소와 샤워기 필터 비교"
 description: "겨울철 뜨거운 샤워가 피부 장벽을 무너뜨리는 정도를 41.29℃ 실험 수치로 확인하고, 수돗물 잔류염소 0.1–4.0 mg/L 기준과 샤워 중 트리할로메탄 흡입 노출, 녹물 5마이크론 세디먼트 필터와 비타민C 겔 필터의 작용 원리를 공식 자료로 비교했습니다."
 pubDate: 2026-11-11T08:00:00+09:00

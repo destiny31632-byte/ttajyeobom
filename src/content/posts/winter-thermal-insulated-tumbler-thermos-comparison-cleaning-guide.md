@@ -111,7 +111,7 @@ featured: true
 ymyl: medium
 volatility: medium
 reviewBy: 2027-01-31
-draft: false
+draft: true
 summary:
   - "'6시간 보온' 표시는 시험 조건(시간·용량·입구 지름)마다 기준이 다르다. JIS S 2006 기준 스테인리스 휴대용은 0.4–0.6L에서 6시간 66–70℃ 이상이 합격선이다."
   - "서울YWCA 13종 시험에서 보온·보냉 1등은 써모스(캐리 루프)였고, 밀폐형이 준밀폐형보다 우수했으며 제품 간 보온 온도가 최대 17.3℃ 차이 났다."

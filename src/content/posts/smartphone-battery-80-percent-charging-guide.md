@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-smartphone-battery-cold-weather-power-bank-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "스마트폰 배터리 80% 충전, 꼭 해야 할까? 아이폰·갤럭시·픽셀 비교"
 description: "스마트폰 배터리를 항상 80%까지만 충전해야 하는지, 100% 충전과 밤샘 충전은 괜찮은지 정리했습니다. 아이폰·갤럭시·픽셀의 충전 제한 설정과 발열을 줄이는 방법까지 비교합니다."
 pubDate: 2026-10-02T13:30:00+09:00

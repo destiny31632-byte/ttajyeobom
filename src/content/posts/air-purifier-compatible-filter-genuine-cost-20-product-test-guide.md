@@ -173,8 +173,6 @@ author: editor
 
 대명필터 삼성 큐브 AX47N9980SSD 세트는 44,000원이다. 무료배송이고 11월 20일 도착 예정이다. 시험에 쓰인 제품과 같은 CFX-H170D 모델이고, 유해가스와 미세먼지를 모두 통과한 2개 중 하나다. 12개월 주기라 연 44,000원이면 끝난다. 세 제품을 다 사면 90,450원이지만, 하나를 고르는 기준은 명확하다. 탈취까지 필요하면 대명필터나 메이저필터, 미세먼지만 보면 필터모아다.
 
-* 이 글은 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.
-
 ## 사기 전에 확인할 네 가지
 
 1. 내 기기 모델명이 호환 목록에 있는지 본다. 시험 대상 브랜드의 호환 모델 수는 2종에서 150종까지 차이 난다. 바른필터와 베스트필터는 2종만 표시돼 있다.
@@ -182,7 +180,7 @@ author: editor
 3. 미세먼지 제거성능이 표시값의 90% 이상인지 본다. 8개가 여기 들어간다.
 4. 교체주기로 연간 비용을 계산한다. 13,000원짜리 필터가 3개월 주기면 연 73,848원이 된다.
 
-집의 공기 흐름까지 같이 보려면 [겨울 실내 환기 기준](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)을, 기기 용량을 다시 따져볼 생각이라면 [공기청정기 적용면적과 필터값 5년 계산](/posts/winter-air-purifier-cadr-filter-cost-guide/)을 함께 보면 된다. 창문에 결로가 끼는 집이라면 [겨울 결로와 곰팡이 대책](/posts/winter-wall-condensation-mold-prevention-guide/)도 같은 계절 문제다.
+집의 공기 흐름까지 같이 보려면 [겨울 실내 환기 기준](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)을, 기기 용량을 다시 따져볼 생각이라면 [공기청정기 적용면적과 필터값 5년 계산](/posts/air-purifier-compatible-filter-genuine-cost-20-product-test-guide/)을 함께 보면 된다. 창문에 결로가 끼는 집이라면 [겨울 결로와 곰팡이 대책](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)도 같은 계절 문제다.
 
 ## 자주 묻는 질문
 

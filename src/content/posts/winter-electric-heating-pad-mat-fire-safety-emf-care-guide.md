@@ -1,4 +1,6 @@
 ---
+draft: true
+# 2026-12-11 따져봄 품질 대개편: 얇은 중복·양산형 글로 판단해 내림. 이 주소는 /posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/ 로 301 처리한다(src/data/retired-posts.json). 되살리려면 이 draft 줄과 retired-posts.json 항목을 지운다.
 title: "겨울철 전기요·전기장판 화재·전자파 팩트: 라텍스 위 자연발화 위험과 EMF 인증 구분법, 저온화상 예방과 세탁 보관법"
 description: "전기요·전기장판은 겨울철 난방용품 화재의 64%를 차지합니다. 소방청·국립전파연구원·한국소비자원·국가기술표준원 공식 자료로 라텍스 축열 발화, EMF 전자파 인증 구분법, 저온화상 예방, 워셔블 세탁·보관법까지 따져봤습니다."
 pubDate: 2026-11-03T19:30:00+09:00
