@@ -243,3 +243,4 @@ sources:
 - [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 습도와 체감온도를 함께 다루는 절약 구조
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 난방 주전자인 보일러 관리
 - [겨울 공기청정기 CADR·필터값 계산](/posts/air-purifier-compatible-filter-genuine-cost-20-product-test-guide/) — 가습기와 함께 돌리는 공기청정기의 용량과 유지비
+- [휴대용 정수기 5종 필터 유지비](/posts/portable-water-purifier-5-products-filter-annual-cost-8-5x-guide/) — 물을 거르는 기기의 필터값이 연 34,900원과 297,900원으로 갈린 이유

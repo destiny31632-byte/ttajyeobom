@@ -272,6 +272,7 @@ PTC(Positive Temperature Coefficient) 소자는 온도가 일정 수준 이상 �
 ## 같이 보면 좋은 글
 
 - [전기요·전기매트 비교 가이드](/posts/electric-heating-blanket-carbon-mat-comparison-guide/) — 저전력 난방의 기본기
+- [사무실·원룸 발난로 비교](/posts/desk-foot-warmer-partition-heater-types-electricity-guide/) — 온풍기보다 좁게 데우는 파티션 히터·온열패드 전기세와 화재 기준
 - [손난로·핫팩 비교 가이드](/posts/winter-heated-vest-types-battery-safety-guide/) — 충전식 온열템 선택법
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 방 전체 난방의 주전자
 - [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 보일러 설정 절약법
