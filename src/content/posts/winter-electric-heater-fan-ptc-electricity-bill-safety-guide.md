@@ -2,7 +2,7 @@
 title: "온풍기 2,000W 하루 5시간이면 전기요금 24만 원, PTC·카본 화재 비교"
 description: "2만 원짜리 미니 온풍기도 2,000W면 주택용 누진 3단계에 들어갑니다. 하루 5시간 가동으로 원룸 전기요금이 어떻게 오르는지, PTC·카본·석영관 방식별 화재 위험까지 공식 자료로 따졌습니다."
 pubDate: 2026-11-06T08:10:00+09:00
-updatedDate: 2026-11-06T08:10:00+09:00
+updatedDate: 2026-12-12T12:30:00+09:00
 category: home
 tags:
   - 온풍기전기세
@@ -277,3 +277,4 @@ PTC(Positive Temperature Coefficient) 소자는 온도가 일정 수준 이상 �
 - [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 보일러 설정 절약법
 - [실내 난방텐트 vs 단열커튼 가이드](/posts/indoor-heating-tent-vs-thermal-curtain-comparison-guide/) — 난방 부하를 줄이는 구조 개선
 - [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 난방과 습기 관리
+- [크리스마스트리 추천과 KC 인증](/posts/christmas-tree-150cm-180cm-price-composition-kc-certification-guide/) — 트리 전구를 오래 켜 둘 때 배선·인증 확인

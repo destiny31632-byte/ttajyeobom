@@ -2,7 +2,7 @@
 title: "에너지바우처 12월 31일 마감, 1인 295,200원부터 4인 701,300원"
 description: "2026년 에너지바우처 신규 신청이 12월 31일 끝납니다. 소득기준과 세대원 특성 기준을 모두 갖춘 세대가 1인 295,200원부터 4인 701,300원을 받고, 1인 금액은 도시가스 월 50㎥ 기준 5.4개월치입니다."
 pubDate: 2026-12-08T08:40:00+09:00
-updatedDate: 2026-12-08T08:40:00+09:00
+updatedDate: 2026-12-12T12:30:00+09:00
 category: public
 tags:
   - 에너지바우처
@@ -251,4 +251,4 @@ firstPublishedAt: 2026-12-08T08:40:00+09:00
 
 ## 난방비가 모자라면 함께 볼 글
 
-바우처로 모자라는 부분은 사용 습관에서 나온다. 보일러를 외출 모드로 두는 것과 완전히 끄는 것 중 어느 쪽이 싼지는 [보일러 외출 모드와 끄기의 손익분기 계산](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)에서 가스 사용량으로 비교했다. 전기요금 구조가 궁금하면 [2026년 주택용 전기요금 계산](/posts/2026-household-electricity-bill-calculation-guide/)과 [겨울 난방비 절약 순서](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)를 이어서 보면 된다.
+바우처로 모자라는 부분은 사용 습관에서 나온다. 보일러를 외출 모드로 두는 것과 완전히 끄는 것 중 어느 쪽이 싼지는 [보일러 외출 모드와 끄기의 손익분기 계산](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)에서 가스 사용량으로 비교했다. 전기요금 구조가 궁금하면 [2026년 주택용 전기요금 계산](/posts/2026-household-electricity-bill-calculation-guide/)과 [겨울 난방비 절약 순서](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)를 이어서 보면 된다. 같은 12월 31일이 마감인 [2026년 국가건강검진](/posts/2026-national-health-screening-december-31-deadline-guide/)도 있어, 주민센터에 들른 김에 대상자 조회를 함께 해 두면 좋다.

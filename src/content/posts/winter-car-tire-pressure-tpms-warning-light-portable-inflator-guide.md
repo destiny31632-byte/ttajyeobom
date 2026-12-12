@@ -2,7 +2,7 @@
 title: "타이어 공기압 경고등, 영하권 아침에 켜지는 이유와 20퍼센트 기준"
 description: "영하권 아침 계기판의 타이어 공기압 경고등은 펑크가 아니라 기온 때문에 켜질 수 있습니다. 기온 10도 하강에 1에서 2psi 감소, 점등 기준 20퍼센트와 150kPa, 스탠딩 웨이브 파열 위험, 휴대용 전동 에어펌프 고르는 법까지 공식 자료로 따졌습니다."
 pubDate: 2026-11-05T08:35:00+09:00
-updatedDate: 2026-12-09T12:50:00+09:00
+updatedDate: 2026-12-12T12:30:00+09:00
 category: travel
 tags:
   - 타이어공기압경고등
@@ -268,3 +268,4 @@ summary:
 - [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 습기 관리
 - [전기요·전기매트 비교 가이드](/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/) — 겨울잠 안전 수칙
 - [겨울철 히터 냉각수·서모스탯 점검](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/) — 한파 아침 차량 점검 순서
+- [12월 자동차세 2기분 계산](/posts/december-car-tax-2nd-installment-displacement-age-electric-guide/) — 연말에 함께 오는 자동차 관련 지출

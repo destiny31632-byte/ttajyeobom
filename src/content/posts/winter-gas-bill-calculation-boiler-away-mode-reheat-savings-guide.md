@@ -2,7 +2,7 @@
 title: "도시가스 요금 계산 22.5268원/MJ, 100㎥ 106,056원·150㎥ 158,396원"
 description: "12월 가스 고지서가 여름의 4.8배가 되는 이유는 도시가스가 ㎥가 아니라 MJ로 과금되기 때문입니다. 서울 주택용 22.5268원/MJ와 기본요금 1,250원으로 30㎥ 32,779원·100㎥ 106,056원·150㎥ 158,396원을 계산하고, 외출모드와 실내온도로 5만 원 줄이는 순서를 정리했습니다."
 pubDate: 2026-11-10T08:00:00+09:00
-updatedDate: 2026-12-11T12:45:00+09:00
+updatedDate: 2026-12-12T12:30:00+09:00
 category: home
 tags:
   - 보일러외출모드
@@ -303,4 +303,4 @@ author: editor
 
 분배기 밸브다. 에너지공단 계산으로 월 25,923원으로 이 글의 항목 중 가장 크고, 비용이 0원이며, 5분이면 끝난다. 그다음이 온수 40℃(8,610원), 그다음이 1℃ 하향(5,150원) 순이다. 틈새 차단은 재료비가 들지만 두 달이면 회수되고, 남는 효과는 그 뒤로 계속 간다.
 
-겨울철 배관이 얼어 보일러가 멈추는 경우는 [보일러 온수·동파 대응 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/)에서 이어서 볼 수 있고, 난방을 켠 채 창을 닫아 두면 이산화탄소와 습도가 함께 올라가므로 하루 몇 번 얼마나 환기할지는 [겨울 환기·실내 적정온도 가이드](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)에 숫자로 정리했다.
+겨울철 배관이 얼어 보일러가 멈추는 경우는 [보일러 온수·동파 대응 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/)에서 이어서 볼 수 있고, 난방을 켠 채 창을 닫아 두면 이산화탄소와 습도가 함께 올라가므로 하루 몇 번 얼마나 환기할지는 [겨울 환기·실내 적정온도 가이드](/posts/winter-indoor-ventilation-co2-humidity-heating-guide/)에 숫자로 정리했다. 가스요금에서 온수 몫이 궁금하면 [샤워 한 번에 드는 가스비](/posts/winter-shower-hot-water-cost-saving-showerhead-flow-guide/)에서 분당 유량으로 따로 계산해 두었다.
