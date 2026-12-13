@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-13T03:39:54.678Z",
+  "checkedAt": "2026-12-13T23:16:31.986Z",
   "site": "https://ttajyeobom.com",
-  "pages": 111,
-  "indexable": 108,
+  "pages": 114,
+  "indexable": 111,
   "failures": [],
   "warnings": [
     {
@@ -170,6 +170,7 @@
     "https://law.go.kr/LSW/lsLinkProc.do?joNo=009502&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=11",
     "https://law.go.kr/LSW/lsLinkProc.do?joNo=010313&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11",
     "https://law.go.kr/LSW/lsLinkProc.do?joNo=010600&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
+    "https://law.go.kr/LSW/lsLinkProc.do?joNo=011200&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
     "https://law.go.kr/LSW/lsLinkProc.do?joNo=011806&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
     "https://law.go.kr/LSW/lsLinkProc.do?joNo=012200&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
     "https://law.go.kr/LSW/lsLinkProc.do?joNo=012300&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11",
@@ -621,11 +622,13 @@
     "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=88c482e8d69eb1653515871654a4ab42",
     "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=a7fc48c4a29d980e6e034943b5b6dc64",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938&mi=6645",
+    "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239020&mi=2304",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239021",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239022&mi=2304",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239024",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239033",
+    "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239033&mi=2304",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040&mi=40978",
     "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239095&mi=2304",
@@ -692,10 +695,10 @@
     "https://www2.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=819&mi=2821",
     "https://zdnet.co.kr/view/?no=20201012164450"
   ],
-  "sitemapUrls": 73,
+  "sitemapUrls": 74,
   "stats": {
     "maxHtmlKb": 91.7,
-    "avgHtmlKb": 43.3,
+    "avgHtmlKb": 43,
     "scriptsPerPage": 1.04
   },
   "external": []

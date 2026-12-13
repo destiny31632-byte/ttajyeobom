@@ -1,9 +1,9 @@
 {
   "approved": true,
   "factsVerified": true,
-  "reviewer": "따져봄 정정 검토 (Dot)",
-  "checkedAt": "2026-12-12T10:00:18+00:00",
-  "contentSha256": "c95f9a6582f60546fe960be0948bfc32aaebbf1cc3d9b92d101313c094d21d9c",
+  "reviewer": "따져봄 정정 검토 (Dot) 2026-12-14: 본문에 내부링크만 추가한 수정이라 기존 사실 대조를 그대로 유지하고 본문·조사 기록 해시만 갱신했다(출처 접속은 gate --online에서 확인).",
+  "checkedAt": "2026-12-14T08:14:27+09:00",
+  "contentSha256": "aabd4d98b7975905ee8650094aadee71ec5e661080414e72e4714fc17f7e8c32",
   "researchSha256": "a4f162ae615186a6956211b723a50124f5fa0023eca706677975df8bb092d352",
   "method": "수정한 세대원·중복 적용·합산 한도·세율 사례만 법령과 국세청 자료에 대조했다. 나머지는 기존 검토 범위다.",
   "previousReview": {

@@ -2,7 +2,7 @@
 title: "겨울철 아이폰 급방전, 0℃에서 꺼지는 이유와 보조배터리 용량 계산"
 description: "겨울에 아이폰·갤럭시가 30%에서 꺼지는 건 전압 강하 때문입니다. 제조사 작동 온도 0–35℃, 핫팩 접촉이 배터리를 부풀리는 이유, 10,000mAh 보조배터리 실사용 6,500mAh와 기내반입 100Wh 기준까지 숫자로 정리했습니다."
 pubDate: 2026-11-09T19:30:00+09:00
-updatedDate: 2026-11-29T19:30:00+09:00
+updatedDate: 2026-12-14T08:40:00+09:00
 category: it
 tags:
   - 겨울철아이폰방전
@@ -302,4 +302,4 @@ sources:
 
 온도를 지키는 것이다. 추위는 사용 시간을 잠시 줄일 뿐이지만, 35℃를 넘는 열은 수명을 영구히 깎는다. 핫팩·전기장판·차 안 직사광선을 피하고, 충전 중에는 케이스를 벗겨 열을 빼는 편이 낫다.
 
-겨울철 손난로와 저온화상 기준은 [핫팩·충전식 손난로 비교](/posts/winter-heated-vest-types-battery-safety-guide/)에서, 차량 배터리 방전은 [자동차 배터리 점프스타터 비교](/posts/winter-car-battery-jump-starter-vs-charger-guide/)에서 더 자세히 다뤘다.
+겨울철 손난로와 저온화상 기준은 [핫팩·충전식 손난로 비교](/posts/winter-heated-vest-types-battery-safety-guide/)에서, 차량 배터리 방전은 [자동차 배터리 점프스타터 비교](/posts/winter-car-battery-jump-starter-vs-charger-guide/)에서 더 자세히 다뤘다. 폰과 보조배터리를 매일 충전하는 집이라면 충전 전력이 누진구간을 넘기는지도 확인할 만하다. 계산 방식은 [2026 주택 전기요금 계산 가이드](/posts/2026-household-electricity-bill-calculation-guide/)에 있다.
