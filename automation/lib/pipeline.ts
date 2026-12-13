@@ -42,9 +42,18 @@ export async function runPipeline(kind: 'daily' | 'weekly') {
   if (kind === 'daily' && args.includes('--generate') && !dryRun) generated = await generateDraft(new GeminiFreeProvider());
   const posts = loadPosts();
   const reports = [];
-  for (const post of posts) {
-    reports.push(await runGate(post, { allPosts: posts, online, forAutoPublish: true,
-      evidenceNumbers: evidenceNumbers(readResearch(post.slug)) }));
+  // 글을 한 편씩 순서대로 검사하면 출처 접속이 쌓여 글 수가 늘수록 실행 시간이 선형으로 늘어납니다.
+  // gate CLI와 같은 방식으로 몇 편씩 나눠 함께 검사해 15분 제한 안에 끝나도록 합니다.
+  const CONCURRENCY = Number(process.env.GATE_CONCURRENCY ?? (online ? 5 : 1)) || 1;
+  for (let i = 0; i < posts.length; i += CONCURRENCY) {
+    const batch = posts.slice(i, i + CONCURRENCY);
+    const batchReports = await Promise.all(
+      batch.map((post) =>
+        runGate(post, { allPosts: posts, online, forAutoPublish: true,
+          evidenceNumbers: evidenceNumbers(readResearch(post.slug)) }),
+      ),
+    );
+    reports.push(...batchReports);
   }
   // 고위험 YMYL로 자동 발행 대상에서 빠진 글은 발행된 글의 결함이 아니므로, YMYL 차단만 남은 글은
   // 실패가 아니라 사람 검토 대기(ymylReviewPending)로 따로 보고합니다. 자동 발행 기준 자체는 그대로입니다.
