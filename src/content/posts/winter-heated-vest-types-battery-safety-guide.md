@@ -2,7 +2,7 @@
 title: "발열조끼 비교: 탄소섬유·그래핀 발열체, 배터리·저온화상"
 description: "발열조끼 10개 제품 시험에서 4개가 표면온도 기준을 넘어 리콜됐습니다. 탄소섬유·그래핀 발열체 차이, 10,000mAh·20,000mAh 배터리 작동시간 계산, 저온화상 예방 수칙을 정리했습니다."
 pubDate: 2026-11-02T08:00:00+09:00
-updatedDate: 2026-11-02T08:00:00+09:00
+updatedDate: 2026-12-16T08:12:00+09:00
 category: home
 tags:
   - 발열조끼
@@ -201,6 +201,7 @@ sources:
 - 세탁은 배터리 분리 → 케이블 뚜껑 잠금 → 중성세제 → 자연 건조 순서다.
 - 겨울 외출복 레이어 전체는 [겨울 이불·알레르기 관리 가이드](/posts/winter-bedding-microfiber-vs-goose-down-vs-allergy-care-guide/)와 [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)로 점검한다.
 - 발끝까지 함께 보온하려면 [2026 겨울 방한화 비교](/category/living/)의 방수·미끄럼 시험 결과를 같이 보면 되고, 조끼 안쪽에 입는 이너는 [히트텍 방식별 비교](/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/)에서 소재별 보온 차이를 확인하면 된다.
+- 겨울에 전기를 쓰는 소품은 옷만이 아니다. 트리 전구와 리모전도 KC 인증번호를 확인해야 하며, 인증 표현을 읽는 방법은 [크리스마스트리 150cm·180cm 비교](/posts/christmas-tree-150cm-180cm-price-composition-kc-certification-guide/)에 정리했다.
 
 ## 자주 묻는 질문
 

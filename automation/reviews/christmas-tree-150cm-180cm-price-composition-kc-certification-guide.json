@@ -2,11 +2,17 @@
   "approved": true,
   "factsVerified": true,
   "reviewer": "피클 자동화(2026-12-09 점심 회차)",
-  "checkedAt": "2026-12-12T12:30:00+09:00",
-  "contentSha256": "1d29ea1b2117acb01a1143657eb6982c2185c8a3ed51b5f4b024aa1dc7b9807b",
+  "checkedAt": "2026-12-16T08:13:00+09:00",
+  "contentSha256": "1abfecee4126c444e8b4950de82e1d45008f1c4ed3256afa587ccc32751d82a1",
   "researchSha256": "dd1052afb57dee14d6c30ef432b49d2942f5aff9ffcfce8a7d0889ad9dc13beb",
-  "renewedAt": "2026-12-11T04:11:20.822026Z",
-  "renewalNote": "2026-12-11 13:11 KST 따져봄 핵심 55편 품질 대개편(얇은 중복 글 내림) 검증 갱신. 이 글은 유지 대상으로 남겨 본문에서 카카오 선물 추천·중복 제휴 문구를 걷어내고 내부링크를 남는 글로 바꿨으며, 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처 9개를 다시 확인했고 404는 없었다. 경고는 403 coupang.com(자동 접속 차단) 정도였다. 조사 기록(research)과 본문 해시를 새 값으로 맞춰 승인한다.",
+  "renewedAt": "2026-12-16T08:13:00+09:00",
+  "renewalNote": "2026-12-16 색인 복구 회차: 출처 URL을 gate --online으로 라이브 재확인한 뒤 본문에 관련 글 내부링크 1건을 추가하고 검증 승인을 갱신했다.",
   "recheckedAt": "2026-12-12T12:30:00+09:00",
-  "recheck": "12-12 점심 색인 복구: 제목에 보조 검색어인 150cm·180cm를 넣어 \"크리스마스트리 추천 150cm·180cm, 17,900원과 94,900원 차이는 전구와 KC 인증\"으로 바꿨다. 가격·KC 인증번호 확인 결과는 11-17 검증분 그대로다."
+  "recheck": "12-12 점심 색인 복구: 제목에 보조 검색어인 150cm·180cm를 넣어 \"크리스마스트리 추천 150cm·180cm, 17,900원과 94,900원 차이는 전구와 KC 인증\"으로 바꿨다. 가격·KC 인증번호 확인 결과는 11-17 검증분 그대로다.",
+  "previousReview": {
+    "reviewer": "피클 자동화(2026-12-09 점심 회차)",
+    "checkedAt": "2026-12-12T12:30:00+09:00",
+    "contentSha256": "1d29ea1b2117acb01a1143657eb6982c2185c8a3ed51b5f4b024aa1dc7b9807b",
+    "researchSha256": "dd1052afb57dee14d6c30ef432b49d2942f5aff9ffcfce8a7d0889ad9dc13beb"
+  }
 }

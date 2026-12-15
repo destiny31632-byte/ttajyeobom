@@ -2,7 +2,7 @@
 title: "욕실 히터 비교: 온풍기·골드램프·방수 컨벡터 전기세와 IPX"
 description: "욕실 온풍기·골드램프·방수 컨벡터의 난방 원리와 IPX 등급 읽는 법, 하루 30분 샤워 기준 한 달 전기요금, 전열기 화재 2,390건이 남긴 안전 수칙을 정리했습니다."
 pubDate: 2026-10-29T13:05:00+09:00
-updatedDate: 2026-12-08T12:35:00+09:00
+updatedDate: 2026-12-16T08:12:00+09:00
 category: home
 tags:
   - 욕실온풍기
@@ -164,4 +164,4 @@ IPX4는 사방에서 튀는 물에 견디는 등급입니다. 물방울이 튀�
 4. 사용 후에는 전원을 끄고 플러그를 뽑고, 젖은 수건·속옷을 기기에 걸어두지 않습니다.
 5. 겨울이 끝나면 물기 제거 후 통풍되는 곳에 보관해 다음 시즌 고장을 예방합니다.
 
-욕실 난방기는 '따뜻함'보다 '안전한 방수와 전기 관리'를 먼저 따지고, 그다음에 사용 패턴에 맞는 방식을 고르면 됩니다. 방마다 두는 보조 난방기구의 전기세까지 함께 따져보려면 [미니 온풍기·컨벡터·라디에이터 비교 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/), 바닥 난방 보조는 [전기장판·온수매트·카본매트 비교 가이드](/posts/electric-heating-blanket-carbon-mat-comparison-guide/)로 이어서 확인하세요.
+욕실 난방기는 '따뜻함'보다 '안전한 방수와 전기 관리'를 먼저 따지고, 그다음에 사용 패턴에 맞는 방식을 고르면 됩니다. 방마다 두는 보조 난방기구의 전기세까지 함께 따져보려면 [미니 온풍기·컨벡터·라디에이터 비교 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/), 바닥 난방 보조는 [전기장판·온수매트·카본매트 비교 가이드](/posts/electric-heating-blanket-carbon-mat-comparison-guide/)로 이어서 확인하세요. 욕실을 데우는 전기요금과 별개로, 샤워에 쓰는 온수 자체가 가스비에서 차지하는 몫은 [겨울 샤워 온수비 632원 계산](/posts/winter-shower-hot-water-cost-saving-showerhead-flow-guide/)에 따로 계산해 두었습니다.
