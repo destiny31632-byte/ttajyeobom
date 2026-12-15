@@ -1,8 +1,8 @@
 ---
 title: 일체형 세탁건조기 330만원, 세탁기+건조기 세트 241만원과 갈리는 15kg
-description: 12월 5일 일체형과 세탁기·건조기 세트 판매가를 비교하고, 2025년 한국소비자원 시험은 당시 모델 기준으로 따로 정리했습니다.
+description: 2026년 12월 5일 쿠팡에서 15kg 일체형 330만 원과 세탁기·건조기 세트 241만 원을 비교했습니다. 한국소비자원 2025년 시험의 세탁성능·건조도와 1회 전력 1,160Wh·1,432Wh는 당시 시험 모델 기준으로 따로 정리했습니다.
 pubDate: 2026-12-05T12:44:48+09:00
-updatedDate: 2026-12-05T12:44:48+09:00
+updatedDate: 2026-12-15T12:35:00+09:00
 category: home
 tags:
   - 일체형세탁건조기
@@ -24,7 +24,7 @@ secondaryQueries:
   - 12월 세탁기 설치
 ymyl: low
 volatility: high
-reviewBy: 2026-12-12
+reviewBy: 2026-12-22
 ogImage: /images/og/integrated-washer-dryer-15kg-vs-tower-20kg-december-price-guide.png
 summary:
   - 한국소비자원이 2025년 2월 11일 공개한 일체형 세탁건조기 2종 시험에서 세탁성능(표면 반사율)은 삼성전자 48퍼센트, LG전자 51퍼센트로 같은 제조사 드럼세탁기 47퍼센트보다 각각 1퍼센트포인트, 4퍼센트포인트 높았습니다.
@@ -144,7 +144,7 @@ firstPublishedAt: 2026-12-05T12:44:48+09:00
 
 12월 판매가 표의 삼성 WD90H25BHY와 LG FH25VA는 모두 시험 모델과 다르다. 따라서 위 결과로 판매 모델의 10년 총비용이나 우열을 단정할 수 없다. 구매 전에 비교하려는 두 모델의 **같은 코스·같은 부하**에 해당하는 1회 소비전력량을 먼저 구한다. 실제 사용 횟수와 가정의 전력 단가를 곱한 뒤 구매가와 합하면 된다.
 
-같은 계산을 건조기 용량별로 비교한 글은 [겨울 의류건조기 9kg·10kg 전기요금](/posts/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide/)에 있고, 누진 구간까지 반영한 요금은 [주택용 전기요금 계산법](/posts/2026-household-electricity-bill-calculation-guide/)으로 확인한다.
+같은 계산을 건조기 용량별로 비교한 글은 [겨울 의류건조기 9kg·10kg 전기요금](/posts/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide/)에 있고, 누진 구간까지 반영한 요금은 [주택용 전기요금 계산법](/posts/2026-household-electricity-bill-calculation-guide/)으로 확인한다. 가전 값이 몇 배씩 벌어질 때 전기요금으로 그 차이를 만회할 수 있는지 같은 방식으로 따져 본 사례는 [전자레인지 20L·700W, 4만5,490원과 14만4,400원](/posts/microwave-december-coupang-price-20l-3x-guide/)에 있다.
 
 ## 폭 686mm와 875mm 깊이, 설치 자리에서 갈린다
 
