@@ -2,7 +2,7 @@
 title: "샤워 가스비 10분에 632원, 절수 샤워헤드로 바꾸면 395원"
 description: "겨울 샤워 가스비는 원수 온도 때문에 여름보다 비쌉니다. 물 120리터를 10분에 쓰는 샤워 632원과 절수 헤드 395원을 같은 조건에서 계산하고, 절약이 실제로 되는 조건을 따졌습니다."
 pubDate: 2026-11-15T13:50:00+09:00
-updatedDate: 2026-12-16T08:12:00+09:00
+updatedDate: 2026-12-16T12:40:00+09:00
 category: living
 tags:
   - 절수샤워헤드
@@ -210,3 +210,5 @@ author: editor
 ## 함께 보면 좋은 글
 
 겨울 가스비의 나머지 절반은 난방이다. [보일러 외출 모드와 실내 온도 비교](/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/)와 [가스요금 계산과 재가동 비용](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)에서 같은 방식으로 계산해 두었다.
+
+샤워 전후로 욕실만 덥히는 난방기기의 전기세와 방수 등급은 [욕실 히터 비교](/posts/bathroom-heater-types-waterproof-electricity-guide/)에 따로 정리했다. 하루 30분 샤워 기준 월 전기요금과 IPX4가 보장하는 범위를 같은 조건에서 계산했다.

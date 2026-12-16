@@ -2,7 +2,7 @@
 title: "온풍기 2,000W 하루 5시간이면 전기요금 24만 원, PTC·카본 화재 비교"
 description: "2만 원짜리 미니 온풍기도 2,000W면 주택용 누진 3단계에 들어갑니다. 하루 5시간 가동으로 원룸 전기요금이 어떻게 오르는지, PTC·카본·석영관 방식별 화재 위험까지 공식 자료로 따졌습니다."
 pubDate: 2026-11-06T08:10:00+09:00
-updatedDate: 2026-12-14T12:38:00+09:00
+updatedDate: 2026-12-16T12:40:00+09:00
 category: home
 tags:
   - 온풍기전기세
@@ -277,6 +277,7 @@ PTC(Positive Temperature Coefficient) 소자는 온도가 일정 수준 이상 �
 - [사무실·원룸 발난로 비교](/posts/desk-foot-warmer-partition-heater-types-electricity-guide/) — 온풍기보다 좁게 데우는 파티션 히터·온열패드 전기세와 화재 기준
 - [손난로·핫팩 비교 가이드](/posts/winter-heated-vest-types-battery-safety-guide/) — 충전식 온열템 선택법
 - [겨울 보일러 동결·온수 자가해결 가이드](/posts/winter-boiler-hot-water-freeze-error-code-diy-thawing-guide/) — 방 전체 난방의 주전자
+- [욕실 히터 비교](/posts/bathroom-heater-types-waterproof-electricity-guide/) — 욕실에서 쓰는 온풍기·골드램프·방수 컨벡터의 IPX 등급과 30분 기준 전기세
 - [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/) — 보일러 설정 절약법
 - [실내 난방텐트 vs 단열커튼 가이드](/posts/indoor-heating-tent-vs-thermal-curtain-comparison-guide/) — 난방 부하를 줄이는 구조 개선
 - [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/) — 난방과 습기 관리

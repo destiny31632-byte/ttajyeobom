@@ -28,7 +28,7 @@ summary:
   - "행정안전부는 최근 5년 전기장판·전기난로 화재 2,354건, 37명 사망, 219명 부상을 밝혔고 11월부터 화재가 평균을 웃돈다고 했다."
 volatility: medium
 ymyl: low
-reviewBy: 2026-12-20
+reviewBy: 2026-12-30
 ogImage: /images/og/carbon-mat-10-products-temperature-deviation-heating-speed-guide.png
 generation:
   method: manual

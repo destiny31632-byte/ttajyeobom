@@ -28,7 +28,7 @@ summary:
   - "질병관리청 46주차 인플루엔자 의사환자 분율은 1,000명당 37.0명으로 4주 연속 늘었고, 7세부터 12세는 98.9명이었다."
 volatility: high
 ymyl: low
-reviewBy: 2026-12-20
+reviewBy: 2026-12-30
 ogImage: /images/og/toilet-paper-11-products-10m-price-dust-strength-flu-season-guide.png
 generation:
   method: manual
