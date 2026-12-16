@@ -2,7 +2,7 @@
 title: "2026 국가건강검진 12월 31일 마감: 대상 조회와 미수검자 추가 등록"
 description: "2026년 국가건강검진은 12월 31일까지입니다. 공단에서 내 검진 대상과 항목을 확인하는 법, 직장이나 건강보험 자격이 바뀐 경우, 전년도 미수검자 추가 등록 절차를 정리했습니다."
 pubDate: 2026-12-09T08:40:00+09:00
-updatedDate: 2026-12-10T03:05:56.867Z
+updatedDate: 2026-12-17T08:30:00+09:00
 category: public
 tags:
   - 국가건강검진
@@ -246,4 +246,4 @@ firstPublishedAt: 2026-12-09T08:40:00+09:00
 
 같은 12월 31일에 끝나는 제도가 하나 더 있다. 기초생활수급 세대의 난방비를 대신 내주는 [에너지바우처 12월 31일 신청 마감](/posts/2026-energy-voucher-december-31-application-amount-guide/)도 같은 날 끝나고, 12월 말에는 신청이 일시 중단되는 날이 있다. 검진을 받으러 가는 길에 주민센터에서 함께 처리할 일이 없는지 확인해 보면 좋다.
 
-검진 결과로 운전면허를 갱신해야 한다면 [공공서비스 카테고리 안내](/category/public/)에서 기간과 수수료를 확인하면 되고, 가족관계증명서나 등본이 필요하면 같은 곳에 수수료와 발급 경로를 정리해 두었다. 검진을 받은 뒤 진료비가 나왔다면 [연말정산 의료비 세액공제](/posts/medical-expense-tax-credit-december-31-threshold-50man-guide/)의 총급여 3퍼센트 기준을 함께 보고, 검진 때문에 쓴 반차는 [미사용 연차수당 계산](/posts/annual-leave-allowance-2026-december-31-calculation-guide/)에 들어간다.
+검진 결과로 운전면허를 갱신해야 한다면 [공공서비스 카테고리 안내](/category/public/)에서 기간과 수수료를 확인하면 되고, 가족관계증명서나 등본이 필요하면 같은 곳에 수수료와 발급 경로를 정리해 두었다. 검진을 받은 뒤 진료비가 나왔다면 [연말정산 의료비 세액공제](/posts/medical-expense-tax-credit-december-31-threshold-50man-guide/)의 총급여 3퍼센트 기준을 함께 보고, 검진 때문에 쓴 반차는 [미사용 연차수당 계산](/posts/annual-leave-allowance-2026-december-31-calculation-guide/)에 들어간다. 1월 급여에서 건강보험료와 함께 오르는 장기요양보험료는 [2027년 4대보험료율](/posts/2027-four-insurance-rates-paycheck-deduction-guide/)에서 계산해 두었다.

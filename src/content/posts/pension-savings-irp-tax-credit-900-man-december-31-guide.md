@@ -2,7 +2,7 @@
 title: "연금저축·IRP 900만 원, 12월 31일까지 넣으면 세금 1,485,000원 줄어든다"
 description: "2026년 귀속 연금계좌 세액공제는 12월 31일까지 넣은 돈으로 계산합니다. 연금저축 600만 원·IRP 합산 900만 원 한도, 총급여 5,500만 원 기준 16.5퍼센트와 13.2퍼센트, 55세 전에 깨면 16.5퍼센트로 다시 내는 구조까지 숫자로 따졌습니다."
 pubDate: 2026-11-28T08:00:00+09:00
-updatedDate: 2026-12-15T08:30:00+09:00
+updatedDate: 2026-12-17T08:30:00+09:00
 category: public
 tags:
   - 연금저축세액공제
@@ -23,7 +23,7 @@ secondaryQueries:
   - "연금저축 중도해지 세금"
 ymyl: low
 volatility: high
-reviewBy: 2026-12-20
+reviewBy: 2027-01-31
 ogImage: /images/og/pension-savings-irp-tax-credit-900-man-december-31-guide.png
 generation:
   method: manual
@@ -187,7 +187,7 @@ ISA 계좌를 만기로 깬 돈을 연금계좌로 옮기면 한도가 조금 �
 
 첫째, **올해 낸 금액**을 금융사 앱에서 확인한다. 연금저축 600만 원과 합산 900만 원 두 한도를 따로 계산해야 한다. 둘째, **총급여 구간**을 확인한다. 5,500만 원을 넘으면 공제율이 12퍼센트로 내려가 900만 원을 채워도 1,188,000원이다. 셋째, **낼 세금이 남아 있는지** 본다. 세액공제는 산출세액에서 빼는 방식이라, 연금계좌세액공제를 포함한 세액공제 합계가 산출세액을 넘으면 초과분은 없는 것으로 처리된다. 소득세법 제61조는 이때 초과분을 한도로 세액공제를 받지 않은 것으로 본다고 정하고 있어서, 그 부분은 다음 해 이후로 넘길 여지가 남는다.
 
-연말정산 전체 흐름이 궁금하다면 [2026 신용카드 소득공제 가이드](/posts/2026-year-end-tax-credit-card-deduction-guide/)와 [월세 세액공제 17퍼센트 계산](/posts/2026-year-end-tax-monthly-rent-credit-17-percent-guide/)를 함께 보면 좋다. 서류를 직접 떼야 한다면 [2026 민원서류 발급 가이드](/category/public/)에 발급처와 수수료를 정리해 두었다.
+연말정산 전체 흐름이 궁금하다면 [2026 신용카드 소득공제 가이드](/posts/2026-year-end-tax-credit-card-deduction-guide/)와 [월세 세액공제 17퍼센트 계산](/posts/2026-year-end-tax-monthly-rent-credit-17-percent-guide/)를 함께 보면 좋다. 세액공제로 돌려받는 돈과 별개로, 1월 급여에서 국민연금·장기요양보험료로 더 빠지는 금액은 [2027년 4대보험료율](/posts/2027-four-insurance-rates-paycheck-deduction-guide/)에 월급별로 계산해 두었다. 서류를 직접 떼야 한다면 [2026 민원서류 발급 가이드](/category/public/)에 발급처와 수수료를 정리해 두었다.
 
 ## 자주 묻는 질문
 
