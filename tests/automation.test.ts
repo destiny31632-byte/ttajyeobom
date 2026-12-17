@@ -25,7 +25,7 @@ describe('배포 반영 대기', () => {
   it('다른 빌드가 계속 보이면 정해진 시도 후 실패한다', async () => {
     const read = vi.fn().mockResolvedValue({ buildId: 'wrong' });
     await expect(waitForBuild(read, 'new', true, async () => {})).rejects.toThrow('다릅니다');
-    expect(read).toHaveBeenCalledTimes(6);
+    expect(read).toHaveBeenCalledTimes(20);
   });
   it('일반 검증은 대기 옵션 없이 즉시 불일치를 차단한다', async () => {
     const read = vi.fn().mockResolvedValue({ buildId: 'old' });
