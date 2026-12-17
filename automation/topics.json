@@ -11,7 +11,8 @@
       "from": "2026-12-18",
       "until": "2027-01-31",
       "priority": 1,
-      "status": "todo"
+      "status": "blocked",
+      "note": "2026-12-18 시도: 국세청 2026년 귀속 간소화 개통일 보도자료 원문(korea.kr 첨부 hwp/pdf, nts.go.kr 게시판)을 WebFetch로 열 수 없었고 언론 보도로만 1월 15일 예정이라고 확인됨. 국세청 원문이 열리면 todo로 되돌릴 것."
     },
     {
       "id": "dual-income-couple-year-end-tax-split",
@@ -23,7 +24,8 @@
       "from": "2026-12-18",
       "until": "2027-02-28",
       "priority": 1,
-      "status": "todo"
+      "status": "done",
+      "slug": "dual-income-couple-year-end-tax-split"
     },
     {
       "id": "minimum-wage-2027-monthly-take-home",

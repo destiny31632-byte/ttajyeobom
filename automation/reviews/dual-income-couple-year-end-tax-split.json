@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-17T18:53:03.617Z",
+  "contentSha256": "2d0218e3300856bd3cd8ad0b8b2faec4e106cb44f498d519aa28be069ac1aff9",
+  "researchSha256": "dd956cdcf4b58f96211765cb83508956311d82ff88dfa9a4d9d683bc8ef571ad",
+  "method": "소득세법 제50조·제59조의4, 시행령 제106조, 조세특례제한법 제126조의2와 시행령 제121조의2, 국세청 의료비 안내를 WebFetch로 열어 조사 기록의 구절과 대조하고, 본문 숫자는 사이트 연말정산 계산기 코드로 다시 계산해 일치시켰어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}
