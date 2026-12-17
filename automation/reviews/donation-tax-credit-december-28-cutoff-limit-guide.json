@@ -1,16 +1,16 @@
 {
   "approved": true,
   "factsVerified": true,
-  "reviewer": "따져봄 정정 검토 (Dot) 2026-12-14: 내부링크·날짜 표현만 수정해 기존 사실 대조를 유지했다.",
-  "checkedAt": "2026-12-14T12:42:00+09:00",
-  "contentSha256": "b0e7cb96d6d0f0b5238387367186cf5551919d0df62e530d30df448793c10fe5",
+  "reviewer": "Claude (AI 검수)",
+  "checkedAt": "2026-12-18T02:10:20+09:00",
+  "contentSha256": "47903356d8d78d1d8ecf8c0298650056c15dbbba2b1235b3086fad0d732679d2",
   "researchSha256": "ffabffcafe80ff1bddc8b5f64c7d05444f21ee7d855df1c48c6cc78d2896011c",
-  "method": "정정 범위에서 양 기관의 공식 결제 공지, 행정안전부 고향사랑기부금 구간, 국세청 순서와 소득세법 일반기부금 혼합 한도를 대조했다. 미변경 내용의 기존 검토 이력을 보존한다.",
-  "previousReview": {
-    "reviewer": "따져봄 정정 검토 (Dot)",
-    "checkedAt": "2026-12-12T08:20:00+09:00",
-    "contentSha256": "49b8f9643aad75d9a85482360de116c8d7f0d53f4c94723be96cfd1bb282d5cd",
-    "researchSha256": "ffabffcafe80ff1bddc8b5f64c7d05444f21ee7d855df1c48c6cc78d2896011c"
+  "method": "글을 새로 쓴 뒤 전체를 다시 읽고, 본문 금액을 사이트 계산기 코드나 조문의 계산식으로 다시 계산했다. 조사 기록의 인용문과 숫자를 출처 원문과 자동으로 대조하고, 맞지 않은 항목은 계산값·표기 차이·이미지 표·본문에서 뺀 내용인지 하나씩 확인했다.",
+  "sourceCheck": {
+    "facts": 16,
+    "quoteMatched": 0,
+    "numbersMatched": 10,
+    "listedForReview": 6
   },
-  "renewalNote": "2026-12-14 12:40 KST 점심 색인 복구 회차. 본문에 관련 글 내부링크 1건(일부 2건)과 소제목·문장 하나의 날짜 표현만 고쳤고 인용 수치와 계산은 바꾸지 않았다. gate --online으로 출처 접속을 다시 확인했고 본문 해시를 새 값으로 맞춰 승인한다."
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았다. 자동 대조에서 원문을 읽지 못한 항목은 조사 당시 기록에 기댔다."
 }

@@ -1,0 +1,49 @@
+---
+import CalcLayout from '../../layouts/CalcLayout.astro';
+import { estimateElectricity } from '../../lib/electricity-estimate.mjs';
+const n = (x: number) => `${x.toLocaleString('ko-KR')}원`;
+const rows = [150, 200, 250, 300, 350, 400, 450, 500, 600, 700].map((k) => ({ k, t: estimateElectricity(k)!.total }));
+const jump = estimateElectricity(401)!.total - estimateElectricity(400)!.total;
+const per = { one: 120, two: 214.6, three: 307.3 };
+---
+
+<CalcLayout
+  id="electricity"
+  title="전기요금 계산기 (2026년 4분기 누진제 적용)"
+  guides={['2026-household-electricity-bill-calculation-guide', 'winter-electric-heater-fan-ptc-electricity-bill-safety-guide', 'winter-air-conditioner-heating-vs-boiler-electricity-gas-cost-guide']}
+  sources={[
+    { title: '전기공급약관 별표1 월간 전기요금표', url: 'https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp', publisher: '한국전력공사' },
+    { title: '기후환경요금 단가', url: 'https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00408.jsp', publisher: '한국전력공사' },
+    { title: '2026년 4분기 연료비조정단가', url: 'https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759', publisher: '한국전력공사' },
+  ]}
+>
+  <h2>사용량별 전기요금</h2>
+  <p>주택용 저압, 7~8월이 아닌 달 기준이에요. 부가가치세와 전력산업기반기금까지 들어간 청구액이에요.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>한 달 사용량</th><th class="right">청구액</th><th class="right">50kWh마다 늘어나는 폭</th></tr></thead>
+      <tbody>{rows.map((r, i) => <tr><td>{r.k}kWh</td><td class="right">{n(r.t)}</td><td class="right">{i === 0 ? '' : r.k - rows[i - 1].k === 50 ? `+${n(r.t - rows[i - 1].t)}` : `+${n(Math.round((r.t - rows[i - 1].t) / 2))} (평균)`}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>많이 쓸수록 단가가 올라가요</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>구간</th><th class="right">기본요금</th><th class="right">1kWh 단가</th></tr></thead>
+      <tbody>
+        <tr><td>200kWh까지</td><td class="right">910원</td><td class="right">{per.one.toFixed(1)}원</td></tr>
+        <tr><td>201~400kWh</td><td class="right">1,600원</td><td class="right">{per.two}원</td></tr>
+        <tr><td>400kWh 넘는 부분</td><td class="right">7,300원</td><td class="right">{per.three}원</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>비싼 단가는 구간을 <strong>넘긴 만큼에만</strong> 붙어요. 401kWh를 썼다고 전체가 3단계 요금이 되지는 않아요. 다만 기본요금이 한 번에 오르기 때문에 400kWh에서 1kWh만 더 써도 {n(jump)}이 늘어요.</p>
+
+  <h2>고지서와 다르면 확인할 것</h2>
+  <ul>
+    <li><strong>계약 종류:</strong> 아파트는 고압 계약이 많아요. 고압은 단가가 달라서 이 계산과 맞지 않아요.</li>
+    <li><strong>검침 기간:</strong> 고지서의 한 달은 1일부터 말일이 아니라 검침일 사이예요.</li>
+    <li><strong>할인과 다른 요금:</strong> 다자녀·복지 할인, TV 수신료, 공동 전기료는 넣지 않았어요.</li>
+    <li><strong>여름:</strong> 7~8월에는 누진 구간이 넓어져서 같은 양을 써도 요금이 달라요.</li>
+  </ul>
+</CalcLayout>

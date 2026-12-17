@@ -1,0 +1,39 @@
+---
+import CalcLayout from '../../layouts/CalcLayout.astro';
+import { annualLeavePay } from '../../lib/money/annual-leave.mjs';
+const n = (x: number) => `${x.toLocaleString('ko-KR')}원`;
+const rows = [2156880, 2500000, 3000000, 3500000, 4000000, 5000000].map((w) => ({ w, one: annualLeavePay(w, 1)!, five: annualLeavePay(w, 5)!, ten: annualLeavePay(w, 10)! }));
+---
+
+<CalcLayout
+  id="annual-leave"
+  guides={['annual-leave-allowance-2026-december-31-calculation-guide', 'mid-year-resignation-year-end-tax-may-refund-guide', 'probation-period-minimum-wage-90-percent-2027-guide']}
+  sources={[
+    { title: '근로기준법 제60조 (연차 유급휴가)', url: 'https://law.go.kr/LSW/lsLinkProc.do?joNo=006000&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95&mode=11', publisher: '국가법령정보센터' },
+    { title: '근로기준법 시행령 제6조 (통상임금)', url: 'https://law.go.kr/LSW/lsLinkProc.do?joNo=000600&lsNm=%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&mode=11', publisher: '국가법령정보센터' },
+    { title: '연도별 최저임금 결정현황', url: 'https://minimumwage.go.kr/minWage/policy/decisionMain.do', publisher: '최저임금위원회' },
+  ]}
+>
+  <h2>월급별 연차수당</h2>
+  <p>주 40시간 일하는 사람 기준이에요. 시급은 원 미만을 반올림했고, 세금과 4대보험을 떼기 전 금액이에요.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>월 통상임금</th><th class="right">하루치</th><th class="right">5일</th><th class="right">10일</th></tr></thead>
+      <tbody>{rows.map((r) => <tr><td>{n(r.w)}</td><td class="right">{n(r.one.total)}</td><td class="right">{n(r.five.total)}</td><td class="right">{n(r.ten.total)}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <p>맨 위 2,156,880원은 2026년 최저임금 월급이에요. 하루치 82,560원은 최저임금위원회가 고시한 일급과 같아요.</p>
+
+  <h2>계산 순서</h2>
+  <ol>
+    <li>월 통상임금을 한 달 근로시간으로 나눠 시급을 구해요. 주 40시간이면 유급 주휴시간을 더해 209시간이에요.</li>
+    <li>시급에 하루 근로시간을 곱하면 연차 하루치예요. 주 40시간이면 8시간을 곱해요.</li>
+    <li>하루치에 남은 일수를 곱해요. 반차가 남았다면 0.5일로 넣으면 돼요.</li>
+  </ol>
+
+  <h2>월 통상임금에는 무엇을 넣나요?</h2>
+  <p>기본급에 매달 같은 금액으로 나오는 수당을 더해요. 그달에 일한 만큼 달라지는 연장·야간수당은 빼요. 회사가 다르게 계산했다면 어떤 수당을 뺐는지 물어보는 게 가장 빨라요.</p>
+
+  <h2>수당을 못 받을 수도 있어요</h2>
+  <p>회사가 서면으로 두 번 사용을 재촉했는데도 쓰지 않았다면 수당을 주지 않아도 돼요. 직원이 5명 미만인 회사에는 연차 규정이 적용되지 않아요. 자세한 조건은 <a href="/posts/annual-leave-allowance-2026-december-31-calculation-guide/">연차수당 글</a>에 정리했어요.</p>
+</CalcLayout>

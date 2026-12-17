@@ -1,0 +1,142 @@
+---
+import LiveResult from './LiveResult.astro';
+import MoneyField from './MoneyField.astro';
+import SelectField from './SelectField.astro';
+
+const { wide = true } = Astro.props as { wide?: boolean };
+const count = (from: number, to: number, zero = '') => Array.from({ length: to - from + 1 }, (_, i) => ({ value: i + from, text: i + from === 0 ? zero : `${i + from}명` }));
+---
+
+<form class:list={['calc', { 'calc--wide': wide }]} data-calc="year-end-tax" data-pagefind-ignore>
+  <div class="calc__inputs">
+    <MoneyField name="gross" label="올해 총급여 (비과세 뺀 세전 연봉)" value={42000000} hint="" />
+    <div class="calc__row">
+      <SelectField name="family" label="기본공제 (본인 포함)" value={1} options={count(1, 8)} />
+      <SelectField name="kids" label="그중 20세 이하 자녀" value={0} options={count(0, 5, '없음')} />
+    </div>
+    <div data-show="children" hidden>
+      <SelectField name="children" label="20세 이하 자녀 중 2006~2016년생" value={0} options={count(0, 5, '없음')} hint="자녀세액공제 대상이에요. 2017년생은 세지 마세요" />
+    </div>
+    <MoneyField name="prepaid" label="올해 이미 낸 소득세" placeholder="모르면 비워 두세요" hint="급여명세서 '소득세'의 1년 합계. 비우면 추정해요" />
+
+    <details class="group" open>
+      <summary>카드·현금영수증</summary>
+      <MoneyField name="credit" label="신용카드" value={12000000} />
+      <MoneyField name="debit" label="체크카드·현금영수증" value={6000000} hint="총급여 7,000만 원 이하면 책·공연·헬스장에 쓴 돈도 여기에" />
+      <MoneyField name="market" label="전통시장·대중교통" value={800000} hint="위 두 칸에는 넣지 마세요" />
+    </details>
+    <details class="group">
+      <summary>집 (월세·청약·전세대출)</summary>
+      <MoneyField name="rent" label="1년 동안 낸 월세" hint="무주택 세대, 총급여 8,000만 원 이하" />
+      <MoneyField name="housingSavings" label="청약저축 납입액" hint="무주택 세대주와 배우자, 총급여 7,000만 원 이하" />
+      <MoneyField name="jeonse" label="전세대출 원금·이자 상환액" hint="무주택 세대, 국민주택규모" />
+    </details>
+    <details class="group">
+      <summary>연금저축·IRP</summary>
+      <MoneyField name="pension" label="연금저축" hint="600만 원까지 인정" />
+      <MoneyField name="irp" label="IRP" hint="연금저축과 합쳐 900만 원까지 인정" />
+    </details>
+    <details class="group">
+      <summary>병원비·교육비·보험·기부</summary>
+      <MoneyField name="medicalOwn" label="의료비 (본인·6세 이하·65세 이상·장애인)" hint="실손보험금은 빼고" />
+      <MoneyField name="medicalFamily" label="의료비 (그 밖의 가족)" hint="공제 대상 700만 원까지. 난임 시술의 높은 공제율은 계산하지 않아요" />
+      <MoneyField name="education" label="공제되는 교육비 합계" hint="초중고 1명 300만, 대학생 1명 900만 원까지" />
+      <MoneyField name="insurance" label="보장성 보험료" hint="100만 원까지 인정" />
+      <MoneyField name="donation" label="기부금" hint="소득금액의 30%까지 (종교단체만 냈다면 10%까지). 고향사랑·정치자금 제외" />
+    </details>
+    <p class="calc__error" role="alert" data-out="error"></p>
+    <LiveResult label="돌려받을 돈" out="refund" labelOut="label" />
+  </div>
+  <div class="slip slip--sticky">
+    <div class="slip__head"><strong>연말정산 미리보기</strong><span>2026년 귀속</span></div>
+    <div class="slip__total slip__total--first">
+      <span data-out="label">예상 환급액</span>
+      <output><span class="mark" data-out="refund">—</span></output>
+    </div>
+    <dl>
+      <div><dt data-out="prepaidLabel">이미 낸 세금 (추정)</dt><dd data-out="prepaid">—</dd></div>
+      <div><dt>1년 치 확정 세금</dt><dd data-out="final">—</dd></div>
+    </dl>
+    <p class="slip__after" data-out="card"></p>
+    <div data-show="items" hidden>
+      <p class="slip__after"><strong>세금을 줄여 준 항목</strong></p>
+      <dl data-items></dl>
+    </div>
+    <p class="calc__note" style="margin-top:.8rem">지방소득세 10%를 더한 금액이에요. 조건이 맞는지는 확인하지 않으니 어림값으로만 봐 주세요.</p>
+  </div>
+</form>
+
+<script>
+  import { yearEndTax } from '../../lib/money/year-end-tax.mjs';
+  import { mountCalc, readWon, won } from '../../scripts/calc-ui';
+
+  const NAMES: Record<string, string> = {
+    family: '부양가족',
+    children: '자녀 세액공제',
+    card: '카드·현금영수증',
+    rent: '월세',
+    pension: '연금저축·IRP',
+    medical: '의료비',
+    education: '교육비',
+    insurance: '보장성 보험료',
+    donation: '기부금',
+    housing: '청약저축·전세대출',
+  };
+  const FIELDS = ['credit', 'debit', 'market', 'rent', 'housingSavings', 'jeonse', 'pension', 'irp', 'medicalOwn', 'medicalFamily', 'education', 'insurance', 'donation'];
+
+  mountCalc('year-end-tax', (c) => {
+    const input: Record<string, number> = { gross: c.num('gross'), family: c.num('family', 1), kids: c.num('kids'), children: 0 };
+    c.show('children', input.kids > 0);
+    if (input.kids > 0) input.children = c.num('children');
+    for (const f of FIELDS) input[f] = c.num(f);
+    const prepaid = c.num('prepaid', -1);
+    if (prepaid >= 0) input.prepaid = prepaid;
+    const r = yearEndTax(input as any);
+    c.set('error', r ? '' : input.kids >= input.family ? '기본공제 인원에는 본인과 자녀가 모두 들어가야 해요.' : input.children > input.kids ? '2006~2016년생은 20세 이하 자녀 수보다 많을 수 없어요.' : '총급여를 100만 원 이상으로 넣어 주세요.');
+    c.show('items', !!r && r.items.length > 0);
+    if (!r) {
+      for (const k of ['refund', 'prepaid', 'final']) c.set(k, '—');
+      c.set('card', '');
+      return;
+    }
+    const rough = (n: number) => (r.estimated ? `약 ${readWon(Math.round(n / 10000) * 10000) || '0원'}` : won(n));
+    c.set('label', r.refund >= 0 ? '돌려받을 돈' : '더 내야 할 돈');
+    c.set('refund', rough(Math.abs(r.refund)));
+    c.set('prepaidLabel', r.estimated ? '이미 낸 세금 (추정)' : '이미 낸 세금');
+    c.set('prepaid', won(r.prepaidWithLocal));
+    c.set('final', won(r.finalWithLocal));
+    c.set(
+      'card',
+      r.card.shortfall > 0
+        ? `카드는 ${readWon(Math.ceil(r.card.threshold))}을 넘게 써야 공제가 시작돼요. 지금은 ${readWon(Math.ceil(r.card.shortfall))}이 모자라요.`
+        : `카드 공제 문턱(${readWon(Math.ceil(r.card.threshold))})을 넘어 ${readWon(Math.floor(r.card.total))}이 소득에서 빠져요.`,
+    );
+    c.form.querySelectorAll<HTMLElement>('[data-items]').forEach((dl) => {
+      dl.replaceChildren(
+        ...[...r.items]
+          .sort((a, b) => b.saved - a.saved)
+          .map(({ key, saved }) => {
+            const row = document.createElement('div');
+            const dt = document.createElement('dt');
+            const dd = document.createElement('dd');
+            dt.textContent = NAMES[key];
+            dd.textContent = saved > 0 ? `−${won(saved)}` : '효과 없음';
+            row.append(dt, dd);
+            return row;
+          }),
+      );
+    });
+  });
+</script>
+
+<style>
+  .group { border-top: 1px solid var(--line); padding-top: 0.85rem; }
+  .group summary { cursor: pointer; font-weight: 700; min-height: 2rem; }
+  .group[open] summary { margin-bottom: 0.75rem; }
+  .group :global(.field + .field) { margin-top: 0.6rem; }
+  .slip__total--first { border-top: 0; margin-top: 0; padding-bottom: 0.6rem; }
+  .slip__total--first output { font-size: clamp(1.75rem, 7.5vw, 2.4rem); }
+  @media (min-width: 760px) {
+    .slip--sticky { position: sticky; top: 1rem; }
+  }
+</style>

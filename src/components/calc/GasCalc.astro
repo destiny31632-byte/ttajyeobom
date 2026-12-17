@@ -1,0 +1,62 @@
+---
+import LiveResult from './LiveResult.astro';
+import NumberField from './NumberField.astro';
+import MoneyField from './MoneyField.astro';
+import { GAS, estimateGas } from '../../lib/money/gas.mjs';
+
+const { wide = false } = Astro.props as { wide?: boolean };
+const first = estimateGas(100)!;
+const f = (n: number) => `${n.toLocaleString('ko-KR')}원`;
+---
+
+<form class:list={['calc', { 'calc--wide': wide }]} data-calc="gas" data-pagefind-ignore>
+  <div class="calc__inputs">
+    <fieldset class="segment">
+      <legend class="sr-only">무엇을 알고 있나요</legend>
+      <label><input type="radio" name="mode" value="usage" checked /><span>사용량을 알아요</span></label>
+      <label><input type="radio" name="mode" value="bill" /><span>청구액만 알아요</span></label>
+    </fieldset>
+    <div data-show="usage"><NumberField name="m3" label="한 달 사용량" value={100} unit="㎥" max={1000} hint="고지서의 '사용량(㎥)'이에요" /></div>
+    <div data-show="bill" hidden><MoneyField name="bill" label="고지서 청구액" value={150000} hint="연체료나 할인이 없는 금액" /></div>
+    <p class="calc__note">서울 주택용 난방 단가({GAS.asOf}부터)예요. 지역마다 단가가 달라서 다른 지역은 조금 차이가 나요.</p>
+    <p class="calc__error" role="alert" data-out="error"></p>
+    <LiveResult label="예상 청구액" out="total" value={f(first.total)} labelOut="label" />
+  </div>
+  <div class="slip">
+    <div class="slip__head"><strong>가스요금</strong><span>부가세 포함</span></div>
+    <dl>
+      <div><dt>사용량</dt><dd data-out="m3">100㎥</dd></div>
+      <div><dt>사용요금</dt><dd data-out="usage">{f(first.usage)}</dd></div>
+      <div><dt>기본요금</dt><dd data-out="base">{f(first.base)}</dd></div>
+      <div><dt>부가가치세</dt><dd data-out="vat">{f(first.vat)}</dd></div>
+    </dl>
+    <div class="slip__total">
+      <span data-out="label">예상 청구액</span>
+      <output><span class="mark" data-out="total">{f(first.total)}</span></output>
+    </div>
+    <p class="slip__after" data-out="save"></p>
+  </div>
+</form>
+
+<script>
+  import { estimateGas, gasUsageFromBill } from '../../lib/money/gas.mjs';
+  import { mountCalc, won } from '../../scripts/calc-ui';
+
+  mountCalc('gas', (c) => {
+    const byBill = c.value('mode') === 'bill';
+    c.show('usage', !byBill);
+    c.show('bill', byBill);
+    const m3 = byBill ? gasUsageFromBill(c.num('bill')) : c.num('m3', NaN);
+    const r = m3 === null ? null : estimateGas(m3);
+    c.set('error', r ? '' : byBill ? '청구액을 1,375원 이상으로 넣어 주세요.' : '0~1,000㎥ 사이로 넣어 주세요.');
+    const amount = m3 === null ? '—' : `${m3.toLocaleString('ko-KR', { maximumFractionDigits: 1 })}㎥`;
+    c.set('m3', r ? amount : '—');
+    c.set('usage', r ? won(r.usage) : '—');
+    c.set('base', r ? won(r.base) : '—');
+    c.set('vat', r ? won(r.vat) : '—');
+    c.set('label', byBill ? '쓴 가스' : '예상 청구액');
+    c.set('total', r ? (byBill ? amount : won(r.total)) : '—');
+    const less = r && r.m3 >= 10 ? estimateGas(r.m3 * 0.9) : null;
+    c.set('save', r && less ? `여기서 사용량을 10% 줄이면 ${won(r.total - less.total)} 덜 나와요.` : '');
+  });
+</script>

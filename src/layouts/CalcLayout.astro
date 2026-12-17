@@ -1,0 +1,95 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Calculator from '../components/calc/Calculator.astro';
+import { CALCULATORS, getCalculator, type CalculatorId } from '../config/calculators';
+import { getPublishedPosts, postUrl } from '../lib/posts';
+import { formatDateKo } from '../lib/format';
+import { breadcrumbLd, graph, organizationLd, websiteLd } from '../lib/seo';
+
+interface Props {
+  id: CalculatorId;
+  /** 검색 결과에 보일 제목. 없으면 계산기 이름 */
+  title?: string;
+  /** 계산 기준을 적은 공식 자료 */
+  sources: { title: string; url: string; publisher: string }[];
+  /** 이어서 볼 글 slug */
+  guides: string[];
+}
+const { id, title, sources, guides } = Astro.props;
+const calc = getCalculator(id)!;
+const site = Astro.site!;
+const crumbs = [
+  { name: '홈', href: '/' },
+  { name: '계산기', href: '/calc/' },
+  { name: calc.name, href: calc.href },
+];
+const posts = await getPublishedPosts();
+const related = guides.flatMap((slug) => posts.filter((p) => p.id === slug));
+const updated = new Date(`${calc.updated}T09:00:00+09:00`);
+---
+
+<BaseLayout
+  title={title ?? calc.name}
+  description={calc.description}
+  jsonLd={graph(
+    {
+      '@type': 'WebApplication',
+      name: calc.name,
+      url: new URL(calc.href, site).href,
+      description: calc.description,
+      applicationCategory: 'FinanceApplication',
+      operatingSystem: 'Any',
+      inLanguage: 'ko-KR',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'KRW' },
+      publisher: { '@id': new URL('/#organization', site).href },
+    },
+    breadcrumbLd(site, crumbs),
+    websiteLd(site),
+    organizationLd(site),
+  )}
+>
+  <div data-pagefind-body>
+    <section class="desk tool">
+      <div class="container">
+        <Breadcrumb items={crumbs.slice(0, 2)} />
+        <h1>{calc.name}</h1>
+        <p class="lede">{calc.description}</p>
+        <Calculator id={id} wide />
+      </div>
+    </section>
+
+    <div class="reading">
+      <div class="prose body"><slot /></div>
+
+      {
+        related.length > 0 && (
+          <section class="block" data-pagefind-ignore>
+            <h2>더 자세히 알고 싶다면</h2>
+            <ul class="link-list">{related.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+          </section>
+        )
+      }
+      <section class="block" data-pagefind-ignore>
+        <h2>다른 계산기</h2>
+        <ul class="link-list">{CALCULATORS.filter((c) => c.id !== id).map((c) => <li><a href={c.href}>{c.question}</a></li>)}</ul>
+      </section>
+      <section class="info-block" data-pagefind-ignore>
+        <h2>계산 기준</h2>
+        <ol>{sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a> <small>{s.publisher}</small></li>)}</ol>
+        <p>{formatDateKo(updated)}에 확인한 기준이에요. 넣은 숫자는 어디에도 보내거나 저장하지 않고 이 화면에서만 계산해요.</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .tool { padding-block: 1.5rem 2.25rem; }
+  .tool h1 { margin-top: 1rem; font-size: clamp(1.8rem, 6vw, 2.6rem); letter-spacing: -0.04em; }
+  .tool .lede { margin: 0.6rem 0 1.75rem; max-width: 40rem; color: var(--ink-2); }
+  .body { padding-top: 0.5rem; }
+  .body > :global(h2:first-child) { margin-top: 2rem; }
+  .block { margin-top: 3rem; }
+  .block h2 { padding-bottom: 0.75rem; border-bottom: 2px solid var(--line-strong); font-size: 1.25rem; }
+</style>

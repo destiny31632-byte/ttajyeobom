@@ -1,0 +1,23 @@
+---
+import type { CalculatorId } from '../../config/calculators';
+import AnnualLeaveCalc from './AnnualLeaveCalc.astro';
+import ElectricityCalc from './ElectricityCalc.astro';
+import GasCalc from './GasCalc.astro';
+import HeaterCalc from './HeaterCalc.astro';
+import SalaryCalc from './SalaryCalc.astro';
+import YearEndTaxCalc from './YearEndTaxCalc.astro';
+
+interface Props {
+  id: CalculatorId;
+  wide?: boolean;
+  salary?: { monthly?: number; year?: 2026 | 2027 };
+}
+const { id, wide = false, salary = {} } = Astro.props;
+---
+
+{id === 'salary' && <SalaryCalc wide={wide} {...salary} />}
+{id === 'year-end-tax' && <YearEndTaxCalc wide={wide} />}
+{id === 'annual-leave' && <AnnualLeaveCalc wide={wide} />}
+{id === 'electricity' && <ElectricityCalc wide={wide} />}
+{id === 'heater' && <HeaterCalc wide={wide} />}
+{id === 'gas' && <GasCalc wide={wide} />}

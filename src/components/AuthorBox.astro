@@ -7,15 +7,10 @@ interface Props {
 const a = AUTHORS[Astro.props.authorId] ?? AUTHORS.editor;
 ---
 
-<section class="author-box" aria-label="작성자 정보" data-pagefind-ignore>
-  <div class="avatar" aria-hidden="true">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-      <circle cx="12" cy="8" r="4"></circle>
-      <path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path>
-    </svg>
-  </div>
-  <div>
-    <h2><a href={`/author/${a.id}/`}>{a.name}</a> <small>· {a.role}</small></h2>
-    <p>{a.shortBio}</p>
-  </div>
+<section class="info-block" aria-labelledby="author-title" data-pagefind-ignore>
+  <h2 id="author-title">이 글을 만든 사람과 방법</h2>
+  <p>
+    <a href={`/author/${a.id}/`}>{a.name}</a>가 {a.shortBio}
+  </p>
+  <p>숫자가 틀렸거나 제도가 바뀌었다면 <a href="/contact/">알려 주세요</a>. 확인해서 고치고 고친 날을 적어요.</p>
 </section>

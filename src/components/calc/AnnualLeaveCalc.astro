@@ -1,0 +1,51 @@
+---
+import LiveResult from './LiveResult.astro';
+import MoneyField from './MoneyField.astro';
+import NumberField from './NumberField.astro';
+import { annualLeavePay } from '../../lib/money/annual-leave.mjs';
+
+const { wide = false } = Astro.props as { wide?: boolean };
+const first = annualLeavePay(3000000, 5)!;
+const f = (n: number) => `${n.toLocaleString('ko-KR')}원`;
+---
+
+<form class:list={['calc', { 'calc--wide': wide }]} data-calc="annual-leave" data-pagefind-ignore>
+  <div class="calc__inputs">
+    <MoneyField name="wage" label="월 통상임금 (기본급 + 매달 고정 수당)" value={3000000} hint="기본급과 고정 수당을 더한 금액" />
+    <div class="calc__row">
+      <NumberField name="days" label="남은 연차" value={5} unit="일" max={60} step={0.5} />
+      <NumberField name="week" label="일주일 근무시간" value={40} unit="시간" min={15} max={40} />
+    </div>
+    <p class="calc__error" role="alert" data-out="error"></p>
+    <LiveResult label="받을 연차수당" out="total" value={f(first.total)} />
+  </div>
+  <div class="slip">
+    <div class="slip__head"><strong>연차수당</strong><span>세금 떼기 전</span></div>
+    <dl>
+      <div><dt>한 달 근로시간</dt><dd data-out="hours">209시간</dd></div>
+      <div><dt>시간당 통상임금</dt><dd data-out="hourly">{f(first.hourly)}</dd></div>
+      <div><dt>연차 하루치</dt><dd data-out="daily">{f(first.daily)}</dd></div>
+    </dl>
+    <div class="slip__total">
+      <span>받을 연차수당</span>
+      <output><span class="mark" data-out="total">{f(first.total)}</span></output>
+    </div>
+  </div>
+</form>
+
+<script>
+  import { annualLeavePay } from '../../lib/money/annual-leave.mjs';
+  import { mountCalc, won } from '../../scripts/calc-ui';
+
+  mountCalc('annual-leave', (c) => {
+    const week = c.num('week', 40);
+    // 주휴시간(주 근로시간 ÷ 5)까지 더해 한 달 시간으로 바꿉니다. 주 40시간이면 209시간
+    const monthly = Math.round(((week + week / 5) * 365) / 7 / 12);
+    const r = week >= 15 && week <= 40 ? annualLeavePay(c.num('wage'), c.num('days'), week / 5, monthly) : null;
+    c.set('error', r ? '' : week < 15 ? '일주일에 15시간 미만이면 연차가 생기지 않아요.' : week > 40 ? '연장근로를 뺀 시간(최대 40시간)을 넣어 주세요.' : '월 통상임금과 남은 일수를 확인해 주세요.');
+    c.set('hours', r ? `${monthly}시간` : '—');
+    c.set('hourly', r ? won(r.hourly) : '—');
+    c.set('daily', r ? won(r.daily) : '—');
+    c.set('total', r ? won(r.total) : '—');
+  });
+</script>

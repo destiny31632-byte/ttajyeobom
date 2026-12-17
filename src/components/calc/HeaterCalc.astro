@@ -1,0 +1,54 @@
+---
+import LiveResult from './LiveResult.astro';
+import NumberField from './NumberField.astro';
+import { estimateHeaterCost } from '../../lib/electricity-estimate.mjs';
+
+const { wide = false } = Astro.props as { wide?: boolean };
+const first = estimateHeaterCost(300, 1000, 3, 30, 100)!;
+const f = (n: number) => `${n.toLocaleString('ko-KR')}원`;
+---
+
+<form class:list={['calc', { 'calc--wide': wide }]} data-calc="heater" data-pagefind-ignore>
+  <div class="calc__inputs">
+    <div class="calc__row">
+      <NumberField name="base" label="평소 한 달 사용량" value={300} unit="kWh" min={1} max={1000} hint="난방기 켜기 전" />
+      <NumberField name="watts" label="난방기 소비전력" value={1000} unit="W" min={1} max={3000} hint="제품 라벨에 있어요" />
+    </div>
+    <div class="calc__row">
+      <NumberField name="hours" label="하루에 켜는 시간" value={3} unit="시간" min={0.5} max={24} step={0.5} />
+      <NumberField name="days" label="한 달에 켜는 날" value={30} unit="일" min={1} max={31} />
+    </div>
+    <NumberField name="duty" label="실제로 열을 내는 시간 비율" value={100} unit="%" max={100} hint="온도조절기가 없으면 100% 그대로 두세요" />
+    <p class="calc__error" role="alert" data-out="error"></p>
+    <LiveResult label="한 달에 더 내는 돈" out="extra" value={f(first.extraWon)} />
+  </div>
+  <div class="slip">
+    <div class="slip__head"><strong>늘어나는 전기요금</strong><span>2026년 4분기 단가</span></div>
+    <dl>
+      <div><dt>더 쓰는 전기</dt><dd data-out="kwh">{first.additionalKwh}kWh</dd></div>
+      <div><dt>켜기 전 요금</dt><dd data-out="before">{f(first.before)}</dd></div>
+      <div><dt>켠 뒤 요금</dt><dd data-out="after">{f(first.after)}</dd></div>
+    </dl>
+    <div class="slip__total">
+      <span>한 달에 더 내는 돈</span>
+      <output><span class="mark" data-out="extra">{f(first.extraWon)}</span></output>
+    </div>
+    <p class="slip__after" data-out="perDay"></p>
+  </div>
+</form>
+
+<script>
+  import { estimateHeaterCost } from '../../lib/electricity-estimate.mjs';
+  import { mountCalc, won } from '../../scripts/calc-ui';
+
+  mountCalc('heater', (c) => {
+    const days = Math.round(c.num('days'));
+    const r = estimateHeaterCost(Math.round(c.num('base')), c.num('watts'), c.num('hours'), days, c.num('duty'));
+    c.set('error', r ? '' : '값을 확인해 주세요. 평소 사용량과 난방기를 더해 1,000kWh까지 계산해요.');
+    c.set('kwh', r ? `${r.additionalKwh.toLocaleString('ko-KR', { maximumFractionDigits: 1 })}kWh` : '—');
+    c.set('before', r ? won(r.before) : '—');
+    c.set('after', r ? won(r.after) : '—');
+    c.set('extra', r ? won(r.extraWon) : '—');
+    c.set('perDay', r ? `하루에 약 ${won(r.extraWon / days)}꼴이에요.` : '');
+  });
+</script>

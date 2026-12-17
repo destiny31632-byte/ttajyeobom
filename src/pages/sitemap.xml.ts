@@ -1,14 +1,15 @@
 import type { APIContext } from 'astro';
+import { CALCULATORS } from '../config/calculators';
 import { CATEGORIES } from '../config/taxonomy';
 import { categoryUrl, getPublishedPosts, lastModified, postUrl } from '../lib/posts';
 import { STATIC_PAGES } from '../lib/static-pages';
 
 // 직접 만든 sitemap.xml: 발행 글은 실제 수정일(updatedDate)을 lastmod 로 사용합니다.
-// 자동 태그 목록과 검색/404 페이지는 제외합니다.
+// 검색과 404 페이지는 제외합니다.
 export async function GET(context: APIContext) {
   const site = context.site!;
   const posts = (await getPublishedPosts()).filter((p) => !p.data.draft);
-  const newest = posts.length ? lastModified(posts[0]) : new Date();
+  const newest = new Date(Math.max(...posts.map((p) => lastModified(p).valueOf())));
   const abs = (path: string) => new URL(path, site).href;
   const iso = (d: Date) => d.toISOString();
 
@@ -17,9 +18,10 @@ export async function GET(context: APIContext) {
   entries.push({ loc: abs('/posts/'), lastmod: iso(newest) });
   for (const c of CATEGORIES) {
     const list = posts.filter((p) => p.data.category === c.slug);
-    if (list.length) entries.push({ loc: abs(categoryUrl(c.slug)), lastmod: iso(lastModified(list[0])) });
+    if (list.length) entries.push({ loc: abs(categoryUrl(c.slug)), lastmod: iso(new Date(Math.max(...list.map((p) => lastModified(p).valueOf())))) });
   }
-  // 태그 목록은 탐색용으로 남기되, sitemap에는 글과 대표 섹션을 우선 제시합니다.
+  entries.push({ loc: abs('/calc/'), lastmod: CALCULATORS.map((c) => c.updated).sort().at(-1) });
+  for (const c of CALCULATORS) entries.push({ loc: abs(c.href), lastmod: c.updated });
   for (const page of STATIC_PAGES) entries.push({ loc: abs(page.href), lastmod: page.updated });
   for (const p of posts) entries.push({ loc: abs(postUrl(p)), lastmod: iso(lastModified(p)) });
 

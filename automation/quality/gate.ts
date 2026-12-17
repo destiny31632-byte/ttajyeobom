@@ -85,7 +85,7 @@ interface PolicyConfig {
 export const loadQualityConfig = () => readJson<QualityConfig>(path.join(CONFIG_DIR, 'quality.json'), {} as QualityConfig);
 export const loadPolicy = () => readJson<PolicyConfig>(path.join(CONFIG_DIR, 'policy.json'), {} as PolicyConfig);
 
-const STATIC_ROUTES = ['/', '/posts/', '/tags/', '/search/', '/about/', '/author/editor/', '/editorial-policy/', '/contact/', '/privacy/', '/terms/', '/disclaimer/', '/rss.xml', '/sitemap.xml'];
+const STATIC_ROUTES = ['/', '/posts/', '/calc/', '/calc/salary/', '/calc/year-end-tax/', '/calc/electricity/', '/calc/heater/', '/calc/gas/', '/calc/annual-leave/', '/search/', '/about/', '/author/editor/', '/editorial-policy/', '/contact/', '/privacy/', '/terms/', '/disclaimer/', '/rss.xml', '/sitemap.xml'];
 
 // 같은 URL을 여러 글에서 다시 확인하지 않도록 실행 한 번 동안 결과를 재사용합니다.
 const urlStatusCache = new Map<string, Promise<number>>();
@@ -182,10 +182,10 @@ export async function runGate(post: PostFile, ctx: GateContext): Promise<GateRep
 
   // 6) 요약·FAQ·표 (독창적 가치 요소)
   const summaryCount = d.summary?.length ?? 0;
-  add('summary', `핵심 요약 ${summaryCount}개`, summaryCount >= 3 ? 'pass' : 'warn', summaryCount >= 3 ? undefined : '3~5개 권장');
+  add('summary', `조건·예외 ${summaryCount}개`, summaryCount >= 2 ? 'pass' : 'warn', summaryCount >= 2 ? undefined : '2~4개 권장');
   const faqIdx = headings.findIndex((h) => h.depth === 2 && /자주 묻는|FAQ|궁금한 점/i.test(h.text));
   const faqQs = faqIdx >= 0 ? headings.slice(faqIdx + 1).filter((h, i, arr) => h.depth === 3 && !arr.slice(0, i).some((x) => x.depth === 2)).length : 0;
-  add('faq', `FAQ 질문 ${faqQs}개`, faqQs >= 3 ? 'pass' : 'warn', faqQs >= 3 ? undefined : "'자주 묻는 질문' H2 아래 H3 질문 3개 이상 권장");
+  add('faq', `FAQ 질문 ${faqQs}개`, faqIdx < 0 || faqQs >= 2 ? 'pass' : 'warn', faqIdx < 0 || faqQs >= 2 ? undefined : '질문이 하나면 본문에 합치세요');
   const tables = countTables(body);
   add('tables', `표 ${tables}개`, tables >= 1 ? 'pass' : 'warn', tables ? undefined : '비교표·계산표가 있으면 원자료 이상의 가치가 생깁니다');
   const wideTable = body

@@ -1,0 +1,93 @@
+---
+import LiveResult from './LiveResult.astro';
+import MoneyField from './MoneyField.astro';
+import SelectField from './SelectField.astro';
+import { takeHome } from '../../lib/money/paycheck.mjs';
+
+interface Props {
+  /** 처음 보여 줄 세전 월급 */
+  monthly?: number;
+  year?: 2026 | 2027;
+  wide?: boolean;
+}
+const { monthly = 3000000, year = 2026, wide = false } = Astro.props;
+const first = takeHome({ monthly, nonTaxable: 200000, family: 1, children: 0, year })!;
+const f = (n: number) => n.toLocaleString('ko-KR');
+const rows = [
+  ['pension', '국민연금', first.pension],
+  ['health', '건강보험', first.health],
+  ['care', '장기요양보험', first.care],
+  ['employment', '고용보험', first.employment],
+  ['incomeTax', '소득세', first.incomeTax],
+  ['localTax', '지방소득세', first.localTax],
+] as const;
+---
+
+<form class:list={['calc', { 'calc--wide': wide }]} data-calc="salary" data-pagefind-ignore>
+  <div class="calc__inputs">
+    <slot />
+    <fieldset class="segment">
+      <legend class="sr-only">무엇으로 계산할까요</legend>
+      <label><input type="radio" name="basis" value="month" checked /><span>월급으로</span></label>
+      <label><input type="radio" name="basis" value="year" /><span>연봉으로</span></label>
+    </fieldset>
+    <MoneyField name="pay" label="세전 금액" value={monthly} hint="세금 떼기 전 금액" />
+    <MoneyField name="nontax" label="한 달 비과세 금액 (식대 등)" value={200000} hint="모르면 그대로 두세요" />
+    <div class="calc__row">
+      <SelectField name="family" label="부양가족 (본인 포함)" value={1} options={Array.from({ length: 8 }, (_, i) => ({ value: i + 1, text: `${i + 1}명` }))} />
+      <SelectField name="children" label="그중 8~20세 자녀" value={0} options={Array.from({ length: 5 }, (_, i) => ({ value: i, text: i ? `${i}명` : '없음' }))} />
+    </div>
+    <fieldset class="segment">
+      <legend>언제 받는 월급인가요?</legend>
+      <label><input type="radio" name="year" value="2026" checked={year === 2026} /><span>2026년</span></label>
+      <label><input type="radio" name="year" value="2027" checked={year === 2027} /><span>2027년</span></label>
+    </fieldset>
+    <p class="calc__error" role="alert" data-out="error"></p>
+    <LiveResult label="통장에 들어오는 돈" out="net" value={`${f(first.net)}원`} />
+  </div>
+  <div class="slip">
+    <div class="slip__head"><strong>급여명세서</strong><span><span data-out="year">{year}</span>년 예상</span></div>
+    <dl>
+      <div class="slip__sum"><dt>세전 월급</dt><dd data-out="gross">{f(first.gross)}</dd></div>
+      {rows.map(([key, label, value]) => <div><dt>{label}</dt><dd data-out={key}>{value ? `−${f(value)}` : '0'}</dd></div>)}
+      <div class="slip__sum"><dt>빠지는 돈</dt><dd data-out="deductions">−{f(first.deductions)}</dd></div>
+    </dl>
+    <div class="slip__total">
+      <span id="salary-net">통장에 들어오는 돈</span>
+      <output aria-labelledby="salary-net"><span class="mark" data-out="net">{f(first.net)}원</span></output>
+    </div>
+    <p class="slip__after" data-out="compare"></p>
+  </div>
+</form>
+
+<script>
+  import { takeHome } from '../../lib/money/paycheck.mjs';
+  import { minus, mountCalc, won } from '../../scripts/calc-ui';
+
+  mountCalc('salary', (c) => {
+    const yearly = c.value('basis') === 'year';
+    const monthly = Math.round(c.num('pay') / (yearly ? 12 : 1));
+    const year = Number(c.value('year')) as 2026 | 2027;
+    const input = { monthly, nonTaxable: c.num('nontax'), family: c.num('family', 1), children: c.num('children') };
+    const r = takeHome({ ...input, year });
+    c.set(
+      'error',
+      r ? '' : input.children >= input.family ? '부양가족 수에는 본인과 자녀가 모두 들어가야 해요.' : input.nonTaxable > monthly ? '비과세 금액이 월급보다 커요.' : '세전 월급을 10만 원 이상으로 넣어 주세요.',
+    );
+    if (!r) {
+      c.set('net', '—');
+      c.set('compare', '');
+      return;
+    }
+    c.set('year', String(year));
+    c.set('gross', r.gross.toLocaleString('ko-KR'));
+    for (const key of ['pension', 'health', 'care', 'employment', 'incomeTax', 'localTax', 'deductions'] as const) c.set(key, minus(r[key]));
+    c.set('net', won(r.net));
+    const before = takeHome({ ...input, year: 2026 });
+    const after = takeHome({ ...input, year: 2027 });
+    if (before && after) {
+      const diff = before.net - after.net;
+      c.set('compare', diff > 0 ? `월급이 그대로면 2027년에는 매달 ${won(diff)} 덜 들어와요.` : '');
+    }
+  });
+</script>

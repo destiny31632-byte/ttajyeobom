@@ -183,6 +183,19 @@
       "sourceUrl": "https://mois.go.kr/frt/sub/a06/b06/hometownLovedonation/screen.do",
       "evidence": "답례품은 기부금의 30퍼센트 이내에서 지자체가 제공 가능. 세액공제는 답례품과 별도의 혜택.",
       "asOf": "2026-12-08"
+    },
+    {
+      "claim": "2026년 12월 2일 국회 본회의는 정부가 제출한 2026년 세제개편 법안 11개를 의결했다. 공포 여부는 확인되지 않았다.",
+      "value": "12 2 11",
+      "sourceUrl": "https://eiec.kdi.re.kr/policy/materialView.do?num=290726&topic=L",
+      "evidence": "12.2.(수) 국회 본회의에 정부가 제출한 총 11개의 2026년 세제개편 법안을 의결하였으며",
+      "asOf": "2026-12-18"
+    }
+  ],
+  "corrections": [
+    {
+      "checkedAt": "2026-12-18",
+      "note": "12월 2일 본회의 의결을 반영했다. 항목별 최종 내용은 공포된 법 조문으로 다시 확인해야 한다."
     }
   ]
 }

@@ -1,569 +1,587 @@
 {
  "2026-civil-documents-online-issuance-guide": {
-  "target": "/category/public/",
-  "title": "2026 민원서류 발급 가이드: 등본·가족관계증명서·인감 수수료",
   "pubDate": "2026-10-02",
-  "category": "public",
-  "chars": 4952
+  "target": "/posts/",
+  "title": "2026 민원서류 발급 가이드: 등본·가족관계증명서·인감 수수료"
  },
  "2026-driver-license-renewal-guide": {
-  "target": "/category/public/",
-  "title": "2026 운전면허 갱신·적성검사: 기간·수수료·온라인 신청",
   "pubDate": "2026-10-02",
-  "category": "public",
-  "chars": 5084
+  "target": "/posts/",
+  "title": "2026 운전면허 갱신·적성검사: 기간·수수료·온라인 신청"
+ },
+ "2026-energy-voucher-december-31-application-amount-guide": {
+  "pubDate": "2026-12-08",
+  "target": "/category/bills/",
+  "title": "에너지바우처 12월 31일 마감, 1인 295,200원부터 4인 701,300원"
+ },
+ "2026-national-health-screening-december-31-deadline-guide": {
+  "pubDate": "2026-12-09",
+  "target": "/posts/",
+  "title": "2026 국가건강검진 12월 31일 마감: 대상 조회와 미수검자 추가 등록"
+ },
+ "2026-overseas-shopping-customs-duty-guide": {
+  "pubDate": "2026-10-02",
+  "target": "/posts/",
+  "title": "2026 해외직구 관세 계산법: 150달러 면세·미국 200달러·통관 정리"
  },
  "2026-passport-issue-renewal-travel-documents-guide": {
-  "target": "/category/public/",
-  "title": "2026 여권 발급·재발급 가이드: 10년 수수료·온라인 신청·준비물",
   "pubDate": "2026-10-02",
-  "category": "travel",
-  "chars": 4969
+  "target": "/posts/",
+  "title": "2026 여권 발급·재발급 가이드: 10년 수수료·온라인 신청·준비물"
  },
  "75-inch-tv-december-coupang-price-panel-guide": {
-  "target": "/category/home/",
-  "title": "75인치 TV 78만원부터 210만원, 12월 쿠팡에서 2.7배 벌어진 이유",
   "pubDate": "2026-12-06",
-  "category": "home",
-  "chars": 7179
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "75인치 TV 78만원부터 210만원, 12월 쿠팡에서 2.7배 벌어진 이유"
  },
  "air-fryer-5l-vs-15l-capacity-power-coating-safety-guide": {
-  "target": "/category/home/",
-  "title": "에어프라이어 5L와 15L, 값은 1만 2천원 차이인데 소비전력은 2.2배",
   "pubDate": "2026-11-16",
-  "category": "home",
-  "chars": 8957
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "에어프라이어 5L와 15L, 값은 1만 2천원 차이인데 소비전력은 2.2배"
+ },
+ "air-purifier-compatible-filter-genuine-cost-20-product-test-guide": {
+  "pubDate": "2026-11-18",
+  "target": "/posts/",
+  "title": "호환필터 20개 중 유해가스 기준 넘긴 건 4개, 정품 8만9천원과 3만2천원 사이"
+ },
+ "bathroom-heater-types-waterproof-electricity-guide": {
+  "pubDate": "2026-10-29",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "욕실 히터 비교: 온풍기·골드램프·방수 컨벡터 전기세와 IPX"
  },
  "bidet-instant-heating-vs-tank-energy-label-electricity-guide": {
-  "target": "/category/home/",
-  "title": "비데 전기요금, 순간온수식이 늘 싸지는 않다 — 연 16,000원과 58,000원",
   "pubDate": "2026-11-29",
-  "category": "home",
-  "chars": 7821
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "비데 전기요금, 순간온수식이 늘 싸지는 않다 — 연 16,000원과 58,000원"
  },
  "black-friday-2026-appliance-deadline-total-cost-guide": {
-  "target": "/category/living/",
-  "title": "블랙프라이데이 30% 할인보다 3년 유지비가 큰 이유, 11월 말 마감일 정리",
   "pubDate": "2026-11-24",
-  "category": "living",
-  "chars": 9056
+  "target": "/posts/",
+  "title": "블랙프라이데이 30% 할인보다 3년 유지비가 큰 이유, 11월 말 마감일 정리"
  },
  "boiler-away-mode-vs-ondol-room-temperature-gas-saving-guide": {
-  "target": "/posts/winter-boiler-away-mode-vs-off-break-even-heating-cost-guide/",
-  "title": "보일러 외출모드 vs 실내온도 vs 온돌: 가스비 절약 설정 차이",
   "pubDate": "2026-10-29",
-  "category": "home",
-  "chars": 8481
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "보일러 외출모드 vs 실내온도 vs 온돌: 가스비 절약 설정 차이"
  },
  "capsule-coffee-machine-extraction-time-capsule-cost-guide": {
-  "target": "/category/home/",
-  "title": "캡슐커피머신 10종 비교: 1잔 24g과 56g, 50초와 83초",
   "pubDate": "2026-11-16",
-  "category": "home",
-  "chars": 7518
+  "target": "/posts/",
+  "title": "캡슐커피머신 10종 비교: 1잔 24g과 56g, 50초와 83초"
+ },
+ "capsule-laundry-detergent-8-products-dissolution-cost-test-guide": {
+  "pubDate": "2026-11-23",
+  "target": "/posts/",
+  "title": "캡슐형 세탁세제 8종 시험, 8℃ 냉수엔 녹는 데 11분 걸리고 1회 세탁비는 6배"
+ },
+ "carbon-mat-10-products-temperature-deviation-heating-speed-guide": {
+  "pubDate": "2026-11-25",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "탄소매트 추천 10종 시험, 온도편차 0.4℃와 10.5℃·발열 12분과 49분"
  },
  "carbon-running-shoes-7-knee-impact-outsole-wear-guide": {
-  "target": "/category/living/",
-  "title": "카본 러닝화 7종, 추진력은 다 같았는데 겉창은 2.4mm와 6.8mm로 갈렸다",
   "pubDate": "2026-11-18",
-  "category": "living",
-  "chars": 8553
+  "target": "/posts/",
+  "title": "카본 러닝화 7종, 추진력은 다 같았는데 겉창은 2.4mm와 6.8mm로 갈렸다"
+ },
+ "christmas-tree-150cm-180cm-price-composition-kc-certification-guide": {
+  "pubDate": "2026-11-17",
+  "target": "/posts/",
+  "title": "크리스마스트리 추천 150cm·180cm, 17,900원과 94,900원 차이는 전구와 KC 인증"
  },
  "chrome-memory-saver-tab-reload-guide": {
-  "target": "/category/it/",
-  "title": "크롬 메모리 절약 설정, 탭이 새로고침될 때 확인할 순서",
   "pubDate": "2026-10-10",
-  "category": "it",
-  "chars": 7695
+  "target": "/posts/",
+  "title": "크롬 메모리 절약 설정, 탭이 새로고침될 때 확인할 순서"
  },
  "chrome-password-passkey-storage-guide": {
-  "target": "/category/it/",
-  "title": "크롬 비밀번호와 패스키, 저장 위치와 로그인 오류 확인 순서",
   "pubDate": "2026-10-27",
-  "category": "it",
-  "chars": 7439
+  "target": "/posts/",
+  "title": "크롬 비밀번호와 패스키, 저장 위치와 로그인 오류 확인 순서"
  },
  "clothing-care-machine-3-models-wrinkle-drying-dehumidification-cost-guide": {
-  "target": "/category/home/",
-  "title": "의류관리기 3종 시험, 구김은 2.5등급인데 건조는 1시간7분과 1시간30분",
   "pubDate": "2026-11-21",
-  "category": "home",
-  "chars": 8328
+  "target": "/posts/",
+  "title": "의류관리기 3종 시험, 구김은 2.5등급인데 건조는 1시간7분과 1시간30분"
+ },
+ "co-alarm-detector-15-products-13-fail-alarm-loudness-test-guide": {
+  "pubDate": "2026-11-26",
+  "target": "/posts/",
+  "title": "일산화탄소 경보기 추천, 15종 중 13종이 기준 미달이었다"
  },
  "coffee-grinder-8-models-grind-range-retention-noise-guide": {
-  "target": "/category/home/",
-  "title": "커피그라인더 8종 비교, 4만5천원 코맥은 에스프레소를 못 갈고 12만1천원 쿠쿠는 77dB",
   "pubDate": "2026-11-20",
-  "category": "home",
-  "chars": 8054
+  "target": "/posts/",
+  "title": "커피그라인더 8종 비교, 4만5천원 코맥은 에스프레소를 못 갈고 12만1천원 쿠쿠는 77dB"
+ },
+ "cordless-vacuum-battery-replacement-cost-runtime-warranty-guide": {
+  "pubDate": "2026-12-04",
+  "target": "/posts/",
+  "title": "무선청소기 배터리 교체 2만9천원과 16만원, 새로 살까 바꿀까"
  },
  "dehumidifier-mini-vs-8l-12l-dehumidification-rate-guide": {
-  "target": "/category/living/",
-  "title": "미니 제습기와 12리터 제습기, 표시 20.0리터가 실측 12.2리터인 이유",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 7089
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "미니 제습기와 12리터 제습기, 표시 20.0리터가 실측 12.2리터인 이유"
+ },
+ "desk-foot-warmer-partition-heater-types-electricity-guide": {
+  "pubDate": "2026-10-29",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "사무실·원룸 발난로 비교: 파티션 히터 vs 데스크 온열패드 vs 카본히터 전기세·화재 안전 기준"
  },
  "dishwasher-3-vs-6-person-drying-method-electricity-guide": {
-  "target": "/category/home/",
-  "title": "소형 식기세척기 추천 6종, 세척력은 같고 연 전기요금은 2만5천원과 4만7천원",
   "pubDate": "2026-11-21",
-  "category": "home",
-  "chars": 12049
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "소형 식기세척기 추천 6종, 세척력은 같고 연 전기요금은 2만5천원과 4만7천원"
+ },
+ "electric-heating-blanket-carbon-mat-comparison-guide": {
+  "pubDate": "2026-10-27",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "전기장판·온수매트·카본매트 차이: 전기세·전자파·세탁 비교"
  },
  "electric-heating-pad-19-products-surface-temperature-85c-guide": {
-  "target": "/posts/carbon-mat-10-products-temperature-deviation-heating-speed-guide/",
-  "title": "전기찜질기 19종 중 7개가 표면온도 초과, 61℃와 100℃ 사이",
   "pubDate": "2026-11-19",
-  "category": "home",
-  "chars": 7443
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "전기찜질기 19종 중 7개가 표면온도 초과, 61℃와 100℃ 사이"
  },
  "electric-kettle-boil-time-surface-temperature-glass-stainless-guide": {
-  "target": "/category/home/",
-  "title": "온도조절 전기포트 시험: 3분 15초와 9분 8초, 표면 43도와 90도",
   "pubDate": "2026-11-16",
-  "category": "home",
-  "chars": 7580
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "온도조절 전기포트 시험: 3분 15초와 9분 8초, 표면 43도와 90도"
  },
  "electric-shaver-47300-vs-113900-rotary-foil-waterproof-guide": {
-  "target": "/category/living/",
-  "title": "전기면도기 4만7,300원 vs 11만3,900원, 6만6,600원 차이의 정체",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 7253
+  "target": "/posts/",
+  "title": "전기면도기 4만7,300원 vs 11만3,900원, 6만6,600원 차이의 정체"
  },
  "electric-toothbrush-26970-vs-72100-head-cost-3year-guide": {
-  "target": "/category/living/",
-  "title": "전동칫솔 2만6,970원·4만9,090원·7만2,100원, 3년 교체모값이 본체값을 넘어선다",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 8459
+  "target": "/posts/",
+  "title": "전동칫솔 2만6,970원·4만9,090원·7만2,100원, 3년 교체모값이 본체값을 넘어선다"
  },
  "fabric-deodorizer-8-products-odor-type-price-per-100ml-guide": {
-  "target": "/category/living/",
-  "title": "섬유탈취제 8종 시험, 고기 냄새 잡는 건 2종뿐 값은 2.3배",
   "pubDate": "2026-11-27",
-  "category": "living",
-  "chars": 5786
+  "target": "/posts/",
+  "title": "섬유탈취제 8종 시험, 고기 냄새 잡는 건 2종뿐 값은 2.3배"
  },
  "goose-down-padding-24-products-geese-down-ratio-guide": {
-  "target": "/posts/winter-bedding-microfiber-vs-goose-down-vs-allergy-care-guide/",
-  "title": "구스다운 패딩 24종 중 5종은 거위털 80% 미달, 2종은 오리털이었다",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 5732
+  "target": "/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/",
+  "title": "구스다운 패딩 24종 중 5종은 거위털 80% 미달, 2종은 오리털이었다"
  },
  "hairdryer-23900-vs-114590-watt-drying-time-guide": {
-  "target": "/category/living/",
-  "title": "헤어드라이어 2,300W 2만3,900원 vs 1,500W 11만4,590원, 4.8배 차이의 정체",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 8005
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "헤어드라이어 2,300W 2만3,900원 vs 1,500W 11만4,590원, 4.8배 차이의 정체"
  },
  "handheld-steamer-vs-stand-steamer-steam-rate-tank-guide": {
-  "target": "/category/home/",
-  "title": "핸디형 vs 스탠드형 스팀다리미: 3만원대 증기량이 2배 차이 나는 이유",
   "pubDate": "2026-11-15",
-  "category": "home",
-  "chars": 6244
+  "target": "/posts/",
+  "title": "핸디형 vs 스탠드형 스팀다리미: 3만원대 증기량이 2배 차이 나는 이유"
  },
  "handheld-vacuum-vs-car-vacuum-suction-pa-watt-runtime-guide": {
-  "target": "/posts/cordless-vacuum-battery-replacement-cost-runtime-warranty-guide/",
-  "title": "핸디 청소기 vs 차량용 청소기: 18,000Pa·35분 표기가 반씩 어긋나는 이유",
   "pubDate": "2026-11-15",
-  "category": "home",
-  "chars": 6055
+  "target": "/posts/",
+  "title": "핸디 청소기 vs 차량용 청소기: 18,000Pa·35분 표기가 반씩 어긋나는 이유"
  },
  "humidifier-types-electricity-cleaning-guide": {
-  "target": "/posts/winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide/",
-  "title": "가습기 방식 비교: 가열식·초음파 전기세와 세척·소음 차이",
   "pubDate": "2026-10-27",
-  "category": "home",
-  "chars": 3717
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "가습기 방식 비교: 가열식·초음파 전기세와 세척·소음 차이"
+ },
+ "indoor-heating-tent-vs-thermal-curtain-comparison-guide": {
+  "pubDate": "2026-10-28",
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "난방텐트 vs 방한커튼, 실내온도 상승·결로·원룸 난방비 비교"
  },
  "induction-1-burner-vs-2-burner-power-socket-cost-guide": {
-  "target": "/category/living/",
-  "title": "인덕션 1구 2구 차이: 6만원과 11만원, 갈리는 건 화구와 콘센트였다",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 7206
+  "target": "/posts/",
+  "title": "인덕션 1구 2구 차이: 6만원과 11만원, 갈리는 건 화구와 콘센트였다"
  },
  "induction-pot-10-products-heating-time-weight-price-guide": {
-  "target": "/category/home/",
-  "title": "인덕션 냄비 10종 비교, 같은 20cm인데 무게 2배·가격 2.8배",
   "pubDate": "2026-11-25",
-  "category": "home",
-  "chars": 7447
+  "target": "/posts/",
+  "title": "인덕션 냄비 10종 비교, 같은 20cm인데 무게 2배·가격 2.8배"
+ },
+ "integrated-washer-dryer-15kg-vs-tower-20kg-december-price-guide": {
+  "pubDate": "2026-12-05",
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "일체형 세탁건조기 330만원, 세탁기+건조기 세트 241만원과 갈리는 15kg"
  },
  "ip-camera-10-models-privacy-security-video-clarity-comparison-guide": {
-  "target": "/category/it/",
-  "title": "IP카메라 10종 보안점검, 사생활 유출 취약 3종과 화질 좋은 3종",
   "pubDate": "2026-11-20",
-  "category": "it",
-  "chars": 7831
+  "target": "/posts/",
+  "title": "IP카메라 10종 보안점검, 사생활 유출 취약 3종과 화질 좋은 3종"
  },
  "kimchi-refrigerator-lid-vs-stand-221l-490l-power-cost-guide": {
-  "target": "/category/home/",
-  "title": "김치냉장고 뚜껑형 221L 66만원, 스탠드형 490L 165만원, 전기요금 42.6% 차이",
   "pubDate": "2026-11-21",
-  "category": "home",
-  "chars": 10338
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "김치냉장고 뚜껑형 221L 66만원, 스탠드형 490L 165만원, 전기요금 42.6% 차이"
  },
  "led-desk-stand-12-products-illuminance-uniformity-flicker-guide": {
-  "target": "/category/home/",
-  "title": "LED 스탠드 12종 시험, 2,053lx와 1,007lx 중 눈에 편한 쪽",
   "pubDate": "2026-11-19",
-  "category": "home",
-  "chars": 6940
+  "target": "/posts/",
+  "title": "LED 스탠드 12종 시험, 2,053lx와 1,007lx 중 눈에 편한 쪽"
  },
  "massage-gun-6-models-weight-charge-runtime-kc-mark-guide": {
-  "target": "/category/home/",
-  "title": "마사지건 6종 무게 812g부터 1,040g, 최고 강도 작동시간 2시간 51분부터 6시간 06분",
   "pubDate": "2026-11-19",
-  "category": "home",
-  "chars": 7406
+  "target": "/posts/",
+  "title": "마사지건 6종 무게 812g부터 1,040g, 최고 강도 작동시간 2시간 51분부터 6시간 06분"
+ },
+ "microwave-december-coupang-price-20l-3x-guide": {
+  "pubDate": "2026-12-07",
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "전자레인지 4만5,490원과 14만4,400원, 같은 20L·700W인데 3.2배"
  },
  "mini-heater-convector-radiator-comparison-guide": {
-  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
-  "title": "미니 온풍기·컨벡터·라디에이터 난방기구 비교: 소비전력·전기세 계산·원룸 소음과 화재 안전 기준",
   "pubDate": "2026-10-28",
-  "category": "home",
-  "chars": 6242
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "미니 온풍기 vs 컨벡터 vs 라디에이터: 하루 8시간 전기세 43,200원 vs 34,560원"
  },
  "mini-rice-cooker-heat-plate-vs-ih-pressure-cook-time-warm-guide": {
-  "target": "/category/home/",
-  "title": "소형 전기밥솥 열판과 압력 차이: 2만원대와 22만원대, 취반 25분과 75분",
   "pubDate": "2026-11-16",
-  "category": "home",
-  "chars": 5632
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "소형 전기밥솥 열판과 압력 차이: 2만원대와 22만원대, 취반 25분과 75분"
  },
  "moisturizer-8-products-skin-moisture-unit-price-test-guide": {
-  "target": "/category/living/",
-  "title": "겨울 보습크림 8종 시험, 속보습은 다 같고 1ml당 가격은 6.9배 갈렸다",
   "pubDate": "2026-11-22",
-  "category": "living",
-  "chars": 7022
+  "target": "/posts/",
+  "title": "겨울 보습크림 8종 시험, 속보습은 다 같고 1ml당 가격은 6.9배 갈렸다"
  },
  "national-pension-defer-early-chunab-break-even-guide": {
-  "target": "/posts/pension-savings-irp-tax-credit-900-man-december-31-guide/",
-  "title": "국민연금 연기연금 5년이면 36퍼센트 더, 손익분기 13년 11개월",
   "pubDate": "2026-11-28",
-  "category": "public",
-  "chars": 7555
+  "target": "/posts/",
+  "title": "국민연금 연기연금 5년이면 36퍼센트 더, 손익분기 13년 11개월"
  },
  "overload-protection-high-capacity-power-strip-guide": {
-  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
-  "title": "고용량 멀티탭과 일반 멀티탭 차이: 16A 4000W 누전·과부하 차단 규격과 안전 선택 기준",
   "pubDate": "2026-10-27",
-  "category": "home",
-  "chars": 6271
+  "target": "/posts/",
+  "title": "고용량 멀티탭과 일반 멀티탭 차이: 16A 4000W 누전·과부하 차단 규격과 안전 선택 기준"
  },
  "panty-type-sanitary-pad-7-products-leak-back-wear-fit-price-guide": {
-  "target": "/category/living/",
-  "title": "팬티형 생리대 7종 시험, 값 2배 쏘피는 착용감 꼴찌였다",
   "pubDate": "2026-11-27",
-  "category": "living",
-  "chars": 7033
+  "target": "/posts/",
+  "title": "팬티형 생리대 7종 시험, 값 2배 쏘피는 착용감 꼴찌였다"
+ },
+ "portable-water-purifier-5-products-filter-annual-cost-8-5x-guide": {
+  "pubDate": "2026-11-26",
+  "target": "/posts/",
+  "title": "휴대용 정수기 5종, 필터 유지비가 연 34,900원과 297,900원으로 갈렸다"
  },
  "smartphone-battery-80-percent-charging-guide": {
-  "target": "/posts/winter-smartphone-battery-cold-weather-power-bank-guide/",
-  "title": "스마트폰 배터리 80% 충전, 꼭 해야 할까? 아이폰·갤럭시·픽셀 비교",
   "pubDate": "2026-10-02",
-  "category": "it",
-  "chars": 6126
+  "target": "/posts/",
+  "title": "스마트폰 배터리 80% 충전, 꼭 해야 할까? 아이폰·갤럭시·픽셀 비교"
  },
  "soundbar-december-coupang-sales-rank-pc-vs-tv-connection-guide": {
-  "target": "/category/home/",
-  "title": "사운드바 7,450원부터 707,250원, 쿠팡 판매량 1위는 TV용이 아니었다",
   "pubDate": "2026-12-06",
-  "category": "home",
-  "chars": 7826
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "사운드바 7,450원부터 707,250원, 쿠팡 판매량 1위는 TV용이 아니었다"
  },
  "spicy-ramen-12-products-capsaicin-sodium-price-coupang-guide": {
-  "target": "/category/living/",
-  "title": "매운 라면 12종 시험, 가장 매운 틈새라면 빨계떡과 가장 순한 툼바는 6.9배",
   "pubDate": "2026-11-23",
-  "category": "living",
-  "chars": 7062
+  "target": "/posts/",
+  "title": "매운 라면 12종 시험, 가장 매운 틈새라면 빨계떡과 가장 순한 툼바는 6.9배"
+ },
+ "toilet-paper-11-products-10m-price-dust-strength-flu-season-guide": {
+  "pubDate": "2026-11-24",
+  "target": "/posts/",
+  "title": "화장지 11종 가성비 비교, 10m당 가격 1.9배 차이 · 가루 적은 건 2개"
  },
  "toothbrush-sterilizer-uv-c-vs-heating-dry-15-product-test-guide": {
-  "target": "/category/living/",
-  "title": "칫솔살균기 살균력 15개 시험, 99.9%는 3개뿐…1만3,600원부터 4만4,900원",
   "pubDate": "2026-11-17",
-  "category": "living",
-  "chars": 6491
+  "target": "/posts/",
+  "title": "칫솔살균기 살균력 15개 시험, 99.9%는 3개뿐…1만3,600원부터 4만4,900원"
  },
  "vacuum-sealer-33900-vs-79000-kimjang-bag-cost-guide": {
-  "target": "/category/living/",
-  "title": "진공포장기 3만3,900원·4만6,260원·7만9,000원, 갈리는 건 커터와 비닐값",
   "pubDate": "2026-11-18",
-  "category": "living",
-  "chars": 8442
+  "target": "/posts/",
+  "title": "진공포장기 3만3,900원·4만6,260원·7만9,000원, 갈리는 건 커터와 비닐값"
  },
  "wet-mop-cleaner-rotary-vs-reciprocating-runtime-noise-guide": {
-  "target": "/posts/cordless-vacuum-battery-replacement-cost-runtime-warranty-guide/",
-  "title": "물걸레청소기 회전식과 왕복식, 사용시간 3.5배의 대가는 소음 9dB",
   "pubDate": "2026-11-16",
-  "category": "home",
-  "chars": 7343
+  "target": "/posts/",
+  "title": "물걸레청소기 회전식과 왕복식, 사용시간 3.5배의 대가는 소음 9dB"
  },
  "window-insulation-bubble-wrap-vs-thermal-film-draft-stopper-guide": {
-  "target": "/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/",
-  "title": "창문 단열 뽁뽁이 vs 투명 단열필름 vs 창틀 문풍지 비교: 실내온도 2~3℃ 상승과 결로·난방비 절약 기준",
   "pubDate": "2026-10-28",
-  "category": "home",
-  "chars": 7516
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "창문 단열 뽁뽁이 vs 투명 단열필름 vs 창틀 문풍지 비교: 실내온도 2~3℃ 상승과 결로·난방비 절약 기준"
+ },
+ "windows-10-esu-2027-extension-guide": {
+  "pubDate": "2026-10-01",
+  "target": "/posts/",
+  "title": "윈도우 10 ESU 2027년까지 연장, 10월 13일에 끝나지 않는 이유와 무료 등록법"
  },
  "windows-backup-file-history-restore-guide": {
-  "target": "/category/it/",
-  "title": "윈도우 백업과 파일 기록, 복원 전에 확인할 차이와 설정 순서",
   "pubDate": "2026-10-12",
-  "category": "it",
-  "chars": 8568
+  "target": "/posts/",
+  "title": "윈도우 백업과 파일 기록, 복원 전에 확인할 차이와 설정 순서"
  },
  "windows-storage-cleanup-safe-order-guide": {
-  "target": "/category/it/",
-  "title": "윈도우 C드라이브 용량 부족, 파일을 잃지 않고 정리하는 순서",
   "pubDate": "2026-10-10",
-  "category": "it",
-  "chars": 8794
+  "target": "/posts/",
+  "title": "윈도우 C드라이브 용량 부족, 파일을 잃지 않고 정리하는 순서"
  },
  "winter-air-purifier-cadr-filter-cost-guide": {
-  "target": "/posts/air-purifier-compatible-filter-genuine-cost-20-product-test-guide/",
-  "title": "겨울 공기청정기, 10평 원룸에 30만원은 과잉이다 — CADR·필터값 계산",
   "pubDate": "2026-11-10",
-  "category": "home",
-  "chars": 6841
+  "target": "/posts/",
+  "title": "겨울 공기청정기, 10평 원룸에 30만원은 과잉이다 — CADR·필터값 계산"
+ },
+ "winter-bedding-microfiber-vs-goose-down-vs-allergy-care-guide": {
+  "pubDate": "2026-10-30",
+  "target": "/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/",
+  "title": "겨울 이불 소재 비교: 극세사 vs 구스다운 vs 알러지케어 차렵이불 보온력·정전기·세탁법"
+ },
+ "winter-boiler-hot-water-freeze-error-code-diy-thawing-guide": {
+  "pubDate": "2026-11-05",
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "보일러 온수 안 나옴·동파: 배관 해빙 순서와 출장비 23,000원"
  },
  "winter-boots-10-products-warmth-waterproof-slip-test-guide": {
-  "target": "/category/living/",
-  "title": "2026 겨울 방한화 10종 실측, 가장 따뜻한 부츠가 가장 미끄러웠다",
   "pubDate": "2026-11-22",
-  "category": "living",
-  "chars": 12382
+  "target": "/posts/",
+  "title": "2026 겨울 방한화 10종 실측, 가장 따뜻한 부츠가 가장 미끄러웠다"
+ },
+ "winter-camping-heater-kerosene-vs-fan-heater-guide": {
+  "pubDate": "2026-11-01",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "겨울 캠핑 난방 등유난로·팬히터, 텐트 안 45초에 일산화탄소 위험"
+ },
+ "winter-car-battery-jump-starter-vs-charger-guide": {
+  "pubDate": "2026-11-01",
+  "target": "/posts/",
+  "title": "겨울철 자동차 배터리 방전 대비법: 휴대용 점프스타터 vs 충전기 vs 보험 긴급출동 비교"
+ },
+ "winter-car-heater-cold-air-coolant-thermostat-heater-core-guide": {
+  "pubDate": "2026-11-14",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "자동차 히터 안 나올 때 원인 4가지: 냉각수·서모스탯·히터코어 점검 순서"
+ },
+ "winter-car-snow-chains-fabric-socks-spray-winter-tires-comparison-guide": {
+  "pubDate": "2026-11-03",
+  "target": "/posts/",
+  "title": "겨울철 스노우체인 비교: 직물·사슬·스프레이·윈터타이어 제동거리 7배"
+ },
+ "winter-car-tire-pressure-tpms-warning-light-portable-inflator-guide": {
+  "pubDate": "2026-11-05",
+  "target": "/posts/",
+  "title": "타이어 공기압 경고등, 겨울철 영하권 아침에 켜지는 이유와 20퍼센트 기준"
  },
  "winter-car-windshield-fogging-oil-film-water-repellent-washer-fluid-guide": {
-  "target": "/posts/winter-car-windshield-frost-prevention-cover-vs-spray-guide/",
-  "title": "겨울철 앞유리 김서림·유막 제거: 발수코팅 vs 김서림 방지제 vs 동계 워셔액",
   "pubDate": "2026-11-15",
-  "category": "travel",
-  "chars": 8502
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "겨울철 앞유리 김서림·유막 제거: 발수코팅 vs 김서림 방지제 vs 동계 워셔액"
+ },
+ "winter-car-windshield-frost-prevention-cover-vs-spray-guide": {
+  "pubDate": "2026-11-01",
+  "target": "/posts/",
+  "title": "자동차 앞유리 성에 제거, 커버·스프레이·스크래퍼 중 아침에 남는 것"
  },
  "winter-cold-feet-foot-bath-dry-vs-wet-spa-massager-guide": {
-  "target": "/category/living/",
-  "title": "겨울 발 시림·수족냉증 없애는 법: 습식 족욕기 vs 건식 편백 vs 온열 풋스파, 45℃ 저온화상",
   "pubDate": "2026-11-13",
-  "category": "living",
-  "chars": 8893
+  "target": "/posts/",
+  "title": "겨울 발 시림·수족냉증 없애는 법: 습식 족욕기 vs 건식 편백 vs 온열 풋스파, 45℃ 저온화상"
  },
  "winter-cold-feet-foot-warmer-merino-wool-socks-heated-insoles-guide": {
-  "target": "/posts/winter-heated-vest-types-battery-safety-guide/",
-  "title": "겨울 발 시림 팩트: 수면양말 신을수록 발 시린 기화열 역풍, 사무실 충전식 발열 깔창 vs 풋워머 비교",
   "pubDate": "2026-11-07",
-  "category": "home",
-  "chars": 11022
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "겨울 발 시림 팩트: 수면양말 신을수록 발 시린 기화열 역풍, 사무실 충전식 발열 깔창 vs 풋워머 비교"
  },
  "winter-cracked-hands-dry-fingertips-hand-cream-urea-panthenol-guide": {
-  "target": "/category/living/",
-  "title": "겨울철 손 트고 피나는 손끝 갈라짐 없애는 법: 핸드크림 vs 바세린 vs 우레아 비교와 건성 습진 팩트",
   "pubDate": "2026-11-12",
-  "category": "living",
-  "chars": 8663
+  "target": "/posts/",
+  "title": "겨울철 손 트고 피나는 손끝 갈라짐 없애는 법: 핸드크림 vs 바세린 vs 우레아 비교와 건성 습진 팩트"
  },
  "winter-cracked-heels-foot-callus-remover-urea-cream-care-guide": {
-  "target": "/category/home/",
-  "title": "겨울철 발뒤꿈치 갈라짐·굳은살: 유레아 20% 연고 vs 전동 각질제거기 vs 바세린 팩",
   "pubDate": "2026-11-10",
-  "category": "home",
-  "chars": 7678
+  "target": "/posts/",
+  "title": "겨울철 발뒤꿈치 갈라짐·굳은살: 유레아 20% 연고 vs 전동 각질제거기 vs 바세린 팩"
  },
  "winter-down-jacket-padding-laundry-water-wash-vs-dry-cleaning-guide": {
-  "target": "/category/home/",
-  "title": "겨울철 패딩 세탁 가이드: 드라이클리닝 vs 중성세제 물세탁, 필파워 복원과 발수 코팅 관리까지",
   "pubDate": "2026-11-02",
-  "category": "home",
-  "chars": 8514
+  "target": "/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/",
+  "title": "겨울철 패딩 세탁 가이드: 드라이클리닝 vs 중성세제 물세탁, 필파워 복원과 발수 코팅 관리까지"
  },
  "winter-dry-chapped-lips-lip-balm-cheilitis-care-guide": {
-  "target": "/category/home/",
-  "title": "겨울 입술 건조 팩트: 립밤 덧발라도 트는 구순염 역풍, 바셀린 vs 판테놀 vs 세라마이드",
   "pubDate": "2026-11-07",
-  "category": "home",
-  "chars": 10199
+  "target": "/posts/",
+  "title": "겨울 입술 건조 팩트: 립밤 덧발라도 트는 구순염 역풍, 바셀린 vs 판테놀 vs 세라마이드"
  },
  "winter-dry-cough-throat-irritation-propolis-spray-lozenges-guide": {
-  "target": "/category/home/",
-  "title": "겨울철 목 칼칼함·마른기침 없애는 법: 프로폴리스 vs 베타딘 인후스프레이 vs 도라지배스틱 비교",
   "pubDate": "2026-11-12",
-  "category": "home",
-  "chars": 8608
+  "target": "/posts/",
+  "title": "겨울철 목 칼칼함·마른기침 없애는 법: 프로폴리스 vs 베타딘 인후스프레이 vs 도라지배스틱 비교"
  },
  "winter-dry-eyes-warm-eye-mask-massager-meibomian-gland-care-guide": {
-  "target": "/category/home/",
-  "title": "겨울 안구건조증 팩트: 인공눈물 쏟아부어도 눈 시린 이유, 마이봄샘 기름 녹이는 온열안대 비교",
   "pubDate": "2026-11-05",
-  "category": "home",
-  "chars": 11585
+  "target": "/posts/",
+  "title": "겨울 안구건조증 팩트: 인공눈물 쏟아부어도 눈 시린 이유, 마이봄샘 기름 녹이는 온열안대 비교"
  },
  "winter-dry-skin-itch-body-lotion-ceramide-urea-care-guide": {
-  "target": "/category/home/",
-  "title": "겨울 피부 건조증 가려움, 때밀이·뜨거운 물이 피부장벽을 녹인다",
   "pubDate": "2026-11-04",
-  "category": "home",
-  "chars": 8528
+  "target": "/posts/",
+  "title": "겨울 피부 건조증 가려움, 때밀이·뜨거운 물이 피부장벽을 녹인다"
+ },
+ "winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide": {
+  "pubDate": "2026-12-05",
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "겨울 의류건조기 비교: 5℃ 건조시간과 9kg·10kg 전기요금 보는 법"
  },
  "winter-electric-heating-pad-mat-fire-safety-emf-care-guide": {
-  "target": "/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/",
-  "title": "겨울철 전기요·전기장판 화재·전자파 팩트: 라텍스 위 자연발화 위험과 EMF 인증 구분법, 저온화상 예방과 세탁 보관법",
   "pubDate": "2026-11-03",
-  "category": "home",
-  "chars": 10276
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "겨울철 전기요·전기장판 화재·전자파 팩트: 라텍스 위 자연발화 위험과 EMF 인증 구분법, 저온화상 예방과 세탁 보관법"
  },
  "winter-facial-dryness-barrier-repair-ceramide-cream-panthenol-guide": {
-  "target": "/category/living/",
-  "title": "겨울철 얼굴 속건조 없애는 법: 세라마이드 장벽 크림 vs 판테놀 vs 히알루론산",
   "pubDate": "2026-11-13",
-  "category": "living",
-  "chars": 7994
+  "target": "/posts/",
+  "title": "겨울철 얼굴 속건조 없애는 법: 세라마이드 장벽 크림 vs 판테놀 vs 히알루론산"
  },
  "winter-facial-flushing-redness-cica-vitamin-k-rosacea-guide": {
-  "target": "/category/living/",
-  "title": "실내 들어가면 얼굴이 빨개진다: 비타민K 크림 vs 시카 세럼 vs 판테놀 밤, 난방기 홍조 팩트",
   "pubDate": "2026-11-14",
-  "category": "living",
-  "chars": 9351
+  "target": "/posts/",
+  "title": "실내 들어가면 얼굴이 빨개진다: 비타민K 크림 vs 시카 세럼 vs 판테놀 밤, 난방기 홍조 팩트"
+ },
+ "winter-food-waste-dryer-odor-running-cost-comparison-guide": {
+  "pubDate": "2026-11-15",
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "겨울철 음식물처리기 전기세·필터 유지비 비교: 건조분쇄 vs 미생물 발효 vs 싱크대 분쇄기"
  },
  "winter-goose-down-padding-wash-dry-cleaning-laundry-care-guide": {
-  "target": "/category/home/",
-  "title": "구스다운 패딩 드라이클리닝 5회, 보온율 87.3%로 떨어진 이유",
   "pubDate": "2026-11-08",
-  "category": "home",
-  "chars": 10033
+  "target": "/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/",
+  "title": "구스다운 패딩 드라이클리닝 5회, 보온율 87.3%로 떨어진 이유"
+ },
+ "winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide": {
+  "pubDate": "2026-11-07",
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "라텍스 위 온열매트 축열 화재: 100℃ 실험, 침대 전소와 3,200만원 배상 청구서"
+ },
+ "winter-heated-vest-types-battery-safety-guide": {
+  "pubDate": "2026-11-02",
+  "target": "/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/",
+  "title": "발열조끼 비교: 탄소섬유·그래핀 발열체, 배터리·저온화상"
  },
  "winter-heating-cost-saving-guide": {
-  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
-  "title": "겨울 난방비 절약법: 보일러 20도·외출모드·가습기 설정 정리",
   "pubDate": "2026-10-02",
-  "category": "home",
-  "chars": 5100
+  "target": "/posts/",
+  "title": "겨울 난방비 절약법: 보일러 20도·외출모드·가습기 설정 정리"
  },
  "winter-hemorrhoid-constipation-sitz-bath-psyllium-husk-care-guide": {
-  "target": "/category/living/",
-  "title": "겨울철 치질·변비, 힘주면 항문이 터진다: 좌욕기 vs 차전자피 vs 도넛 방석",
   "pubDate": "2026-11-14",
-  "category": "living",
-  "chars": 9797
+  "target": "/posts/",
+  "title": "겨울철 치질·변비, 힘주면 항문이 터진다: 좌욕기 vs 차전자피 vs 도넛 방석"
  },
  "winter-hot-water-heating-mat-leak-water-care-guide": {
-  "target": "/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/",
-  "title": "겨울철 온수매트 누수·세균 팩트: 수돗물 vs 정수기물 주입 기준, 보일러 소음과 아래층 누수 배상 예방, 잔수 제거 보관법",
   "pubDate": "2026-11-04",
-  "category": "home",
-  "chars": 10770
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "겨울철 온수매트 누수·세균 팩트: 수돗물 vs 정수기물 주입 기준, 보일러 소음과 아래층 누수 배상 예방, 잔수 제거 보관법"
+ },
+ "winter-humidifier-ultrasonic-heating-natural-evaporative-comparison-guide": {
+  "pubDate": "2026-11-06",
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "가습기 초음파·가열식 차이, 13개 시험에서 갈린 백분현상과 전기세"
+ },
+ "winter-indoor-ventilation-co2-humidity-heating-guide": {
+  "pubDate": "2026-11-09",
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "겨울철 실내 적정온도 18~20℃·습도 40~50%, 환기는 하루 3번"
  },
  "winter-knee-pain-cold-joint-heated-knee-massager-wrap-guard-guide": {
-  "target": "/category/living/",
-  "title": "겨울 무릎 시림 없애는 법: 온열 마사지기 vs 온열 찜질기 vs 1등급 압박 보호대, 핫팩 70℃",
   "pubDate": "2026-11-14",
-  "category": "living",
-  "chars": 9356
+  "target": "/posts/",
+  "title": "겨울 무릎 시림 없애는 법: 온열 마사지기 vs 온열 찜질기 vs 1등급 압박 보호대, 핫팩 70℃"
  },
  "winter-knit-sweater-fabric-shaver-lint-remover-comparison-guide": {
-  "target": "/category/home/",
-  "title": "겨울 니트 보풀제거기 비교: 회전식 vs 흡입식, 12만원 니트 구멍 막는 RPM·망 높이 팩트",
   "pubDate": "2026-11-04",
-  "category": "home",
-  "chars": 8652
+  "target": "/posts/winter-thermal-underwear-heattech-types-fabric-care-guide/",
+  "title": "겨울 니트 보풀제거기 비교: 회전식 vs 흡입식, 12만원 니트 구멍 막는 RPM·망 높이 팩트"
  },
  "winter-laundry-drying-mini-dryer-vs-dehumidifier-guide": {
-  "target": "/posts/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide/",
-  "title": "겨울철 원룸 빨래 건조 해결법: 미니건조기 vs 제습기 vs 온풍건조기 비교",
   "pubDate": "2026-10-31",
-  "category": "home",
-  "chars": 8466
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "겨울 원룸 빨래 건조: 미니건조기 1회 212원 vs 제습기 월 8,000원"
  },
  "winter-neck-pain-cervical-pillow-memory-foam-latex-c-curve-guide": {
-  "target": "/category/living/",
-  "title": "겨울철 목디스크 경추베개 높이 계산법…6~8cm와 10~15cm",
   "pubDate": "2026-11-09",
-  "category": "living",
-  "chars": 11001
+  "target": "/posts/",
+  "title": "겨울철 목디스크 경추베개 높이 계산법…6~8cm와 10~15cm"
  },
  "winter-office-desk-heater-partition-folding-pad-ptc-fan-guide": {
-  "target": "/posts/desk-foot-warmer-partition-heater-types-electricity-guide/",
-  "title": "공공기관 18℃ 겨울 사무실, 발이 시린 이유: 4면 접이식 히터·미니 PTC·온열패드 전기료",
   "pubDate": "2026-11-11",
-  "category": "home",
-  "chars": 8446
+  "target": "/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/",
+  "title": "공공기관 18℃ 겨울 사무실, 발이 시린 이유: 4면 접이식 히터·미니 PTC·온열패드 전기료"
+ },
+ "winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide": {
+  "pubDate": "2026-10-31",
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "수도 동파 방지, 최저 영하 5도 전에 보온재·열선·물 틀기와 수리비 책임"
  },
  "winter-portable-hand-warmer-heat-pack-comparison-guide": {
-  "target": "/posts/winter-heated-vest-types-battery-safety-guide/",
-  "title": "포켓 핫팩 vs 충전식 손난로 vs 붙이는 핫팩, 저온화상 예방과 기내반입 기준 비교",
   "pubDate": "2026-10-31",
-  "category": "home",
-  "chars": 6987
+  "target": "/posts/",
+  "title": "포켓 핫팩 vs 충전식 손난로 vs 붙이는 핫팩, 저온화상 예방과 기내반입 기준 비교"
  },
  "winter-rhinitis-nasal-irrigation-saline-cleaner-otitis-media-prevention-guide": {
-  "target": "/category/living/",
-  "title": "비염 코세척기 수돗물 대신 0.9% 생리식염수…중이염 위험 주의",
   "pubDate": "2026-11-08",
-  "category": "living",
-  "chars": 11546
+  "target": "/posts/",
+  "title": "비염 코세척기 수돗물 대신 0.9% 생리식염수…중이염 위험 주의"
  },
  "winter-running-jacket-8-models-thermal-retention-air-permeability-guide": {
-  "target": "/category/living/",
-  "title": "겨울 러닝 재킷 8종, 바람 1.8m/s에 보온성 14.8% 날아갔다",
   "pubDate": "2026-11-20",
-  "category": "living",
-  "chars": 8048
+  "target": "/posts/",
+  "title": "겨울 러닝 재킷 8종, 바람 1.8m/s에 보온성 14.8% 날아갔다"
  },
  "winter-scalp-dandruff-itch-dry-flaking-shampoo-care-guide": {
-  "target": "/category/home/",
-  "title": "겨울철 두피 각질·비듬·가려움 없애는 법: 약용 샴푸 vs 두피 스케일러 vs 약산성 샴푸",
   "pubDate": "2026-11-12",
-  "category": "home",
-  "chars": 8688
+  "target": "/posts/",
+  "title": "겨울철 두피 각질·비듬·가려움 없애는 법: 약용 샴푸 vs 두피 스케일러 vs 약산성 샴푸"
  },
  "winter-shoes-boots-dryer-deodorizer-waterproof-spray-care-guide": {
-  "target": "/category/living/",
-  "title": "겨울철 젖은 신발·부츠 냄새 없애는 법: 살균 건조기 vs 방수 스프레이 vs 제습제",
   "pubDate": "2026-11-13",
-  "category": "living",
-  "chars": 9061
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "겨울철 젖은 신발·부츠 냄새 없애는 법: 살균 건조기 vs 방수 스프레이 vs 제습제"
  },
  "winter-shower-filter-tap-water-rust-chlorine-atopy-care-guide": {
-  "target": "/posts/portable-water-purifier-5-products-filter-annual-cost-8-5x-guide/",
-  "title": "겨울 등드름·가려움 원인, 뜨거운 물? 수돗물 잔류염소와 샤워기 필터 비교",
   "pubDate": "2026-11-11",
-  "category": "home",
-  "chars": 8011
+  "target": "/posts/winter-shower-hot-water-cost-saving-showerhead-flow-guide/",
+  "title": "겨울 등드름·가려움 원인, 뜨거운 물? 수돗물 잔류염소와 샤워기 필터 비교"
+ },
+ "winter-smartphone-battery-cold-weather-power-bank-guide": {
+  "pubDate": "2026-11-09",
+  "target": "/posts/",
+  "title": "겨울철 아이폰 급방전, 0℃에서 꺼지는 이유와 보조배터리 용량 계산"
  },
  "winter-static-electricity-clothes-knit-anti-static-spray-dryer-wool-balls-guide": {
-  "target": "/posts/winter-bedding-microfiber-vs-goose-down-vs-allergy-care-guide/",
-  "title": "겨울 정전기 없애는 법: 방지 스프레이 vs 양모 건조볼 vs 옷핀·동전 방전",
   "pubDate": "2026-11-11",
-  "category": "living",
-  "chars": 8532
+  "target": "/posts/2026-household-electricity-bill-calculation-guide/",
+  "title": "겨울 정전기 없애는 법: 방지 스프레이 vs 양모 건조볼 vs 옷핀·동전 방전"
  },
  "winter-thermal-insulated-tumbler-thermos-comparison-cleaning-guide": {
-  "target": "/category/home/",
-  "title": "겨울 보온 텀블러·보온병 비교: 스탠리 vs 써모스 vs 조지루시 보온력과 연마제 제거·세척 관리법",
   "pubDate": "2026-11-03",
-  "category": "home",
-  "chars": 9963
+  "target": "/posts/",
+  "title": "겨울 보온 텀블러·보온병 비교: 스탠리 vs 써모스 vs 조지루시 보온력과 연마제 제거·세척 관리법"
  },
  "winter-wall-condensation-mold-prevention-guide": {
-  "target": "/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/",
-  "title": "겨울 벽 결로 곰팡이 원인과 해결법: 단열벽지 vs 제거젤 vs 페인트 비교",
   "pubDate": "2026-10-30",
-  "category": "home",
-  "chars": 9316
+  "target": "/posts/",
+  "title": "벽 결로 곰팡이 원인: 습도 60%면 벽 12℃에서 시작, 제거젤 vs 단열벽지"
+ },
+ "winter-window-insulation-bubble-wrap-draft-proofing-mold-guide": {
+  "pubDate": "2026-11-06",
+  "target": "/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/",
+  "title": "창문 뽁뽁이 단열, 외풍 대신 결로 곰팡이로 도배비 50만원 나온다"
  },
  "wireless-earbuds-price-anc-battery-call-quality-guide": {
-  "target": "/category/it/",
-  "title": "무선이어폰 10종 비교, 소리는 8종이 같은 등급인데 가격 차이는 14.5배",
   "pubDate": "2026-11-16",
-  "category": "it",
-  "chars": 7600
+  "target": "/posts/",
+  "title": "무선이어폰 10종 비교, 소리는 8종이 같은 등급인데 가격 차이는 14.5배"
+ },
+ "year-end-tax-preview-2026-december-18-refund-3-checkpoints-guide": {
+  "pubDate": "2026-12-04",
+  "target": "/calc/year-end-tax/",
+  "title": "연말정산 미리보기 12월 18일 마감, 환급액을 바꾸는 12월 31일 3가지"
  }
 }

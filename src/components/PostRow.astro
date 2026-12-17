@@ -1,0 +1,17 @@
+---
+import VerdictStamp from './VerdictStamp.astro';
+import { postUrl, type Post } from '../lib/posts';
+
+interface Props {
+  post: Post;
+  as?: 'h2' | 'h3';
+}
+const { post, as: Tag = 'h2' } = Astro.props;
+---
+
+<article class="post-row">
+  <Tag><a href={postUrl(post)}>{post.data.title}</a></Tag>
+  <p>{post.data.description}</p>
+  {post.data.verdict && <VerdictStamp result={post.data.verdict.result} />}
+  {post.data.draft && <span class="meta">초안</span>}
+</article>

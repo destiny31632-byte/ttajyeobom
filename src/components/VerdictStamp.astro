@@ -1,0 +1,9 @@
+---
+interface Props {
+  result: '맞음' | '일부만 맞음' | '틀림';
+}
+const { result } = Astro.props;
+const kind = { 맞음: 'right', '일부만 맞음': 'partly', 틀림: 'wrong' }[result];
+---
+
+<span class={`stamp stamp--${kind}`}>{result}</span>

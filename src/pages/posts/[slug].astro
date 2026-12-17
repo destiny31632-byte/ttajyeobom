@@ -1,37 +1,19 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import HomeBillCalculator from '../../components/HomeBillCalculator.astro';
-import HeaterCostCalculator from '../../components/HeaterCostCalculator.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import SourceList from '../../components/SourceList.astro';
-import Disclosure from '../../components/Disclosure.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
-import PrevNext from '../../components/PrevNext.astro';
-import RelatedPosts from '../../components/RelatedPosts.astro';
-import AffiliateBox from '../../components/AffiliateBox.astro';
-import PostChart from '../../components/PostChart.astro';
-import CommentSection from '../../components/CommentSection.astro';
+import VerdictStamp from '../../components/VerdictStamp.astro';
+import Calculator from '../../components/calc/Calculator.astro';
 import ArticleTopAd from '../../components/ads/ArticleTopAd.astro';
 import ArticleBottomAd from '../../components/ads/ArticleBottomAd.astro';
-import SidebarAd from '../../components/ads/SidebarAd.astro';
+import { getCalculator } from '../../config/calculators';
 import { AUTHORS, getCategory } from '../../config/taxonomy';
-import { getOwnAffiliateRanking } from '../../lib/affiliate';
+import { splitFirstSentence } from '../../lib/answer';
 import { formatDateKo, isoKst, ymdKst } from '../../lib/format';
-import {
-  categoryUrl,
-  getLinkedTagSet,
-  getPrevNext,
-  getPublishedPosts,
-  getRelatedPosts,
-  getTopicSiblings,
-  lastModified,
-  postUrl,
-  readingTime,
-  tagUrl,
-  type Post,
-} from '../../lib/posts';
+import { categoryUrl, getPublishedPosts, getRelatedPosts, lastModified, postUrl, type Post } from '../../lib/posts';
 import { articleLd, breadcrumbLd, graph, organizationLd, personLd, websiteLd } from '../../lib/seo';
 
 export async function getStaticPaths() {
@@ -56,14 +38,11 @@ const crumbs = [
   { name: category.name, href: categoryUrl(d.category) },
   { name: d.title, href: postUrl(post) },
 ];
-const ownRanking = getOwnAffiliateRanking(post.id);
+const [answerLead, answerRest] = splitFirstSentence(d.answer);
+const calculator = d.calculator ? getCalculator(d.calculator) : undefined;
+// 입력칸이 적은 계산기는 글 안에 바로 놓고, 연말정산은 칸이 많아 계산기 페이지로 보냅니다.
+const embed = calculator && calculator.id !== 'year-end-tax';
 const related = await getRelatedPosts(post, 4);
-const linkedTags = await getLinkedTagSet();
-const relatedIds = new Set(related.map((p) => p.id));
-// 관련 글 4편과 겹치지 않는 같은 주제 글을 최대 6편 더 연결합니다 (주제 묶음을 촘촘하게).
-const siblings = (await getTopicSiblings(post, 10)).filter((x) => !relatedIds.has(x.post.id)).slice(0, 6);
-const { prev, next } = await getPrevNext(post);
-const latest = (await getPublishedPosts()).filter((p) => p.id !== post.id).slice(0, 5);
 const jsonLd = graph(
   articleLd(site, post, new URL(ogImage, site).href),
   breadcrumbLd(site, crumbs),
@@ -83,121 +62,95 @@ const jsonLd = graph(
   jsonLd={jsonLd}
   article={{ published: isoKst(d.pubDate), modified: isoKst(modified), section: category.name, tags: d.tags }}
 >
-  <div class="container">
-    <div class="article-shell">
-      <article data-pagefind-body data-pagefind-sort={`date:${ymdKst(d.pubDate)}`}>
-        <header class="article-header">
-          <Breadcrumb items={crumbs} />
-          <p style="margin:14px 0 0">
-            <a class="badge" href={categoryUrl(d.category)} data-pagefind-filter="category">{category.name}</a>
-            {d.draft && <span class="badge badge--draft">초안 · 미발행</span>}
-          </p>
-          <h1>{d.title}</h1>
-          <p class="lede">{d.description}</p>
-          <div class="byline">
-            <span>작성 <a href={`/author/${author.id}/`}>{author.name}</a></span>
-            <span>작성일 <time datetime={isoKst(d.pubDate)}>{formatDateKo(d.pubDate)}</time></span>
-            {
-              wasUpdated && (
-                <span>
-                  최종 수정일 <time datetime={isoKst(modified)}>{formatDateKo(modified)}</time>
-                </span>
-              )
-            }
-            <span>읽는 시간 약 {readingTime(post)}분</span>
+  <article class="reading" data-pagefind-body data-pagefind-sort={`date:${ymdKst(d.pubDate)}`}>
+    <header class="article-header">
+      <Breadcrumb items={crumbs.slice(0, 2)} />
+      <h1>{d.title}</h1>
+      <p class="byline" data-pagefind-ignore>
+        <a href={`/author/${author.id}/`}>{author.name}</a>
+        <span>
+          {wasUpdated ? '고친 날 ' : '쓴 날 '}<time datetime={isoKst(modified)}>{formatDateKo(modified)}</time>
+        </span>
+        {d.draft && <span>초안</span>}
+      </p>
+    </header>
+
+    <section class="answer" aria-label="먼저 답부터">
+      {
+        d.verdict && (
+          <div class="claim">
+            <p>“{d.verdict.claim}”</p>
+            <VerdictStamp result={d.verdict.result} />
           </div>
-        </header>
+        )
+      }
+      <p class="answer__lead"><span class="mark">{answerLead}</span>{answerRest && ` ${answerRest}`}</p>
+      {d.summary && d.summary.length > 0 && <ul>{d.summary.map((s) => <li>{s}</li>)}</ul>}
+    </section>
 
-        {
-          d.summary && d.summary.length > 0 && (
-            <section class="summary-box" aria-labelledby="summary-title">
-              <h2 id="summary-title">핵심 요약</h2>
-              <ul>
-                {d.summary.map((s) => (
-                  <li>{s}</li>
-                ))}
-              </ul>
-            </section>
-          )
-        }
+    {
+      calculator && embed && (
+        <section class="calc-inline" aria-labelledby="inline-calc" data-pagefind-ignore>
+          <h2 id="inline-calc">{calculator.cta}</h2>
+          <Calculator id={calculator.id} salary={{ year: d.title.includes('2027') ? 2027 : 2026 }} />
+        </section>
+      )
+    }
+    {
+      calculator && !embed && (
+        <a class="calc-link" href={calculator.href} data-pagefind-ignore>
+          <strong>{calculator.cta}</strong>
+          <span>{calculator.name}로 내 숫자를 바로 넣어 볼 수 있어요</span>
+        </a>
+      )
+    }
 
-        {post.id === '2026-household-electricity-bill-calculation-guide' && !d.draft && (
-          <div class="bill-calculator-entry" data-pagefind-ignore>
-            <HomeBillCalculator guide="#bill-calculation-sources" />
-          </div>
-        )}
+    <TableOfContents headings={headings} />
+    <div data-pagefind-ignore><ArticleTopAd /></div>
 
-        {post.id === 'winter-electric-heater-fan-ptc-electricity-bill-safety-guide' && !d.draft && <HeaterCostCalculator />}
+    <div class="prose"><Content /></div>
 
-        <PostChart post={{ id: post.id, title: d.title, body: post.body ?? '' }} />
+    <div data-pagefind-ignore><ArticleBottomAd /></div>
+    <SourceList sources={d.sources} images={d.images} />
+    <AuthorBox authorId={author.id} />
 
-        <TableOfContents headings={headings} variant="inline" />
-        <div data-pagefind-ignore><ArticleTopAd /></div>
-
-        <div class="prose">
-          <Content />
-        </div>
-
-        {ownRanking && <AffiliateBox slug={post.id} />}
-
-        <div data-pagefind-ignore><ArticleBottomAd /></div>
-        {post.id === '2026-household-electricity-bill-calculation-guide' && <span id="bill-calculation-sources"></span>}
-        <SourceList sources={d.sources} images={d.images} />
-        <Disclosure method={d.generation.method} />
-
-        <ul class="tag-list" aria-label="태그" data-pagefind-ignore>
-          {
-            d.tags.map((t) => (
-              <li>{linkedTags.has(t) ? <a href={tagUrl(t)}>#{t}</a> : <span class="tag-plain">#{t}</span>}</li>
-            ))
-          }
-        </ul>
-        {
-          siblings.length > 0 && (
-            <section class="topic-links" aria-labelledby="topic-links-title" data-pagefind-ignore>
-              <h2 id="topic-links-title">같은 주제로 함께 보는 글</h2>
-              <ul>
-                {siblings.map(({ post: sib, shared }) => (
-                  <li>
-                    <a href={postUrl(sib)}>{sib.data.title}</a>
-                    <span class="topic-links__why">#{shared.slice(0, 2).join(' #')}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )
-        }
-        <AuthorBox authorId={author.id} />
-        <PrevNext prev={prev} next={next} />
-        <CommentSection slug={post.id} title={d.title} />
-      </article>
-
-      <aside class="sidebar" aria-label="보조 메뉴">
-        <div class="sidebar-block"><SidebarAd /></div>
-        {
-          latest.length > 0 && (
-            <div class="sidebar-block">
-              <h2>최신 글</h2>
-              <ul class="compact-list">
-                {latest.map((p) => (
-                  <li>
-                    <a href={postUrl(p)}>{p.data.title}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )
-        }
-        <div class="sidebar-sticky">
-          <TableOfContents headings={headings} variant="sidebar" />
-        </div>
-      </aside>
-    </div>
-    <RelatedPosts posts={related} />
-  </div>
+    {
+      related.length > 0 && (
+        <section class="next" aria-labelledby="next-title" data-pagefind-ignore>
+          <h2 id="next-title">이어서 볼 글</h2>
+          <ul class="link-list">
+            {related.map((p) => (
+              <li>
+                <a href={postUrl(p)}>{p.data.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </article>
 </BaseLayout>
 
-
 <style>
-  .bill-calculator-entry {margin:1.4rem 0 1.75rem;max-width:38rem}
+  .article-header { padding-top: 1.5rem; }
+  .article-header h1 { margin-top: 1rem; font-size: clamp(1.8rem, 6.2vw, 2.6rem); line-height: 1.3; letter-spacing: -0.04em; }
+  .byline { display: flex; flex-wrap: wrap; gap: 0.15rem 0.9rem; margin-top: 0.85rem; color: var(--ink-2); font-size: 0.9375rem; }
+  .byline a { color: inherit; }
+
+  .answer { margin-top: 1.75rem; padding-block: 1.4rem; border-top: 2px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+  .answer__lead { font-size: 1.25rem; font-weight: 700; line-height: 1.65; letter-spacing: -0.02em; }
+  .answer ul { margin-top: 0.9rem; padding-left: 1.2rem; }
+  .answer li + li { margin-top: 0.35rem; }
+  .answer li::marker { color: var(--ink-2); }
+  .claim { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+  .claim p { color: var(--ink-2); font-weight: 600; }
+  .claim :global(.stamp) { font-size: 1.125rem; }
+
+  .calc-link { display: grid; gap: 0.1rem; margin-top: 1.5rem; padding: 1rem 1.15rem; border-radius: var(--radius); background: var(--pen); color: var(--pen-ink); text-decoration: none; }
+  .calc-link strong { font-size: 1.125rem; }
+  .calc-link span { font-size: 0.9375rem; }
+  .calc-link:hover { filter: brightness(1.08); }
+
+  .next { margin-top: 3rem; }
+  .next h2 { padding-bottom: 0.75rem; border-bottom: 2px solid var(--line-strong); font-size: 1.25rem; }
 </style>

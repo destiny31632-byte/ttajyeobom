@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { CALCULATORS } from '../../config/calculators';
+import { breadcrumbLd, graph, organizationLd, websiteLd } from '../../lib/seo';
+
+const site = Astro.site!;
+const crumbs = [
+  { name: '홈', href: '/' },
+  { name: '계산기', href: '/calc/' },
+];
+const description = '월급 실수령액, 연말정산 환급금, 연차수당, 전기요금, 난방기 요금, 가스요금을 계산하는 무료 계산기 모음이에요.';
+---
+
+<BaseLayout
+  title="생활비 계산기 모음"
+  description={description}
+  jsonLd={graph(
+    { '@type': 'CollectionPage', name: '생활비 계산기 모음', description, url: new URL('/calc/', site).href, inLanguage: 'ko-KR' },
+    breadcrumbLd(site, crumbs),
+    websiteLd(site),
+    organizationLd(site),
+  )}
+>
+  <div class="reading">
+    <header class="page-head">
+      <Breadcrumb items={crumbs} />
+      <h1>무엇을 계산해 볼까요?</h1>
+      <p class="lede">가입하거나 앱을 깔 필요가 없어요. 넣은 숫자는 이 화면에서만 계산하고 저장하지 않아요.</p>
+    </header>
+    <ul class="post-list" style="border-top:2px solid var(--line-strong)">
+      {
+        CALCULATORS.map((c) => (
+          <li>
+            <article class="post-row">
+              <h2><a href={c.href}>{c.question}</a></h2>
+              <p>{c.description}</p>
+            </article>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</BaseLayout>

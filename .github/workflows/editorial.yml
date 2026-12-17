@@ -1,7 +1,6 @@
 name: Twice daily researched publishing
 on:
-  schedule:
-    - cron: '15 0,12 * * *'
+  # 2026-12-17 운영자 요청으로 정기 자동 발행을 중지했습니다. 예약을 되살리지 마세요.
   workflow_dispatch:
     inputs:
       probe:

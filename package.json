@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "따져봄 - 숫자로 따져보는 한국어 생활 가이드 블로그 (Astro + 무료 자동화 파이프라인)",
+  "description": "따져봄 - 월급, 세금, 공과금을 계산해 주는 블로그 (Astro)",
   "engines": {
     "node": "24.x"
   },
@@ -27,8 +27,8 @@
     "pipeline:daily": "node automation/run-daily.ts",
     "pipeline:weekly": "node automation/run-weekly.ts",
     "assets:brand": "node automation/cli/brand-assets.ts",
-    "verify": "npm run build && npm test && npm run check:dist && npm run assets:check && npm run check:language",
-    "check:language": "node scripts/check-public-language.mjs",
+    "assets:og": "node automation/cli/og-images.ts",
+    "verify": "npm run build && npm test && npm run check:dist && npm run assets:check",
     "assets:check": "node automation/cli/check-assets.ts"
   },
   "dependencies": {

@@ -1,9 +1,9 @@
 ---
-// 글 목록 페이지 공통 레이아웃 (전체 글 / 카테고리 / 태그)
+// 글 목록 페이지 공통 레이아웃 (전체 글 / 분야별)
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from './Breadcrumb.astro';
-import PostGrid from './PostGrid.astro';
 import Pagination from './Pagination.astro';
+import PostRow from './PostRow.astro';
 import { breadcrumbLd, graph, organizationLd, websiteLd } from '../lib/seo';
 import type { Post } from '../lib/posts';
 
@@ -15,7 +15,6 @@ interface Props {
   posts: Post[];
   current: number;
   last: number;
-  baseHref: string;
   pageHref: (n: number) => string;
   crumbs: { name: string; href: string }[];
   noindex?: boolean;
@@ -36,12 +35,16 @@ const pageTitle = current > 1 ? `${title} (${current}페이지)` : title;
     organizationLd(site),
   )}
 >
-  <div class="container page-section">
-    <Breadcrumb items={crumbs} />
-    <h1 class="section-title" style="font-size:1.75rem;margin-top:14px">{heading}</h1>
-    {intro && <p style="color:var(--muted);max-width:720px;margin:0 0 24px">{intro}</p>}
+  <div class="reading">
+    <header class="page-head">
+      <Breadcrumb items={crumbs} />
+      <h1>{heading}</h1>
+      {intro && <p class="lede">{intro}</p>}
+    </header>
     <slot name="after-intro" />
-    {posts.length > 0 ? <PostGrid posts={posts} /> : <p>아직 이 목록에 발행된 글이 없습니다.</p>}
+    <ul class="post-list" style="border-top:2px solid var(--line-strong)">
+      {posts.map((post) => <li><PostRow post={post} /></li>)}
+    </ul>
     <Pagination current={current} last={last} hrefFor={pageHref} />
   </div>
 </BaseLayout>

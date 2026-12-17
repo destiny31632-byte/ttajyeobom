@@ -1,0 +1,19 @@
+---
+interface Props {
+  name: string;
+  label: string;
+  value?: number;
+  hint?: string;
+  placeholder?: string;
+}
+const { name, label, value, hint = '', placeholder = '0' } = Astro.props;
+---
+
+<label class="field">
+  <span class="field__label">{label}</span>
+  <span class="field__box">
+    <input type="text" inputmode="numeric" autocomplete="off" name={name} data-money placeholder={placeholder} value={value ? value.toLocaleString('ko-KR') : ''} />
+    <span class="field__unit">원</span>
+  </span>
+  <small class="field__hint" data-read={hint}>{hint}</small>
+</label>

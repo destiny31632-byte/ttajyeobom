@@ -42,15 +42,23 @@ export const postSchema = z.object({
   ymyl: z.enum(YMYL_LEVELS).default('low'),
   volatility: z.enum(['low', 'medium', 'high']).default('medium'),
   reviewBy: z.coerce.date().optional(),
-  /** 본문 상단 '핵심 요약' 상자 */
-  summary: z.array(z.string().min(5)).max(6).optional(),
+  /** 제목이 던진 질문에 대한 답. 본문보다 먼저 보여 줍니다 (1~2문장) */
+  answer: z.string().min(20).max(220),
+  /** 답 아래에 붙는 조건·예외 (짧은 문장 2~4개) */
+  summary: z.array(z.string().min(5)).max(4).optional(),
+  /** 글과 함께 보여 줄 계산기 */
+  calculator: z.enum(['salary', 'year-end-tax', 'electricity', 'heater', 'gas', 'annual-leave']).optional(),
+  /** '화제 검증' 글의 판정. 사람들이 하는 말과 확인 결과를 나눠 적습니다 */
+  verdict: z
+    .object({ claim: z.string().min(5).max(60), result: z.enum(['맞음', '일부만 맞음', '틀림']), reason: z.string().min(10).max(120) })
+    .optional(),
   /** SNS 공유 이미지 (/images/... png·jpg). 없으면 사이트 기본 이미지 */
   ogImage: z.string().startsWith('/images/').optional(),
   sources: z.array(sourceSchema).min(1),
   images: z.array(imageMetaSchema).default([]),
   generation: z
     .object({
-      method: z.enum(['kiro-assisted', 'pipeline', 'manual']),
+      method: z.enum(['ai-assisted', 'manual']),
       model: z.string().optional(),
       runId: z.string().optional(),
     })

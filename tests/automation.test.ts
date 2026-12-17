@@ -133,8 +133,8 @@ describe('발행 보호', () => {
       return (originalRead as any)(file, ...args);
     }) as any);
     try {
-      const problems = reviewProblems(post, new Date('2026-10-09T09:00:00Z'));
-      expect(problems).toContain('7일 이내 검증 승인 필요');
+      const problems = reviewProblems(post, new Date('2027-06-09T09:00:00Z'));
+      expect(problems.some((p) => p.includes('안에 확인한 기록 필요'))).toBe(true);
       expect(problems).toContain('검증 이후 본문 변경');
       expect(problems).toContain('검증 이후 조사 기록 변경');
     } finally { mock.mockRestore(); }

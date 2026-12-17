@@ -1,0 +1,46 @@
+---
+import CalcLayout from '../../layouts/CalcLayout.astro';
+---
+
+<CalcLayout
+  id="year-end-tax"
+  title="연말정산 환급금 계산기 (2026년 귀속)"
+  guides={['2026-year-end-tax-credit-card-deduction-guide', '2026-year-end-tax-monthly-rent-credit-17-percent-guide', 'pension-savings-irp-tax-credit-900-man-december-31-guide', 'year-end-tax-dependents-deduction-100man-income-guide', 'year-end-tax-correction-claim-5-year-refund-guide']}
+  sources={[
+    { title: '근로소득 세액계산 안내', url: 'https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&mi=6595', publisher: '국세청' },
+    { title: '세액공제 안내 (연금계좌)', url: 'https://nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875', publisher: '국세청' },
+    { title: '조세특례제한법 제126조의2 (신용카드 등 소득공제)', url: 'https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1026416055', publisher: '국가법령정보센터' },
+    { title: '조세특례제한법 제95조의2 (월세 세액공제)', url: 'https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1023584391', publisher: '국가법령정보센터' },
+    { title: '소득세법 시행령 별표 2 근로소득 간이세액표', url: 'https://www.law.go.kr/LSW/flDownload.do?flSeq=164357181&bylClsCd=110201', publisher: '국가법령정보센터' },
+  ]}
+>
+  <h2>환급은 덤이 아니라 거스름돈이에요</h2>
+  <p>회사는 매달 소득세를 어림잡아 떼요. 연말정산은 1년 치 세금을 정확히 다시 계산해서, 미리 낸 돈이 더 많으면 돌려주고 모자라면 더 걷는 일이에요. 그래서 <strong>이미 낸 세금보다 많이 돌려받을 수는 없어요.</strong></p>
+
+  <h2>소득공제와 세액공제는 힘이 달라요</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>구분</th><th>무엇을 줄이나</th><th>여기에 들어가는 것</th></tr></thead>
+      <tbody>
+        <tr><td>소득공제</td><td>세금을 매기는 소득</td><td>부양가족, 카드, 청약저축, 전세대출</td></tr>
+        <tr><td>세액공제</td><td>계산된 세금 자체</td><td>월세, 연금저축, 의료비, 교육비, 기부금</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>소득공제 100만 원은 세율만큼만 세금을 줄여요. 세율 15% 구간이면 15만 원이에요. 세액공제 15만 원은 세금에서 그대로 15만 원이 빠져요. 여기에 지방소득세 10%가 함께 움직여요.</p>
+
+  <h2>12월이 가기 전에 숫자를 바꿀 수 있는 항목</h2>
+  <ol>
+    <li><strong>연금저축·IRP:</strong> 12월 31일까지 넣은 돈만 올해 공제에 들어가요. 총급여 5,500만 원 이하면 넣은 돈의 15%, 넘으면 12%예요. 중간에 깨면 세금을 물기 때문에 묶어 둘 수 있는 돈만 넣어야 해요.</li>
+    <li><strong>카드:</strong> 총급여의 25%를 넘게 쓴 금액부터 공제돼요. 이미 넘겼다면 남은 12월은 공제율이 높은 체크카드나 현금영수증이 유리해요.</li>
+    <li><strong>청약저축:</strong> 무주택 세대주와 배우자는 한 해 300만 원까지 넣은 돈의 40%를 소득에서 빼 줘요.</li>
+  </ol>
+
+  <h2>이 계산기가 하지 않는 것</h2>
+  <ul>
+    <li>공제 조건이 맞는지 확인하지 않아요. 무주택 여부, 가족의 소득, 나이는 직접 확인해야 해요.</li>
+    <li>경로우대·장애인·한부모 공제, 출산·입양 공제, 중소기업 취업자 감면, 주택담보대출 이자, 고향사랑기부는 빠져 있어요.</li>
+    <li>'이미 낸 세금'을 비워 두면 매달 같은 월급을 받았다고 보고 추정해요. 상여금이 있었다면 차이가 커져요. 급여명세서의 소득세를 더해 넣으면 더 정확해요.</li>
+  </ul>
+  <p>중소기업에 다니는 청년이라면 감면이 따로 있어요. <a href="/posts/sme-employee-income-tax-reduction-90-percent-2026-deadline-guide/">중소기업 취업자 소득세 감면</a>을 먼저 확인하세요.</p>
+</CalcLayout>

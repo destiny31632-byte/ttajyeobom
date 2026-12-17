@@ -4,21 +4,23 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import { SITE } from '../config/site';
 ---
 
-<BaseLayout title="사이트 검색" description={`${SITE.name}에 실린 글을 검색합니다.`} noindex={true}>
-  <div class="container page-section" style="max-width:var(--content)">
-    <Breadcrumb
-      items={[
-        { name: '홈', href: '/' },
-        { name: '검색', href: '/search/' },
-      ]}
-    />
-    <h1 class="section-title" style="font-size:1.75rem;margin-top:14px">사이트 검색</h1>
+<BaseLayout title="검색" description={`${SITE.name}의 글과 계산기를 검색합니다.`} noindex={true}>
+  <div class="reading">
+    <header class="page-head">
+      <Breadcrumb
+        items={[
+          { name: '홈', href: '/' },
+          { name: '검색', href: '/search/' },
+        ]}
+      />
+      <h1>검색</h1>
+    </header>
     <form id="search-form" class="search-form" action="/search/" method="get" role="search">
       <label class="sr-only" for="q">검색어</label>
-      <input id="q" name="q" type="search" placeholder="예: 전기장판 전기요금" autocomplete="off" />
+      <span class="field__box"><input id="q" name="q" type="search" placeholder="예: 연차수당, 가스요금" autocomplete="off" /></span>
       <button class="btn" type="submit">검색</button>
     </form>
-    <p id="search-status" class="search-status" role="status" aria-live="polite">검색어를 입력하세요.</p>
+    <p id="search-status" class="search-status" role="status" aria-live="polite">찾는 말을 넣어 주세요.</p>
     <ul id="search-results" class="search-results"></ul>
   </div>
 </BaseLayout>
@@ -42,17 +44,17 @@ import { SITE } from '../config/site';
   async function run(q) {
     list.replaceChildren();
     if (!q.trim()) {
-      status.textContent = '검색어를 입력하세요.';
+      status.textContent = '찾는 말을 넣어 주세요.';
       return;
     }
-    status.textContent = '검색 중…';
+    status.textContent = '찾는 중이에요…';
     try {
       const pf = await load();
       const res = await pf.search(q);
       const items = await Promise.all(res.results.slice(0, 20).map((r) => r.data()));
       status.textContent = items.length
         ? `'${q}' 검색 결과 ${res.results.length}건`
-        : `'${q}'에 대한 결과가 없습니다. 더 짧은 낱말이나 다른 표현으로 검색해 보세요.`;
+        : `'${q}'에 맞는 글이 없어요. 더 짧은 말로 찾아보세요.`;
       for (const it of items) {
         const li = document.createElement('li');
         const a = document.createElement('a');
@@ -64,7 +66,7 @@ import { SITE } from '../config/site';
         list.append(li);
       }
     } catch (e) {
-      status.textContent = '검색 색인을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
+      status.textContent = '검색을 불러오지 못했어요. 잠시 뒤 다시 해 주세요.';
     }
   }
 

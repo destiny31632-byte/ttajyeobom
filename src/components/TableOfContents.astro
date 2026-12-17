@@ -1,26 +1,18 @@
 ---
-interface Heading {
-  depth: number;
-  slug: string;
-  text: string;
-}
 interface Props {
-  headings: Heading[];
-  variant?: 'inline' | 'sidebar';
+  headings: { depth: number; slug: string; text: string }[];
 }
-const { headings, variant = 'inline' } = Astro.props;
-const items = headings.filter((h) => h.depth === 2 || h.depth === 3);
-const h2Count = items.filter((h) => h.depth === 2).length;
+const items = Astro.props.headings.filter((h) => h.depth === 2);
 ---
 
 {
   items.length >= 3 && (
-    <details class={`toc toc--${variant}`} open={variant === 'sidebar'} data-pagefind-ignore>
-      <summary>목차 ({h2Count}개 주제)</summary>
+    <details class="toc" data-pagefind-ignore>
+      <summary>이 글의 순서</summary>
       <nav aria-label="목차">
         <ol>
           {items.map((h) => (
-            <li class={`depth-${h.depth}`}>
+            <li>
               <a href={`#${h.slug}`}>{h.text}</a>
             </li>
           ))}
@@ -29,3 +21,13 @@ const h2Count = items.filter((h) => h.depth === 2).length;
     </details>
   )
 }
+
+<style>
+  .toc { margin-block: 1.5rem 2.25rem; border-bottom: 1px solid var(--line); }
+  .toc summary { padding-block: 0.85rem; cursor: pointer; font-weight: 700; }
+  .toc ol { padding: 0 0 1rem 1.35rem; }
+  .toc li { padding-block: 0.2rem; }
+  .toc li::marker { color: var(--ink-2); }
+  .toc a { display: inline-block; padding-block: 0.2rem; color: var(--ink); text-decoration: none; }
+  .toc a:hover { color: var(--pen); text-decoration: underline; }
+</style>

@@ -26,11 +26,10 @@ const { posts, current, last, total } = Astro.props;
 <ListPage
   title="전체 글"
   heading={`전체 글 (${current}페이지)`}
-  description={`${SITE.name}의 전체 글 ${total}개 중 ${current}페이지 목록입니다.`}
+  description={`${SITE.name}의 전체 글 ${total}개 중 ${current}페이지 목록이에요.`}
   posts={posts}
   current={current}
   last={last}
-  baseHref="/posts/"
   pageHref={(n) => (n === 1 ? '/posts/' : `/posts/page/${n}/`)}
   crumbs={[
     { name: '홈', href: '/' },

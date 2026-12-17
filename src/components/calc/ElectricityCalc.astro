@@ -1,0 +1,58 @@
+---
+import LiveResult from './LiveResult.astro';
+import NumberField from './NumberField.astro';
+import { estimateElectricity } from '../../lib/electricity-estimate.mjs';
+
+const { wide = false } = Astro.props as { wide?: boolean };
+const first = estimateElectricity(300)!;
+const f = (n: number) => `${n.toLocaleString('ko-KR')}원`;
+const rows = [
+  ['basic', '기본요금'],
+  ['energy', '전력량요금 (누진)'],
+  ['climate', '기후환경요금'],
+  ['fuel', '연료비조정요금'],
+  ['vat', '부가가치세'],
+  ['fund', '전력산업기반기금'],
+] as const;
+---
+
+<form class:list={['calc', { 'calc--wide': wide }]} data-calc="electricity" data-pagefind-ignore>
+  <div class="calc__inputs">
+    <NumberField name="kwh" label="한 달 사용량" value={300} unit="kWh" min={1} max={1000} hint="고지서의 '당월 사용량'에 있어요. 1,000kWh까지 계산해요." />
+    <p class="calc__note" data-out="tier">200kWh를 넘어 2단계 요금이 붙어요. 100kWh를 넘게 더 쓰면 3단계예요.</p>
+    <p class="calc__note">주택용 저압, 7~8월이 아닌 달 기준이에요. 할인, TV 수신료, 아파트 고압 계약은 빠져 있어요.</p>
+    <p class="calc__error" role="alert" data-out="error"></p>
+    <LiveResult label="예상 청구액" out="total" value={f(first.total)} />
+  </div>
+  <div class="slip">
+    <div class="slip__head"><strong>전기요금</strong><span>2026년 4분기 단가</span></div>
+    <dl>{rows.map(([key, label]) => <div><dt>{label}</dt><dd data-out={key}>{f(first[key])}</dd></div>)}</dl>
+    <div class="slip__total">
+      <span>예상 청구액</span>
+      <output><span class="mark" data-out="total">{f(first.total)}</span></output>
+    </div>
+  </div>
+</form>
+
+<script>
+  import { estimateElectricity } from '../../lib/electricity-estimate.mjs';
+  import { mountCalc, won } from '../../scripts/calc-ui';
+
+  mountCalc('electricity', (c) => {
+    const kwh = Math.round(c.num('kwh'));
+    const r = estimateElectricity(kwh);
+    c.set('error', r ? '' : '1~1,000kWh 사이로 넣어 주세요.');
+    for (const key of ['basic', 'energy', 'climate', 'fuel', 'vat', 'fund', 'total'] as const) c.set(key, r ? won(r[key]) : '—');
+    const left = kwh <= 200 ? 200 - kwh : 400 - kwh;
+    c.set(
+      'tier',
+      !r
+        ? ''
+        : kwh <= 200
+          ? `아직 1단계예요. ${left}kWh를 넘게 더 쓰면 2단계로 올라가요.`
+          : kwh <= 400
+            ? `200kWh를 넘어 2단계 요금이 붙어요. ${left}kWh를 넘게 더 쓰면 3단계예요.`
+            : `400kWh를 넘어 3단계예요. 넘긴 ${(kwh - 400).toLocaleString('ko-KR')}kWh에 가장 비싼 단가가 붙어요.`,
+    );
+  });
+</script>

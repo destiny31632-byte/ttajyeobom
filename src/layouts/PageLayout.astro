@@ -2,17 +2,17 @@
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import { breadcrumbLd, graph, organizationLd, websiteLd } from '../lib/seo';
+import { getStaticPage } from '../lib/static-pages';
 
 interface Props {
   title: string;
   description: string;
-  updated: string;
   schemaType?: 'WebPage' | 'AboutPage' | 'ContactPage' | 'ProfilePage';
   mainEntity?: object;
-  extraLd?: object[];
 }
-const { title, description, updated, schemaType = 'WebPage', mainEntity, extraLd = [] } = Astro.props;
+const { title, description, schemaType = 'WebPage', mainEntity } = Astro.props;
 const site = Astro.site!;
+const updated = getStaticPage(Astro.url.pathname).updated;
 const crumbs = [
   { name: '홈', href: '/' },
   { name: title, href: Astro.url.pathname },
@@ -37,17 +37,20 @@ const [y, m, d] = updated.split('-').map(Number);
     breadcrumbLd(site, crumbs),
     websiteLd(site),
     organizationLd(site),
-    ...extraLd,
   )}
 >
-  <div class="container">
-    <div class="page-content">
+  <div class="reading">
+    <header class="page-head">
       <Breadcrumb items={crumbs} />
       <h1>{title}</h1>
-      <p class="updated">최종 업데이트: <time datetime={updated}>{y}년 {m}월 {d}일</time></p>
-      <div class="prose">
-        <slot />
-      </div>
-    </div>
+    </header>
+    <div class="prose page-prose"><slot /></div>
+    <p class="updated">마지막으로 고친 날: <time datetime={updated}>{y}년 {m}월 {d}일</time></p>
   </div>
 </BaseLayout>
+
+<style>
+  .page-prose > :global(h2) { margin-top: 2.5rem; font-size: 1.3125rem; }
+  .page-prose > :global(h2:first-child) { margin-top: 0.5rem; }
+  .updated { margin-top: 2.5rem; color: var(--ink-2); font-size: 0.9375rem; }
+</style>

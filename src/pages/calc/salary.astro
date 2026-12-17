@@ -1,0 +1,67 @@
+---
+import CalcLayout from '../../layouts/CalcLayout.astro';
+import { takeHome } from '../../lib/money/paycheck.mjs';
+
+const n = (x: number) => x.toLocaleString('ko-KR');
+const rows = [2400, 2800, 3000, 3200, 3500, 3800, 4000, 4500, 5000, 5500, 6000, 7000, 8000, 9000, 10000, 12000].map((man) => {
+  const monthly = Math.round((man * 10000) / 12);
+  const net = (year: 2026 | 2027) => takeHome({ monthly, nonTaxable: 200000, year })!.net;
+  return { man, monthly, y26: net(2026), y27: net(2027) };
+});
+const ex = takeHome({ monthly: 3200000, nonTaxable: 200000, year: 2026 })!;
+---
+
+<CalcLayout
+  id="salary"
+  title="월급 실수령액 계산기 (2026·2027년 연봉별 표)"
+  guides={['2027-four-insurance-rates-paycheck-deduction-guide', 'probation-period-minimum-wage-90-percent-2027-guide', 'mid-year-resignation-year-end-tax-may-refund-guide']}
+  sources={[
+    { title: '소득세법 시행령 별표 2 근로소득 간이세액표 (2026년 2월 27일 개정)', url: 'https://www.law.go.kr/LSW/flDownload.do?flSeq=164357181&bylClsCd=110201', publisher: '국가법령정보센터' },
+    { title: '국민연금 보험료율과 기준소득월액', url: 'https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do', publisher: '국민연금공단' },
+    { title: '2027년 건강보험료율 7.19% 동결', url: 'https://www.korea.kr/news/policyNewsView.do?newsId=148971474', publisher: '대한민국 정책브리핑' },
+    { title: '노인장기요양보험법 시행령 개정안 입법예고 (2027년 요율)', url: 'https://www.moleg.go.kr/lawinfo/makingInfo.mo?lawCd=0&lawSeq=89392&lawType=TYPE5&mid=a10104010000', publisher: '법제처' },
+  ]}
+>
+  <h2>연봉별로 매달 들어오는 돈</h2>
+  <p>부양가족 없이 혼자이고, 식대 20만 원이 비과세인 사람 기준이에요. 퇴직금은 연봉에 들어 있지 않다고 봤고, 금액은 모두 원 단위예요.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>연봉</th><th class="right">세전 월급</th><th class="right">2026년</th><th class="right">2027년</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr><td>{r.man >= 10000 ? `1억${r.man > 10000 ? ` ${n(r.man - 10000)}만` : ''}` : `${n(r.man)}만`}</td><td class="right">{n(r.monthly)}</td><td class="right">{n(r.y26)}</td><td class="right">{n(r.y27)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>2027년 금액이 더 적은 건 국민연금과 장기요양보험료가 오르기 때문이에요. 세금은 두 해 모두 2026년 간이세액표로 계산했어요.</p>
+
+  <h2>월급에서 빠지는 돈은 두 가지예요</h2>
+  <p>하나는 4대보험, 하나는 세금이에요. 세전 320만 원(식대 20만 원 포함)이면 2026년에는 이렇게 빠져요.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>항목</th><th>계산</th><th class="right">금액</th></tr></thead>
+      <tbody>
+        <tr><td>국민연금</td><td>300만 원 × 4.75%</td><td class="right">{n(ex.pension)}원</td></tr>
+        <tr><td>건강보험</td><td>300만 원 × 3.595%</td><td class="right">{n(ex.health)}원</td></tr>
+        <tr><td>장기요양보험</td><td>건강보험료 × 13.14%</td><td class="right">{n(ex.care)}원</td></tr>
+        <tr><td>고용보험</td><td>300만 원 × 0.9%</td><td class="right">{n(ex.employment)}원</td></tr>
+        <tr><td>소득세</td><td>간이세액표에서 찾은 금액</td><td class="right">{n(ex.incomeTax)}원</td></tr>
+        <tr><td>지방소득세</td><td>소득세 × 10%</td><td class="right">{n(ex.localTax)}원</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>다 합쳐 {n(ex.deductions)}원이 빠지고 <strong>{n(ex.net)}원</strong>이 들어와요. 국민연금은 월급이 659만 원을 넘으면 더 오르지 않아요.</p>
+
+  <h2>명세서와 금액이 다르면 여기를 보세요</h2>
+  <ul>
+    <li><strong>비과세 금액:</strong> 식대 말고도 비과세 수당이 있으면 4대보험과 세금이 함께 줄어요.</li>
+    <li><strong>부양가족 수:</strong> 회사에 신고한 가족이 많을수록 소득세가 적게 빠져요.</li>
+    <li><strong>간이세액 비율:</strong> 소득세는 80%, 100%, 120% 중에 고를 수 있어요. 이 계산기는 100% 기준이에요.</li>
+    <li><strong>보험료 기준 소득:</strong> 국민연금과 건강보험은 회사가 신고한 소득으로 매기기 때문에, 이번 달 월급과 조금 다를 수 있어요.</li>
+  </ul>
+  <p>소득세는 미리 떼는 돈이라 정확한 세금은 연말정산에서 정해져요. 얼마를 돌려받을지는 <a href="/calc/year-end-tax/">연말정산 환급금 계산기</a>에서 볼 수 있어요.</p>
+
+  <h2>2027년 계산에서 아직 바뀔 수 있는 것</h2>
+  <p>국민연금 5.0%와 건강보험 7.19%는 정해졌어요. 장기요양보험료율은 건강보험료의 13.90%로 의결됐지만 2026년 12월 17일 현재 시행령 공포를 기다리고 있어요. 고용보험료를 올리는 안도 나와 있는데, 확정되지 않아 지금 요율(0.9%)로 계산했어요.</p>
+</CalcLayout>

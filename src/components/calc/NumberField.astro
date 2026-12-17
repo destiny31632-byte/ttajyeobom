@@ -1,0 +1,22 @@
+---
+interface Props {
+  name: string;
+  label: string;
+  value: number | '';
+  unit: string;
+  min?: number;
+  max?: number;
+  step?: number;
+  hint?: string;
+}
+const { name, label, value, unit, min = 0, max, step = 1, hint } = Astro.props;
+---
+
+<label class="field">
+  <span class="field__label">{label}</span>
+  <span class="field__box">
+    <input type="number" inputmode="decimal" autocomplete="off" name={name} value={value} min={min} max={max} step={step} />
+    <span class="field__unit">{unit}</span>
+  </span>
+  {hint && <small class="field__hint">{hint}</small>}
+</label>
