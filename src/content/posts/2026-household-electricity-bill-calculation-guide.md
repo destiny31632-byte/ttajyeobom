@@ -1,8 +1,8 @@
 ---
-title: "2026 전기요금 계산법: 주택용 누진구간·여름요금·부가세까지"
-description: "2026년 10월 기준 주택용 저압 전기요금을 누진구간, 기후환경요금, 연료비조정요금, 부가가치세와 전력산업기반기금까지 실제 계산 순서대로 정리했습니다."
+title: "2026 전기요금 계산법: 주택용 누진구간·겨울 전기요금·부가세"
+description: "2026년 4분기(10~12월) 요금표를 기준으로 주택용 저압 전기요금을 누진구간, 기후환경요금, 연료비조정요금, 부가세와 전력산업기반기금까지 계산 순서대로 정리했습니다. 300·500kWh 예상 금액과 겨울 가전 계산법 포함."
 pubDate: 2026-10-02T15:20:00+09:00
-updatedDate: 2026-12-15T12:35:00+09:00
+updatedDate: 2026-12-17T12:40:00+09:00
 category: living
 tags: ["전기요금 계산", "주택용 전기요금", "전기 누진제", "전력산업기반기금", "한전"]
 cluster: electricity-bill
@@ -12,7 +12,7 @@ author: editor
 featured: true
 ymyl: low
 volatility: high
-reviewBy: 2026-12-20
+reviewBy: 2027-01-31
 summary:
   - "2026년 10월 기준 주택용 저압은 비하계에 200kWh 이하, 201~400kWh, 400kWh 초과의 3단계 누진구간을 사용합니다."
   - "전기요금은 전력량요금만 더하는 것이 아니라 기본요금, 기후환경요금, 연료비조정요금까지 합친 뒤 세금과 기금을 반영합니다."
@@ -230,3 +230,9 @@ generation:
 ### 다음 분기에도 이 계산표를 그대로 써도 되나요?
 
 누진 기본요율이 바뀌지 않더라도 연료비조정단가는 분기별로 달라질 수 있습니다. 2027년 1월 이후 요금을 계산할 때는 한전의 해당 분기 연료비조정단가 공지를 먼저 확인하는 것이 안전합니다.
+
+## 함께 보면 좋은 글
+
+- 난방 가전을 바꾸기 전 실제 전기요금 차이는 [탄소매트 10종 시험, 온도편차와 발열 시간](/posts/carbon-mat-10-products-temperature-deviation-heating-speed-guide/)에서 확인할 수 있습니다.
+- 전기요·온수매트를 오래 켜 두는 집이라면 [온열매트 축열 화재 실험](/posts/winter-heated-mattress-pad-carbon-vs-hot-water-electric-blanket-fire-guide/)의 온도 조건을 먼저 보세요.
+- 문틈으로 새는 열을 줄이는 순서는 [창문 뽁뽁이 단열과 결로·곰팡이](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/)에 정리했습니다.

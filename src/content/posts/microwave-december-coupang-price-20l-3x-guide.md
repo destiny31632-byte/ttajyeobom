@@ -24,7 +24,7 @@ secondaryQueries:
   - 쿠팡 전자레인지 싼거
 ymyl: low
 volatility: high
-reviewBy: 2026-12-22
+reviewBy: 2026-12-31
 ogImage: /images/og/microwave-december-coupang-price-20l-3x-guide.png
 summary:
   - "2026년 12월 7일 오전 8시 5분, 쿠팡에서 '전자레인지'를 판매량순으로 정렬한 첫 화면 36개 상품의 판매가는 45,000원(마이디어 MW3400GR)부터 189,000원(LG MW25S)까지였고, 같은 화면 한정 시간 특가 구역의 마이디어 34L는 233,140원이었다. 최저가와 최고가 차이는 5.2배다."

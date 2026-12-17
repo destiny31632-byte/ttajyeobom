@@ -24,7 +24,7 @@ secondaryQueries:
   - 12월 세탁기 설치
 ymyl: low
 volatility: high
-reviewBy: 2026-12-22
+reviewBy: 2026-12-31
 ogImage: /images/og/integrated-washer-dryer-15kg-vs-tower-20kg-december-price-guide.png
 summary:
   - 한국소비자원이 2025년 2월 11일 공개한 일체형 세탁건조기 2종 시험에서 세탁성능(표면 반사율)은 삼성전자 48퍼센트, LG전자 51퍼센트로 같은 제조사 드럼세탁기 47퍼센트보다 각각 1퍼센트포인트, 4퍼센트포인트 높았습니다.

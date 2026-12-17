@@ -2,7 +2,7 @@
 title: "자동차 앞유리 성에 제거, 커버·스프레이·스크래퍼 중 아침에 남는 것"
 description: "영하 아침 자동차 앞유리 성에에 뜨거운 물을 부으면 유리가 갈 수 있습니다. 도로교통공단과 현대·기아 매뉴얼 기준으로 성에방지 커버, 성에제거 스프레이, 스크래퍼의 걸리는 시간과 비용을 비교하고, 결빙 전에 막는 순서를 정리했습니다."
 pubDate: 2026-11-01T12:50:00+09:00
-updatedDate: 2026-12-11T12:45:00+09:00
+updatedDate: 2026-12-17T12:40:00+09:00
 category: travel
 tags:
   - 차량성에제거
@@ -202,3 +202,4 @@ sources:
 - 집도 함께 준비한다. 창문 틈새는 [창문 단열 뽁뽁이·문풍지 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/), 벽 결로·곰팡이는 [결로·곰팡이 예방 가이드](/posts/winter-window-insulation-bubble-wrap-draft-proofing-mold-guide/), 수도·배관은 [수도 계량기·배관 동파 방지 가이드](/posts/winter-pipe-freezing-prevention-heat-cable-vs-insulation-guide/)로 이어 점검한다.
 - 겨울철 전기·난방 지출 전체는 [겨울 난방비 절약 가이드](/posts/winter-gas-bill-calculation-boiler-away-mode-reheat-savings-guide/)와 [고용량 멀티탭·과부하 가이드](/posts/winter-electric-heater-fan-ptc-electricity-bill-safety-guide/)에 정리돼 있다.
 - 성에를 막았는데도 히터에서 찬바람이 나온다면 유리가 아니라 냉각수·히터코어 문제다. 점검 순서는 [겨울철 자동차 히터 찬바람 원인](/posts/winter-car-heater-cold-air-coolant-thermostat-heater-core-guide/)에 있다.
+- 같은 아침에 타이어 공기압도 본다. 영하권에 경고등이 켜지는 이유와 겨울 보충 기준은 [타이어 공기압 경고등 가이드](/posts/winter-car-tire-pressure-tpms-warning-light-portable-inflator-guide/), 눈길 장비 선택은 [스노우체인 비교](/posts/winter-car-snow-chains-fabric-socks-spray-winter-tires-comparison-guide/)에 있다.

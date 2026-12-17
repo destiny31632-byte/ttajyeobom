@@ -24,7 +24,7 @@ secondaryQueries:
   - "건조기 삼성 LG 가격"
 myml: low
 volatility: high
-reviewBy: 2026-12-22
+reviewBy: 2026-12-31
 ogImage: /images/og/winter-dryer-5c-drying-time-9kg-10kg-energy-grade-guide.png
 summary:
   - "한국소비자원이 2019년 1월 공개한 9kg·10kg 히트펌프 건조기 7종 시험에서 절반용량 표준코스 건조시간은 23℃에서 1시간 44분부터 2시간 42분이었고, 5℃에서는 10분에서 1시간 6분까지 늘었습니다. 가장 많이 늘어난 제품은 미디어 MCD-H101W로 1시간 44분이 2시간 50분이 됐습니다."
