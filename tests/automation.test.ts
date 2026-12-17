@@ -224,3 +224,36 @@ describe('무료 정적 호스팅 보호', () => {
     expect(staticAssetProblems([{ name: 'index.html', size: 123 }, { name: '_headers', size: 100 }])).toEqual([]);
   });
 });
+
+describe('자동 글쓰기 주제 목록', () => {
+  const { topics } = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'automation', 'topics.json'), 'utf8'));
+  const categories = ['pay', 'tax', 'bills', 'check'];
+  const calculators = ['salary', 'year-end-tax', 'electricity', 'heater', 'gas', 'annual-leave'];
+
+  it('주제마다 고를 때 필요한 칸이 있다', () => {
+    expect(topics.length).toBeGreaterThan(0);
+    for (const t of topics) {
+      expect(t.id).toMatch(/^[a-z0-9-]+$/);
+      expect(categories).toContain(t.category);
+      expect(t.targetQuery.length).toBeGreaterThan(1);
+      expect(t.question.length).toBeGreaterThan(5);
+      expect(['todo', 'done', 'skip', 'blocked']).toContain(t.status);
+      expect(Number.isInteger(t.priority)).toBe(true);
+      expect(Date.parse(t.from)).toBeLessThanOrEqual(Date.parse(t.until));
+      if (t.calculator) expect(calculators).toContain(t.calculator);
+    }
+  });
+
+  it('같은 주제가 두 번 들어 있지 않다', () => {
+    const ids = topics.map((t: { id: string }) => t.id);
+    const queries = topics.map((t: { targetQuery: string }) => t.targetQuery);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(new Set(queries).size).toBe(queries.length);
+  });
+
+  it('이미 있는 글과 검색어가 겹치지 않는다', () => {
+    const existing = new Set(loadPosts().map((p) => p.data.targetQuery));
+    const open = topics.filter((t: { status: string }) => t.status === 'todo');
+    expect(open.filter((t: { targetQuery: string }) => existing.has(t.targetQuery))).toEqual([]);
+  });
+});

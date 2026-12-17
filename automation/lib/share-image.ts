@@ -10,9 +10,12 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 /** 한글은 글자마다 줄이 바뀔 수 있어, 띄어쓰기에서만 바뀌도록 글자 사이를 붙여 둡니다 */
 const keepWords = (text: string) => text.split(' ').map((w) => [...w].join('\u2060')).join(' ');
 
+/** 윈도에서는 맑은 고딕, GitHub Actions(우분투)에서는 나눔고딕을 씁니다 */
+const FONTS = 'Malgun Gothic,NanumGothic,Noto Sans CJK KR,';
+
 export async function textPng(text: string, size: number, color: string, width: number, bold = false) {
   const { data, info } = await sharp({
-    text: { text: `<span foreground="${color}">${esc(keepWords(text))}</span>`, font: `Malgun Gothic ${bold ? 'Bold ' : ''}${size}`, width, rgba: true, dpi: 72, spacing: Math.round(size * 0.18), wrap: 'word' },
+    text: { text: `<span foreground="${color}">${esc(keepWords(text))}</span>`, font: `${FONTS} ${bold ? 'Bold ' : ''}${size}`, width, rgba: true, dpi: 72, spacing: Math.round(size * 0.18), wrap: 'word' },
   })
     .png()
     .toBuffer({ resolveWithObject: true });

@@ -51,7 +51,10 @@
 ## 예약 작업
 
 - `.github/workflows/scheduled.yml`: 매일과 매주 글과 실제 사이트를 점검만 합니다. 글을 고치지 않습니다.
-- `.github/workflows/editorial.yml`: 예약을 없애고 GitHub에서도 사용 중지했습니다.
+- `.github/workflows/editorial.yml`: 예전 자동 발행(외부 API). 예약을 없애고 GitHub에서도 사용 중지했습니다.
+- Claude 클라우드 예약 작업 "따져봄 하루 2편 자동 글쓰기": 매일 오전 8시, 오후 8시(한국 시간). [automation/AUTOWRITE.md](automation/AUTOWRITE.md)를 따라 재확인 기한이 다가온 글을 고치고 새 글 1편을 써서 `claude/autowrite-*` 브랜치에 올립니다. 주제는 [automation/topics.json](automation/topics.json)에서 고릅니다. 실행 기록과 보고는 https://claude.ai/code/routines 에서 봅니다.
+- `.github/workflows/autowrite.yml`: 그 브랜치를 master 위로 옮기고, 글·조사·확인 기록·공유 이미지·주제 목록 말고 다른 파일이 바뀌었으면 거부합니다. 공유 이미지를 나눔고딕으로 다시 만들고 배포와 같은 검사를 통과하면 master에 합친 뒤 배포를 시작합니다. 통과하지 못한 브랜치는 남겨 둡니다.
+- 멈추기: 예약 작업은 https://claude.ai/code/routines 에서 끕니다. 자동 발행만 막으려면 `automation/config/publishing-freeze.json`의 `frozen`을 `true`로 바꿉니다.
 
 ## 호스팅과 비용
 

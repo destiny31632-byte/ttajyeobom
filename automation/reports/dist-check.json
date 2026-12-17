@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T17:11:58.755Z",
+  "checkedAt": "2026-12-17T18:08:25.785Z",
   "site": "https://ttajyeobom.com",
   "pages": 49,
   "indexable": 47,
@@ -126,8 +126,8 @@
     "https://policies.google.com/technologies/partner-sites",
     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200012",
     "https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSK0021&menuId=919&reformNo=11&tmprKsNo=KSK0021&topMenuId=502&upperMenuId=503",
-    "https://static.cloudflareinsights.com/beacon.min.js",
     "https://taxq.kr/card-donation-receipt-date-card-approval-versus-bank-settlement/",
+    "https://vercel.com/legal/privacy-policy",
     "https://www.129.go.kr/faq/faq03.do?searchConsultingKeyword=B12",
     "https://www.aboutads.info/choices/",
     "https://www.ansan.go.kr/water/common/cntnts/selectContents.do?cntnts_id=C0001874",
@@ -135,7 +135,6 @@
     "https://www.bucheon.go.kr/site/homepage/menu/viewMenu?menuid=148006008003011",
     "https://www.bucheon.go.kr/site/homepage/menu/viewMenu?menuid=148009015001",
     "https://www.carriermall.co.kr/board/?id=faq&page=8",
-    "https://www.cloudflare.com/privacypolicy/",
     "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/80/selectInfoCmprDetail.do?cntntsId=00000205&infoId=A0000355",
     "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=2&cciNo=1&cnpClsNo=1&csmSeq=1008",
     "https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=3&cciNo=2&cnpClsNo=1&csmSeq=1008",
@@ -238,9 +237,9 @@
   ],
   "sitemapUrls": 46,
   "stats": {
-    "maxHtmlKb": 39.5,
-    "avgHtmlKb": 25.7,
-    "scriptsPerPage": 2.33
+    "maxHtmlKb": 39.3,
+    "avgHtmlKb": 25.5,
+    "scriptsPerPage": 1.33
   },
   "external": []
 }

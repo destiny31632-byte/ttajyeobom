@@ -28,6 +28,8 @@
     "pipeline:weekly": "node automation/run-weekly.ts",
     "assets:brand": "node automation/cli/brand-assets.ts",
     "assets:og": "node automation/cli/og-images.ts",
+    "review:record": "node automation/cli/record-review.ts",
+    "review:due": "node automation/cli/review-due.ts",
     "verify": "npm run build && npm test && npm run check:dist && npm run assets:check",
     "assets:check": "node automation/cli/check-assets.ts"
   },

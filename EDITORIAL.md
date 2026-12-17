@@ -1,6 +1,6 @@
 # 글 운영 원칙
 
-> **2026-12-17부터 새 글 자동 발행 중지 (운영자 결정).** 예약 발행과 하루 두 글 목표는 폐기했습니다. 사람이든 자동화 도구든 운영자 허락 없이 새 글을 만들거나 master에 push하지 마세요. 내용이 바뀌지 않았는데 수정일이나 확인일만 갱신하는 작업도 하지 않습니다. 설정은 `automation/config/publishing-freeze.json`에 있고, 다시 켜는 것은 운영자만 결정합니다.
+> **2026-12-18부터 하루 2편 자동 작성 (운영자 결정).** 매일 오전 8시와 오후 8시(한국 시간)에 Claude 클라우드 예약 작업이 새 글 1편을 써요. 지침은 [automation/AUTOWRITE.md](automation/AUTOWRITE.md)에 있어요. 운영자가 미리 읽지 않고, 검사를 통과하면 GitHub Actions가 master에 합쳐 바로 배포해요. 사람이 직접 고치는 작업은 지금처럼 운영자 허락을 받은 뒤 push해요. 내용이 바뀌지 않았는데 수정일만 새로 적는 작업은 하지 않아요. 자동 발행을 막는 설정은 `automation/config/publishing-freeze.json`에 있어요.
 
 따져봄은 **월급, 세금, 공과금**을 계산해 주는 사이트입니다. 이 세 가지와 관계없는 글은 쓰지 않습니다.
 
@@ -37,7 +37,7 @@
 1. 숫자와 조건을 원문과 직접 대조합니다. 원문끼리 다르면 그 사실을 글에 적거나, 해결될 때까지 올리지 않습니다.
 2. `npm run gate -- <slug>`가 통과해야 합니다.
 3. `automation/reviews/<slug>.json`에 누가, 언제, 무엇을 대조했는지 적습니다. AI가 했으면 AI가 했다고 적습니다.
-4. `npm run verify`와 `npm run publication:check`가 통과하면 운영자에게 변경 내용을 보여 주고 허락을 받은 뒤 push합니다. master에 push하면 바로 배포됩니다.
+4. `npm run verify`와 `npm run publication:check`가 통과하면 운영자에게 변경 내용을 보여 주고 허락을 받은 뒤 push합니다. master에 push하면 바로 배포됩니다. 자동 작성은 이 단계 대신 AUTOWRITE.md의 방법으로 올립니다.
 
 ## 확인 기록의 유효기간
 
