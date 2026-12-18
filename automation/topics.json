@@ -73,7 +73,8 @@
       "from": "2026-12-18",
       "until": "2027-03-31",
       "priority": 2,
-      "status": "todo"
+      "status": "blocked",
+      "note": "2026-12-18 시도: 국세청 보도자료(2025·2026년 귀속 환급 일정)는 열었으나, 환급을 2월분 급여 지급 때 정산한다는 근거인 소득세법 제134조·제137조·시행령 제201조 원문을 law.go.kr WebFetch로 열 수 없어(본문 없이 화면 틀만 반환) 확인하지 못함. 2027년 일정은 3월 초 국세청 발표 전이라 미정. 법령 원문이 열리면 todo로 되돌릴 것."
     },
     {
       "id": "year-end-tax-additional-payment-reasons",
@@ -108,7 +109,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "blocked",
+      "note": "2026-12-18 시도: 근로기준법 제55조·시행령 제30조(주 15시간) 원문을 law.go.kr WebFetch로 열 수 없었음(503 또는 본문 없는 화면 틀). 법령 원문이 열리면 todo로 되돌릴 것."
     },
     {
       "id": "overtime-night-holiday-pay-calculation",
