@@ -11,8 +11,9 @@
       "from": "2026-12-18",
       "until": "2027-01-31",
       "priority": 1,
-      "status": "todo",
-      "note": "2026-12-19 운영자 확인: 국세청 2026.12.16. 보도자료 HWPX 첨부에 \"’27.1.15.(금) 개통할 예정\"이 있어요. korea.kr newsId=156794043 페이지에서 --links로 HWPX를 찾아 열어요."
+      "status": "done",
+      "note": "2026-12-19 운영자 확인: 국세청 2026.12.16. 보도자료 HWPX 첨부에 \"’27.1.15.(금) 개통할 예정\"이 있어요. korea.kr newsId=156794043 페이지에서 --links로 HWPX를 찾아 열어요. 2026-12-20 작성: 간소화 추가·수정 자료 제공일과 국세청 누리집 간소화 항목 안내는 nts.go.kr 접속 오류로 확인하지 못해 글에서 뺐어요.",
+      "slug": "year-end-tax-simplified-service-2027-open-date-guide"
     },
     {
       "id": "dual-income-couple-year-end-tax-split",

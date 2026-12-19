@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-19T23:16:46.139Z",
+  "contentSha256": "8066a9a077f7326bd96b82c299df982e33f993159ac6d95e0d42ed5f53a014df",
+  "researchSha256": "f258334a15e210c7b98d1fb39a84d4c77ea1756243cfa6677e9f7c17d2b3d4cc",
+  "method": "korea.kr 국세청 보도참고자료(12.16, HWPX)와 정책뉴스(12.2), 소득세법 제137·140·165조를 source_text.py로 열어 조사 기록의 구절과 대조하고, 날짜·요일·분납 예시는 node로 다시 계산해 본문과 일치시켰어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}
