@@ -123,7 +123,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "blocked",
+      "note": "2026-12-19 시도: 근로기준법 제56조를 law.go.kr에서 열었으나 WebFetch가 요약만 돌려줘 원문 구절을 그대로 옮길 수 없었고, 시행일·개정 정보가 검색 결과(2026.4.7 개정, 시행 10.8)와 달라 어느 쪽이 맞는지 정할 수 없었음. 고용노동부 상담 답변은 연장+야간 중복 가산에 결론을 내리지 않음. 조문 원문이 열리고 개정일이 확인되면 todo로 되돌릴 것."
     },
     {
       "id": "severance-pay-calculation",
@@ -134,7 +135,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "blocked",
+      "note": "2026-12-19 시도: 근로자퇴직급여 보장법 제8조 원문을 law.go.kr WebFetch로 열 수 없었음(본문 없는 화면 틀). 법령 원문이 열리면 todo로 되돌릴 것."
     },
     {
       "id": "unemployment-benefit-2027",
