@@ -38,7 +38,7 @@ jobs:
         env:
           SITE_URL: ${{ vars.SITE_URL }}
         run: node automation/cli/verify-live.ts --deployed | tee automation/reports/live-health.txt
-      - run: npm run pipeline:daily -- --online --collect
+      - run: npm run pipeline:daily -- --online
         if: github.event.schedule != '0 1 * * 0' && inputs.mode != 'weekly'
       - run: npm run pipeline:weekly -- --online
         if: github.event.schedule == '0 1 * * 0' || inputs.mode == 'weekly'

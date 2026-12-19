@@ -51,7 +51,25 @@
 ### 조사
 
 - 원문 우선순위: 법령(law.go.kr), 국세청, 고용노동부, 국민건강보험공단, 국민연금공단, 한국전력, 지자체와 가스회사 요금표, 정부 보도자료(korea.kr). 언론 기사는 원문을 찾을 수 없는 보조 사실에만, 한 글에 두 개까지 써요.
-- WebSearch로 찾고 **WebFetch로 원문을 실제로 열어** 확인해요. 열어 보지 못한 페이지의 내용은 사실로 쓰지 않아요. 검색 결과 요약만 보고 숫자를 옮기지 않아요.
+- WebSearch로 찾고, 원문은 **아래 '원문 읽기' 도구로 직접 열어** 확인해요. 열어 보지 못한 페이지의 내용은 사실로 쓰지 않아요. 검색 결과 요약만 보고 숫자를 옮기지 않아요.
+### 원문 읽기
+
+WebFetch는 내용을 요약해서 돌려주고, 법령정보센터처럼 화면 틀만 돌려줄 때도 있어요. 그래서 원문 확인과 `evidence` 옮기기는 이 도구로 해요.
+
+```
+python3 automation/cli/source_text.py <URL> --grep '찾을 말' --context 1
+```
+
+- 법령 조문은 이 주소로 열어요. 조 번호 4자리와 '의' 번호 2자리를 붙여요. 예: 제59조의4 → `005904`, 제137조 → `013700`.
+  `https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=<법령 이름>&joNo=<6자리>&mode=11`
+  시행령은 `lsNm=소득세법 시행령`처럼 써요. 부칙은 조문 페이지에 나오지 않으니, 개정 내용은 정부 보도자료나 개정 이유를 함께 봐요.
+- 정부 보도자료(korea.kr, nts.go.kr)는 본문이 첨부파일에 있어요. 먼저 `--links 'download|hwpx|pdf'`로 첨부 주소를 찾고, **HWPX** 주소를 이 도구로 열어요. HWPX가 없으면 PDF를 쓰는데, PDF는 먼저 `pip install pypdf`를 해요. 옛 HWP는 읽지 못해요.
+- 인증서나 접속 오류가 나면 `curl -sL -A 'Mozilla/5.0' '<URL>' -o /tmp/src`로 받은 뒤 `python3 automation/cli/source_text.py /tmp/src --grep '…'`처럼 파일 경로를 넣어요.
+- 이 도구가 보여 준 글자에서 `evidence`를 그대로 복사해요. WebFetch 요약을 `evidence`로 쓰지 않아요.
+- 그래도 원문이 열리지 않을 때만 그 주제를 `blocked`로 해요. 이유에는 시도한 주소와 오류를 적어요.
+
+### 조사 기록
+
 - `automation/research/<slug>.json`을 기존 조사 기록과 같은 형식으로 만들어요.
   - `slug`, `checkedAt`(지금 시각), `facts`, `calculations`, `watch`
   - `facts`는 10개 이상이에요. 각 사실에 `claim`, `value`, `sourceUrl`, `evidence`, `asOf`를 넣어요.

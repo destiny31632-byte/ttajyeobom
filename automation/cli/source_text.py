@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import html
 import io
+import os
 import re
 import shutil
 import subprocess
@@ -128,14 +129,18 @@ def main() -> None:
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser(description='원문을 글자 그대로 보여 줍니다.')
-    ap.add_argument('url')
+    ap.add_argument('url', help='원문 주소. curl로 받아 둔 파일 경로도 돼요')
     ap.add_argument('--grep', help='이 정규식에 맞는 줄만 보여 줘요')
     ap.add_argument('--context', type=int, default=1, help='--grep 앞뒤로 보여 줄 줄 수')
     ap.add_argument('--links', help='링크 글자나 주소가 이 정규식에 맞는 것을 보여 줘요')
     ap.add_argument('--max', type=int, default=8000, help='최대 글자 수')
     args = ap.parse_args()
 
-    data, ctype, final = fetch(args.url)
+    if os.path.isfile(args.url):
+        with open(args.url, 'rb') as fh:
+            data, ctype, final = fh.read(LIMIT + 1), '', args.url
+    else:
+        data, ctype, final = fetch(args.url)
     if data[:2] == b'PK':
         kind, text = 'HWPX', hwpx_text(data)
     elif data[:4] == b'%PDF':
