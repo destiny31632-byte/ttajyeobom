@@ -38,7 +38,8 @@
       "from": "2026-12-18",
       "until": "2027-03-31",
       "priority": 1,
-      "status": "todo",
+      "status": "done",
+      "slug": "minimum-wage-2027-monthly-salary-take-home-guide",
       "note": "2026-12-19 운영자: 실수령액은 사이트 월급 계산기(src/lib/money/paycheck.mjs, 현행 간이세액표 기준)로 계산하고, 2027년 간이세액표가 바뀌면 달라질 수 있다고 본문에 밝혀요. 2027년 4대보험 글과 겹치지 않게 최저임금 월급과 주휴 포함 계산을 중심으로 써요."
     },
     {
