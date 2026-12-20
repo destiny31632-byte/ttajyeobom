@@ -75,8 +75,9 @@
       "from": "2026-12-18",
       "until": "2027-03-31",
       "priority": 2,
-      "status": "todo",
-      "note": "2026-12-19 운영자: 법령은 source_text.py로 열려요(소득세법 제137조 joNo=013700에서 '2월분' 확인). 다시 시도해요."
+      "status": "done",
+      "note": "2026-12-19 운영자: 법령은 source_text.py로 열려요(소득세법 제137조 joNo=013700에서 '2월분' 확인). 다시 시도해요.",
+      "slug": "year-end-tax-refund-payment-date-feb-payroll-guide"
     },
     {
       "id": "year-end-tax-additional-payment-reasons",

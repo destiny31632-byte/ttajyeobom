@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-20T23:15:08.428Z",
+  "contentSha256": "a1c973b3c5658e7e3a4423d43bc7df572b07a25c21573d0751e7976fc9acb075",
+  "researchSha256": "02113f5c5e2f85c50e8b779ea2c3f41301e9a33a7bfb7ca82e023825f1b0063e",
+  "method": "소득세법 제128·134·137·140·164조와 시행령 제201조 원문을 source_text.py로 열어 evidence를 옮기고, 환급·추가 납부 예시를 yearEndTax 계산 코드로 다시 계산해 본문 숫자와 대조했어요. 시행규칙 환급 절차는 원문을 열지 못해 본문에 확인하지 못했다고 적었어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}
