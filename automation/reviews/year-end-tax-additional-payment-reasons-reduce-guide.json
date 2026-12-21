@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-21T23:14:41.890Z",
+  "contentSha256": "e072315b5b082cb04731b25000166f54908408656b42aed046bd2c1f7ed0775c",
+  "researchSha256": "31ab7904b8d6501109edd83b03c32e0fc5fba5fc14889d87777608d176d89023",
+  "method": "소득세법 제134·137·140조와 시행령 제106·194·197조를 source_text.py로 열어 조사 기록 구절과 대조하고, 본문 숫자는 사이트 연말정산 계산기 코드(yearEndTax, withholdingTax)로 다시 계산해 일치시켰어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}

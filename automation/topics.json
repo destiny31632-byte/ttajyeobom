@@ -64,7 +64,8 @@
       "from": "2026-12-22",
       "until": "2027-01-31",
       "priority": 1,
-      "status": "todo"
+      "status": "todo",
+      "note": "2026-12-22 자동 작성: 한국전력의 2027년 1분기 연료비조정단가 발표가 아직 검색되지 않아요. 발표 후(보통 12월 말) 다시 시도해요. 단가가 바뀌면 계산기를 고쳐야 해요."
     },
     {
       "id": "year-end-tax-refund-payment-date",
@@ -89,8 +90,9 @@
       "from": "2026-12-18",
       "until": "2027-03-15",
       "priority": 2,
-      "status": "todo",
-      "note": "2026-12-19 운영자: 소득세법 제137조 제4항(10만원 초과 시 2월분~4월분 분납)은 source_text.py로 열려요. 다시 시도해요."
+      "status": "done",
+      "note": "2026-12-19 운영자: 소득세법 제137조 제4항(10만원 초과 시 2월분~4월분 분납)은 source_text.py로 열려요. 다시 시도해요.",
+      "slug": "year-end-tax-additional-payment-reasons-reduce-guide"
     },
     {
       "id": "withholding-receipt-determined-tax",
