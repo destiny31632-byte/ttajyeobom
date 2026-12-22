@@ -1,0 +1,289 @@
+{
+  "slug": "electricity-bill-2027-q1-fuel-cost-adjustment-guide",
+  "checkedAt": "2026-12-22T23:41:00+09:00",
+  "facts": [
+    {
+      "claim": "한전 공지사항에 2027년 1분기 연료비조정단가 산정내역이 2026-12-18 작성일로 올라와 있다",
+      "value": "2026-12-18",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "2027년 1분기 연료비조정단가 산정내역",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "산정내역의 대상 기간은 2027년 1~3월분 요금이다 (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "2027년 1~3월분",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "2027년 1~3월분 연료비조정단가 산정내역",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2027년 1~3월분 실적연료비는 2026년 9~11월 무역통계가격으로 산정했다 (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "2026년 9월, 10월, 11월",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "구    분 2026년 9월 2026년 10월 2026년 11월2027년 1 ~ 3월분 실적연료비",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2027년 1~3월분 실적연료비와 차감 후 적용 기준연료비 (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "실적연료비 591.62원/kg, 차감 후 기준연료비 494.63원/kg",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "591.62원/kg 494.63원/kg",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "기준연료비 688.64원/kg에서 분할·지연조정분 194.01원/kg을 빼 494.63원/kg을 적용한다 (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "688.64 - 194.01 = 494.63원/kg",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "688.64 원/kg -194.01 원/kg 494.63 원/kg",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2027년 1~3월분 변동연료비 (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "96.99원/kg",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "96.99원/kg",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "변환계수 0.1335kg/kWh를 곱한 필요조정단가는 12.9원/kWh (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "12.9원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "0.1335 kg/kWh 12.9 원/kWh",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "조정단가가 ±5원/kWh를 넘으면 상하한 ±5원/kWh를 적용한다 (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "±5원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "③ 조정단가가 ±5원/kWh 초과 시 상하한 ±5원/kWh 적용",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2027년 1~3월분 상하한 적용 연료비조정단가는 5.0원/kWh (PDF의 <상하한 적용단가>와 <연료비 조정단가> 칸) (공지 첨부 PDF '27년1분기연료비조정단가산정내역)",
+      "value": "5.0원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "5.0 원/kWh",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "실적연료비는 적용월의 4개월 전부터 2개월 전까지의 무역통계가격으로 산정한다",
+      "value": "n-4월~n-2월",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00409.jsp",
+      "evidence": "실적연료비는 연료비조정단가 적용월(n월)의 4개월 전(n-4월)부터 2개월 전(n-2월)까지의 기간의 무역통계가격으로",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2026년 4분기(10~12월분) 필요조정단가는 7.3원/kWh였다",
+      "value": "7.3원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "evidence": "변동연료비(55.01 원/kg) × 변환계수(0.1335 kg/kWh) = 필요조정단가(7.3 원/kWh)",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2026년 4분기 최종 연료비조정단가는 5.0원/kWh였다",
+      "value": "5.0원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "evidence": "최종 상하한 적용 연료비 조정단가: 5.0 원/kWh",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2026-12-22에 본 한전 공지사항 목록의 11월 중순~12월 22일 글 가운데 요금 관련 공지는 1분기 연료비조정단가 산정내역 하나였다. 기본요금·전력량요금 조정 공지는 목록에 없었다(관찰)",
+      "value": "요금 관련 공지 1건",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardList.do?boardMngNo=14",
+      "evidence": "2027년 1분기 연료비조정단가 산정내역",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "주택용 저압 월간 전기요금표의 적용일자",
+      "value": "2023년 11월 9일",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "월간 전기요금표(A) 적용일자 : 2023년 11월 9일",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "주택용 저압 기본요금",
+      "value": "200kWh 이하 910원, 201~400kWh 1,600원, 400kWh 초과 7,300원",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "201 ∼ 400kWh 사용시 호당 1,600원",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "주택용 저압 전력량요금(기타계절)",
+      "value": "처음 200kWh 120.0원, 다음 200kWh 214.6원, 400kWh 초과 307.3원",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "다음 200kWh까지 kWh당 214.6원",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "겨울철(12월~2월) 월 1,000kWh 초과분 슈퍼유저 단가",
+      "value": "736.2원/kWh, 12월 1일~익년 2월 말일",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "겨울철(12월 1일부터 익년 2월 말일까지)에 월 사용전력량이 1,000kWh를 초과하는 경우에는 초과사용량에 대하여 kWh당 736.2원의 전력량요금 단가",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "기후환경요금 단가는 2023년 1월 1일부터 9.0원/kWh (원문 표기 \"월/kWh\"는 원의 오기)",
+      "value": "9.0원/kWh",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00408.jsp",
+      "evidence": "① 2023년 1월 1일부터 적용하는 기후환경요금 단가는 9.0월/kWh로 합니다.",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "전기요금은 기본요금, 전력량요금, 기후환경요금, 연료비조정요금의 합계",
+      "value": "4개 항목 합계",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00108.jsp",
+      "evidence": "① 요금은 다음 각 호의 기본요금, 전력량요금, 기후환경요금 및 연료비조정요금의 합계액으로 합니다.",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "전력산업기반기금 부담금은 전기요금의 1천분의 27",
+      "value": "2.7%",
+      "sourceUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&joNo=003600&mode=11",
+      "evidence": "부담금(이하 \"부담금\"이라 한다)은 전기요금의 1천분의 27에 해당하는 금액으로 한다.",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "부가가치세율",
+      "value": "10%",
+      "sourceUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95&joNo=003000&mode=11",
+      "evidence": "제30조(세율) 부가가치세의 세율은 10퍼센트로 한다.",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "부가세 포함 청구금액의 10원 미만 끝수는 계산하지 않는다",
+      "value": "10원 미만 버림",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00101.jsp",
+      "evidence": "② 요금 등의 청구금액(부가세 포함)에 10원 미만의 끝수가 있을 때에는 국고금관리법에서 정한 바에 따라 그 끝수는 계산하지 않습니다.",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "2026년 4분기(10~12월분) 실적연료비",
+      "value": "549.64원/kg",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2759",
+      "evidence": "최종 실적연료비 합계: 549.64 원/kg",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "조정폭이 직전 조정주기보다 1원/kWh 미만이면 직전 단가를 적용한다(원문 \"1월/kWh\"는 원의 오기)",
+      "value": "1원/kWh 미만이면 직전 단가",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00409.jsp",
+      "evidence": "나. 매 주기 연료비조정단가의 조정폭이 직전 조정주기 대비 1월/kWh 미만일 경우 직전 조정주기의 단가를 적용합니다.",
+      "asOf": "2026-12-22"
+    },
+    {
+      "claim": "연료비조정단가가 -5원/kWh 미만이면 하한을 적용한다",
+      "value": "-5원/kWh",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00409.jsp",
+      "evidence": "가. 연료비조정단가가 5원/kWh를 초과하거나 -5원/kWh 미만인 경우 다음과 같이 산정합니다.",
+      "asOf": "2026-12-22"
+    }
+  ],
+  "calculations": [
+    {
+      "table": "1~3월 월 예상 청구액(실제 단가 5원)",
+      "formula": "estimateElectricity(kwh) from src/lib/electricity-estimate.mjs: 200kWh 31,220원, 300kWh 57,760원 (기본 1,600 + 전력량 45,460 + 기후환경 2,700 + 연료비조정 1,500 = 51,260, 부가세 5,126, 기금 1,380), 350kWh 70,640원, 400kWh 83,530원, 500kWh 126,160원",
+      "assumptions": "주택용 저압, 기타계절(1~3월 중 1,000kWh 이하), 할인·TV수신료 없음, 연료비조정단가 5.0원/kWh. 부가세는 원 단위 반올림, 기금과 최종 청구액은 10원 미만 버림(사이트 계산기와 같음)",
+      "values": [
+        200,
+        31220,
+        300,
+        57760,
+        1600,
+        45460,
+        2700,
+        1500,
+        51260,
+        5126,
+        1380,
+        350,
+        70640,
+        400,
+        83530,
+        500,
+        126160
+      ]
+    },
+    {
+      "table": "상한이 없어 12.9원이 붙었다고 가정한 청구액",
+      "formula": "사이트 계산기와 같은 식에서 연료비조정요금만 kWh x 12.9원으로 바꿈: 200kWh 33,000원(차이 1,780원), 300kWh 60,430원(차이 2,670원; 연료비조정 3,870원), 400kWh 87,080원(차이 3,550원), 500kWh 130,610원(차이 4,450원)",
+      "assumptions": "상한 규정이 없다고 가정한 비교용 계산. 실제 청구액이 아님. 나머지 가정은 위와 같음",
+      "values": [
+        12.9,
+        200,
+        33000,
+        1780,
+        300,
+        60430,
+        2670,
+        3870,
+        400,
+        87080,
+        3550,
+        500,
+        130610,
+        4450
+      ]
+    },
+    {
+      "table": "석 달 합계",
+      "formula": "300kWh x 3개월: 57,760 x 3 = 173,280원; 12.9원 가정과의 차이 2,670 x 3 = 8,010원; 500kWh 차이 4,450 x 3 = 13,350원",
+      "assumptions": "1~3월 모두 300kWh 사용",
+      "values": [
+        3,
+        173280,
+        8010,
+        500,
+        4450,
+        13350
+      ]
+    },
+    {
+      "table": "사용량이 늘 때",
+      "formula": "estimateElectricity(350) - estimateElectricity(300) = 70,640 - 57,760 = 12,880원",
+      "assumptions": "단가는 같고 사용량만 50kWh 늘었다고 가정",
+      "values": [
+        50,
+        12880
+      ]
+    },
+    {
+      "table": "연료비조정단가 산정",
+      "formula": "591.62 - 494.63 = 96.99원/kg; 96.99 x 0.1335 = 12.948 → 12.9원/kWh; 상한 5원 적용 → 5.0원/kWh; 12.9 - 5 = 7.9원/kWh",
+      "assumptions": "한전 산정내역의 숫자 그대로",
+      "values": [
+        591.62,
+        494.63,
+        96.99,
+        0.1335,
+        12.9,
+        5,
+        7.9,
+        688.64,
+        194.01,
+        7.3
+      ]
+    },
+    {
+      "table": "4분기와 1분기 비교",
+      "formula": "실적연료비 591.62 - 549.64 = 41.98원/kg; 필요조정단가 12.9 - 7.3 = 5.6원/kWh; 2분기(4~6월분) 실적연료비 기간 = 적용월 4월의 4개월 전(2026년 12월)~2개월 전(2027년 2월)",
+      "assumptions": "한전 산정내역과 운영지침 숫자 그대로",
+      "values": [
+        591.62,
+        549.64,
+        41.98,
+        12.9,
+        7.3,
+        5.6,
+        4,
+        6,
+        12,
+        2
+      ]
+    }
+  ],
+  "watch": [
+    "2027년 2분기(4~6월분) 연료비조정단가 산정내역 공지",
+    "주택용 전기요금표(기본요금·전력량요금) 또는 기후환경요금 단가 조정",
+    "연료비조정단가 상하한 폭 변경 여부"
+  ]
+}

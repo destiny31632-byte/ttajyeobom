@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-opus-5-5)",
+  "checkedAt": "2026-12-22T14:44:00.536Z",
+  "contentSha256": "abd9e06026957fe5c360d4b863fe2709cf38fbcf466a413fa371e417e68a37dd",
+  "researchSha256": "e46c2bf159108af529f546bae632ce19ee319509a403daa9b1f81f9383957fd3",
+  "method": "한전 2027년 1분기 연료비조정단가 산정내역 첨부 PDF, 2026년 4분기 산정내역, 전기공급약관 별표1·7·8, 기본공급약관의 끝수 계산·요금 구성 조항, 전기사업법 시행령 제36조, 부가가치세법 제30조를 source_text.py로 직접 열어 본문 숫자와 대조했어요. 요금은 src/lib/electricity-estimate.mjs와 같은 식으로 node에서 계산했어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}

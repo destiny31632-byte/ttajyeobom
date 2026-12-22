@@ -64,8 +64,9 @@
       "from": "2026-12-22",
       "until": "2027-01-31",
       "priority": 1,
-      "status": "todo",
-      "note": "2026-12-22 자동 작성: 한국전력의 2027년 1분기 연료비조정단가 발표가 아직 검색되지 않아요. 발표 후(보통 12월 말) 다시 시도해요. 단가가 바뀌면 계산기를 고쳐야 해요."
+      "status": "done",
+      "note": "2026-12-22 자동 작성: 한전 12월 18일 공지 첨부 PDF에서 1~3월분 연료비조정단가 5.0원/kWh(필요 12.9원, 상한 적용)를 확인했어요. 계산기 단가와 같아 계산기는 고치지 않아요.",
+      "slug": "electricity-bill-2027-q1-fuel-cost-adjustment-guide"
     },
     {
       "id": "year-end-tax-refund-payment-date",
