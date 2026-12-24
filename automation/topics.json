@@ -117,8 +117,9 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo",
-      "note": "2026-12-22 운영자: blocked는 클라우드 환경의 law.go.kr·nts.go.kr 접속 오류(Connection reset) 때문이었어요. 같은 날 다른 환경에서 근로기준법 제55조와 국세청 첫 화면이 source_text.py로 열려 todo로 되돌려요. 클라우드에서 또 접속이 안 되면 blocked로 바꾸지 말고 오류를 보고해요."
+      "status": "done",
+      "note": "2026-12-22 운영자: blocked는 클라우드 환경의 law.go.kr·nts.go.kr 접속 오류(Connection reset) 때문이었어요. 같은 날 다른 환경에서 근로기준법 제55조와 국세청 첫 화면이 source_text.py로 열려 todo로 되돌려요. 클라우드에서 또 접속이 안 되면 blocked로 바꾸지 말고 오류를 보고해요.",
+      "slug": "weekly-holiday-allowance-2027-minimum-wage-15-hours-guide"
     },
     {
       "id": "overtime-night-holiday-pay-calculation",

@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-24T23:27:21.692Z",
+  "contentSha256": "b86ef214a31d1825616570b25e80e9e871c7a1b0c25e3d0e2d355eace5d377f3",
+  "researchSha256": "61a2fe6928c60c6ddd8f9673e8929c45fdaffcb4a43012fe66655bc2d962feda",
+  "method": "근로기준법 제2조·제18조·제55조, 시행령 제6조·제30조, 최저임금법 시행령 제5조 원문과 최저임금 고시 PDF·결정현황을 도구로 직접 열어 인용문을 옮기고, 주휴수당 금액은 node로 계산해 본문 숫자를 조사 기록과 하나씩 대조했다.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}
