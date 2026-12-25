@@ -130,8 +130,9 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo",
-      "note": "2026-12-19 운영자: 근로기준법 제56조(joNo=005600)는 source_text.py로 원문이 열려요. 조문 끝의 <개정 …> 표시로 개정일을 확인해요."
+      "status": "done",
+      "note": "2026-12-19 운영자: 근로기준법 제56조(joNo=005600)는 source_text.py로 원문이 열려요. 조문 끝의 <개정 …> 표시로 개정일을 확인해요. 2026-12-26 자동 작성: nts.go.kr 접속 오류로 결정세액 주제는 건너뛰고(상태 유지) 이 주제를 썼어요. 시행령 별표 1(5명 미만 사업장 적용 규정)과 가산 사유가 겹칠 때 합산 여부는 원문을 열지 못해 글에서 확인되지 않았다고 밝혔어요.",
+      "slug": "overtime-night-holiday-pay-calculation-monthly-salary-300-guide"
     },
     {
       "id": "severance-pay-calculation",

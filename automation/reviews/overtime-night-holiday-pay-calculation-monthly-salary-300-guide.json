@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-25T23:19:48.214Z",
+  "contentSha256": "b347dcd60f6fa9146a5962ca5741b638329f3a6db38773f3abad979f60f4c765",
+  "researchSha256": "d62e69317bfd3ba608ab57f9f5e6cad0c97be125922ffb5fde7627df543e9a6d",
+  "method": "근로기준법 제11·50·53·56조, 시행령 제6·7조와 최저임금 고시를 source_text.py로 열어 evidence를 옮기고, 본문 숫자를 node 계산과 조사 기록에 대조했어요. 시행령 별표 1은 열지 못해 글에 확인되지 않았다고 적었어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}
