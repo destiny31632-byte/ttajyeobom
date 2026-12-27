@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-27T23:26:54.559Z",
+  "contentSha256": "94195d3ea1439dfcc2f3c46535878015f6277e2770863b015df2c563eca70cb9",
+  "researchSha256": "ef2c4eda39144d475eadee75e321b857adc6999fd01ef717e266e9af0d086259",
+  "method": "소비자원 웹진, 한전 요금표와 2027년 1분기 연료비조정단가 PDF, 서울도시가스 요금표, 효율관리기자재 운용규정, 연합뉴스(공단 자료)를 source_text.py로 열어 본문 숫자를 조사 기록과 대조하고, 전기요금은 사이트 계산 코드(estimateElectricity)로 다시 계산했어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}

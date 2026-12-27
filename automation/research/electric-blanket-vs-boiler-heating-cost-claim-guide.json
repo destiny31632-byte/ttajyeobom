@@ -1,0 +1,239 @@
+{
+  "slug": "electric-blanket-vs-boiler-heating-cost-claim-guide",
+  "checkedAt": "2026-12-28T08:45:00+09:00",
+  "facts": [
+    {
+      "claim": "한국소비자원은 전기장판 8개 제품을 최고온도로 8시간 켰을 때 소비전력량이 930Wh에서 1,503Wh였다고 밝혔다.",
+      "value": "930Wh, 1,503Wh, 8시간",
+      "sourceUrl": "https://www.kca.go.kr/webzine/board/view?menuId=MENU00307&linkId=275&div=kca_2102",
+      "evidence": "보국전자 제품이 930Wh로 가장 적었고, 대성전자 제품이 1,503Wh로 가장 많았습니다.",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "이 시험은 2020년 10월 온라인 구입가 기준으로 고른 전기장판 8개 제품이다.",
+      "value": "2020년 10월, 8개",
+      "sourceUrl": "https://www.kca.go.kr/webzine/board/view?menuId=MENU00307&linkId=275&div=kca_2102",
+      "evidence": "2020. 10. 온라인 구입가 기준",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "소비자원은 소비전력량이 제품 간에 차이가 있다고 정리했다.",
+      "value": "930Wh~1,503Wh",
+      "sourceUrl": "https://www.kca.go.kr/webzine/board/view?menuId=MENU00307&linkId=275&div=kca_2102",
+      "evidence": "소비전력량은 930Wh~1,503Wh 수준으로 제품 간에 차이가 있었음.",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "주택용 저압 기본요금은 200kWh 이하 910원, 201~400kWh 1,600원, 400kWh 초과 7,300원이다.",
+      "value": "910원, 1,600원, 7,300원",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "200kWh 이하 사용시 호당 910원 / 201 ∼ 400kWh 사용시 호당 1,600원 / 400kWh 초과 사용시 호당 7,300원",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "주택용 저압 전력량요금은 처음 200kWh까지 120.0원, 다음 200kWh까지 214.6원, 400kWh 초과 307.3원이다.",
+      "value": "120.0원, 214.6원, 307.3원",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "처음 200kWh까지 kWh당 120.0원 / 다음 200kWh까지 kWh당 214.6원 / 400kWh 초과 kWh당 307.3원",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "이 요금표의 적용일자는 2023년 11월 9일이다.",
+      "value": "2023년 11월 9일",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp",
+      "evidence": "월간 전기요금표(A) 적용일자 : 2023년 11월 9일",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "2027년 1~3월분 연료비조정단가는 상하한을 적용해 5.0원/kWh이다.",
+      "value": "5.0원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "<상하한 적용단가> 5.0 원/kWh",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "조정단가가 5원/kWh를 넘으면 상하한 5원/kWh를 적용한다.",
+      "value": "±5원/kWh",
+      "sourceUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "evidence": "③ 조정단가가 ±5원/kWh 초과 시 상하한 ±5원/kWh 적용",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "2023년 1월 1일부터 기후환경요금 단가는 9.0원/kWh이다(원문 표기 '월/kWh'는 원의 오기).",
+      "value": "9.0원/kWh",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00408.jsp",
+      "evidence": "① 2023년 1월 1일부터 적용하는 기후환경요금 단가는 9.0월/kWh로 합니다.",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "전기요금은 기본요금, 전력량요금, 기후환경요금, 연료비조정요금의 합계액이다.",
+      "value": "4개 요금 합계",
+      "sourceUrl": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00108.jsp",
+      "evidence": "① 요금은 다음 각 호의 기본요금, 전력량요금, 기후환경요금 및 연료비조정요금의 합계액으로 합니다.",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "전력산업기반기금 부담금은 전기요금의 1천분의 27이다.",
+      "value": "2.7%",
+      "sourceUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9&joNo=003600&mode=11",
+      "evidence": "부담금(이하 \"부담금\"이라 한다)은 전기요금의 1천분의 27에 해당하는 금액으로 한다.",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "부가가치세율은 10퍼센트다.",
+      "value": "10%",
+      "sourceUrl": "https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95&joNo=003000&mode=11",
+      "evidence": "제30조(세율) 부가가치세의 세율은 10퍼센트로 한다.",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "서울도시가스 주택용 난방 요금은 22.5268원/MJ이고 주택용 기본요금은 월 1,250원이다.",
+      "value": "22.5268원/MJ, 1,250원",
+      "sourceUrl": "https://www.seoulgas.co.kr/mobile/payment/gasPayTable",
+      "evidence": "난방 22.5268 / ※ 주택용 기본요금 월 1,250원",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "서울도시가스 주택용 요금에는 부가세 10%가 붙는다.",
+      "value": "10%",
+      "sourceUrl": "https://www.seoulgas.co.kr/mobile/customer/infoGasPay",
+      "evidence": "주택용 : {(사용량 X 보정계수) X 평균열량 X 요금단가 + 기본료 + 교체비} + 부가세(10%)",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "2026년 10월 1일부터 가정용 가스보일러 난방열효율 최저소비효율기준은 콘덴싱 93.0%, 일반 81.0%이다.",
+      "value": "93.0%, 81.0%",
+      "sourceUrl": "https://eep.energy.or.kr/common/fnc/file_download.aspx?code=262&type=pds",
+      "evidence": "2026년 10월 1일부터 난방열효율 콘덴싱가스보일러 93.0 일반가스보일러 81.0",
+      "asOf": "2026-12-28"
+    },
+    {
+      "claim": "한국에너지공단은 난방온도를 1℃ 낮추면 에너지 소비량이 7% 줄고, 서울 도시가스 평균단가로 월 5,150원이라고 안내한다.",
+      "value": "7%, 5,150원",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20251129024100518",
+      "evidence": "난방온도를 1℃ 낮추면 에너지 소비량이 7% 절감되는 효과가 있다. 돈으로 환산하면 서울 도시가스 요금 평균단가 기준으로 월 5천150원에 해당한다.",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "calculations": [
+    {
+      "table": "전기장판 한 달 전력량",
+      "formula": "930Wh×30일=27.9kWh, 1,503Wh×30일=45.09kWh, 반올림 28kWh와 45kWh",
+      "assumptions": "최고온도 8시간, 하루 8시간 30일, 시험 결과를 그대로 곱함",
+      "values": [
+        930,
+        1503,
+        30,
+        27.9,
+        45.09,
+        28,
+        45
+      ]
+    },
+    {
+      "table": "가스 열 1kWh 값",
+      "formula": "22.5268원/MJ×3.6MJ/kWh=81.10원, 효율 93.0%에 부가세 10% 적용 95.92원, 효율 81.0%에 부가세 10% 적용 110.13원",
+      "assumptions": "1kWh=3.6MJ 단위 환산, 기본요금 제외, 보일러는 최저 효율 기준값을 쓴 것",
+      "values": [
+        22.5268,
+        3.6,
+        81.1,
+        93.0,
+        95.9,
+        81.0,
+        110.1
+      ]
+    },
+    {
+      "table": "전기 1kWh당 값(구간별)",
+      "formula": "(전력량요금+기후환경 9.0+연료비조정 5.0)×1.1×1.027: 120.0원은 151.4원, 214.6원은 258.2원, 307.3원은 363.0원",
+      "assumptions": "부가세 10%와 기금 2.7%를 곱해 계산한 한계 단가",
+      "values": [
+        120.0,
+        151.4,
+        214.6,
+        258.2,
+        307.3,
+        363.0,
+        9.0,
+        5.0
+      ]
+    },
+    {
+      "table": "전기가 가스보다 비싼 배수",
+      "formula": "151.4÷110.1=1.375, 363.0÷95.9=3.78, 각각 반올림해 1.4배와 3.8배",
+      "assumptions": "가장 싼 전기(1구간)와 가장 비싼 가스(일반보일러), 가장 비싼 전기(3구간)와 가장 싼 가스(콘덴싱) 비교",
+      "values": [
+        151.4,
+        110.1,
+        1.4,
+        363.0,
+        95.9,
+        3.8
+      ]
+    },
+    {
+      "table": "전기장판 때문에 늘어나는 월 전기요금",
+      "formula": "src/lib/electricity-estimate.mjs의 estimateElectricity로 (평소 kWh+28 또는 45)의 요금에서 평소 요금을 뺌. 150kWh: 23,670원→27,890원(+4,220), 30,470원(+6,800). 300kWh: 57,760원→64,970원(+7,210), 69,360원(+11,600). 380kWh: 78,370원→92,840원(+14,470), 99,000원(+20,630)",
+      "assumptions": "주택용 저압, 기타계절, 연료비조정 5.0원, 할인 없음, 부가세 반올림·청구액 10원 미만 절사(사이트 계산기와 같음). 380kWh에 28kWh를 더하면 408kWh라 기본요금이 1,600원에서 7,300원",
+      "values": [
+        150,
+        23670,
+        27890,
+        4220,
+        30470,
+        6800,
+        300,
+        57760,
+        64970,
+        7210,
+        69360,
+        11600,
+        380,
+        78370,
+        92840,
+        14470,
+        99000,
+        20630,
+        408,
+        1600,
+        7300
+      ]
+    },
+    {
+      "table": "보일러 낮추기 절감액",
+      "formula": "5,150원×2℃=10,300원",
+      "assumptions": "1℃당 월 5,150원이 되풀이된다고 봄. 평균 가구 값이라 집마다 다름",
+      "values": [
+        5150,
+        2,
+        10300
+      ]
+    },
+    {
+      "table": "전기장판 8시간 하루 전기값",
+      "formula": "0.930kWh×151.4원=140.8원, 1.503kWh×151.4원=227.6원, 0.930kWh×258.2원=240.1원, 1.503kWh×258.2원=388.1원, 반올림해 141원, 228원, 240원, 388원",
+      "assumptions": "1구간과 2구간 한계 단가(부가세·기금 포함), 최고온도 8시간 시험값",
+      "values": [
+        0.93,
+        1.503,
+        151.4,
+        258.2,
+        140.8,
+        141,
+        227.6,
+        228,
+        240.1,
+        240,
+        388.1,
+        388
+      ]
+    }
+  ],
+  "watch": [
+    "한국전력 주택용 요금표와 분기별 연료비조정단가(2027년 2분기는 3월 하순 공지)",
+    "서울 도시가스 주택용 난방 단가(22.5268원/MJ) 변동",
+    "한국소비자원 전기장판 시험 갱신 여부(현재 2020년 시험)",
+    "한국에너지공단 난방온도 1℃ 절감액 안내(5,150원) 변동"
+  ]
+}

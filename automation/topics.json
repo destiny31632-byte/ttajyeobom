@@ -106,7 +106,7 @@
       "until": "2027-05-31",
       "priority": 2,
       "status": "todo",
-      "note": "2026-12-22 운영자: blocked는 클라우드 환경의 law.go.kr·nts.go.kr 접속 오류(Connection reset) 때문이었어요. 같은 날 다른 환경에서 근로기준법 제55조와 국세청 첫 화면이 source_text.py로 열려 todo로 되돌려요. 클라우드에서 또 접속이 안 되면 blocked로 바꾸지 말고 오류를 보고해요."
+      "note": "2026-12-22 운영자: blocked는 클라우드 환경의 law.go.kr·nts.go.kr 접속 오류(Connection reset) 때문이었어요. 같은 날 다른 환경에서 근로기준법 제55조와 국세청 첫 화면이 source_text.py로 열려 todo로 되돌려요. 클라우드에서 또 접속이 안 되면 blocked로 바꾸지 말고 오류를 보고해요. / 2026-12-28 클라우드 자동 작성: www.nts.go.kr(와 tasis.nts.go.kr·hometax)이 Connection reset으로 열리지 않아 이번에는 건너뛰었어요(law.go.kr은 열려요). 접속이 되면 다시 시도해요."
     },
     {
       "id": "weekly-holiday-allowance-2027",
@@ -179,7 +179,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "blocked",
+      "note": "2026-12-28 자동 작성 시도: 에너지이용 합리화법 제18조(대기전력 정의)와 한국에너지공단 대기전력저감프로그램 안내는 열렸어요. 그러나 제품별 대기전력 기준값이 든 운용규정은 HWP 첨부뿐이라 읽지 못했고, 가구당 대기전력 비중은 공식 통계를 찾지 못했어요(검색에서는 비공식·오래된 자료만 나와요). 숫자를 원문으로 확인할 수 없어 blocked로 둬요."
     },
     {
       "id": "electric-blanket-vs-boiler-claim",
@@ -191,7 +192,8 @@
       "from": "2026-12-18",
       "until": "2027-02-28",
       "priority": 2,
-      "status": "todo"
+      "status": "done",
+      "slug": "electric-blanket-vs-boiler-heating-cost-claim-guide"
     },
     {
       "id": "health-insurance-annual-settlement-april",
