@@ -167,7 +167,8 @@
       "from": "2026-12-18",
       "until": "2027-02-28",
       "priority": 2,
-      "status": "todo"
+      "status": "todo",
+      "note": "2026-12-30 클라우드 자동 작성: 국세통계(nts.go.kr·tasis)가 Connection reset으로 열리지 않아 건너뛰었어요(blocked 아님). 접속이 되면 다시 시도해요."
     },
     {
       "id": "standby-power-multitap-claim",
@@ -238,7 +239,8 @@
       "from": "2026-12-18",
       "until": "2027-02-28",
       "priority": 3,
-      "status": "todo"
+      "status": "todo",
+      "note": "2026-12-30 클라우드 자동 작성: 소득세법 제59조의4와 시행령 제118조의4는 확인했지만, 실손·자동차보험이 해당하는지 정하는 재정경제부령(시행규칙) 조문을 열지 못해 쓰지 못했어요(law.go.kr이 간헐적으로 Connection reset). 시행규칙 원문을 찾으면 다시 시도해요."
     },
     {
       "id": "marriage-tax-credit",
