@@ -302,7 +302,9 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "done",
+      "slug": "meal-allowance-tax-free-200000-take-home-guide",
+      "note": "2026-12-31 클라우드 자동 작성: 소득세법·국민연금법 시행령·건강보험법 시행령 원문으로 작성. 고용보험료징수법 시행령의 보수 제외 금품 목록은 열지 못해 글에 밝혔어요."
     },
     {
       "id": "salary-raise-take-home",
