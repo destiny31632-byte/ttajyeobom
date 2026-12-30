@@ -277,7 +277,7 @@
       "calculator": "year-end-tax",
       "from": "2026-12-18",
       "until": "2027-12-31",
-      "priority": 3,
+      "priority": 2,
       "status": "todo"
     },
     {
@@ -301,7 +301,7 @@
       "calculator": "salary",
       "from": "2026-12-18",
       "until": "2027-12-31",
-      "priority": 3,
+      "priority": 2,
       "status": "todo"
     },
     {
@@ -313,7 +313,7 @@
       "calculator": "salary",
       "from": "2026-12-18",
       "until": "2027-12-31",
-      "priority": 3,
+      "priority": 2,
       "status": "todo"
     },
     {

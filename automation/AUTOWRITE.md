@@ -39,7 +39,7 @@
 - `status`가 `todo`이고, 오늘이 `from`부터 `until` 사이인 것만 봐요.
 - 그중 `priority` 숫자가 가장 작은 것을 골라요. 같으면 목록에서 앞에 있는 것을 골라요.
 - 같은 `targetQuery`나 같은 질문에 답하는 글이 이미 `src/content/posts/`에 있으면 `status`를 `skip`으로 바꾸고 이유를 `note`에 적은 뒤 다음 주제로 가요.
-- 조사해 보니 공식 원문으로 답을 확인할 수 없으면 `status`를 `blocked`로 바꾸고 이유를 적은 뒤 다음 주제로 가요. 한 번 실행에서 주제는 두 개까지만 시도해요.
+- 조사해 보니 공식 원문으로 답을 확인할 수 없으면 `status`를 `blocked`로 바꾸고 이유를 적은 뒤 다음 주제로 가요. 한 번 실행에서 주제는 세 개까지만 시도해요. 접속 오류 때문에 못 쓴 주제는 `blocked`가 아니라 `todo`로 두고 `note`에만 적어요.
 - 글을 다 쓰면 그 주제의 `status`를 `done`으로, `slug`에 글 주소를 적어요.
 
 `todo`가 8개보다 적게 남았으면 글을 다 쓴 뒤 새 주제 8개를 목록 끝에 붙여요. 기준은 이래요.
@@ -66,7 +66,7 @@ python3 automation/cli/source_text.py <URL> --grep '찾을 말' --context 1
 - 정부 보도자료(korea.kr, nts.go.kr)는 본문이 첨부파일에 있어요. 먼저 `--links 'download|hwpx|pdf'`로 첨부 주소를 찾고, **HWPX** 주소를 이 도구로 열어요. HWPX가 없으면 PDF를 쓰는데, PDF는 먼저 `pip install pypdf`를 해요. 옛 HWP는 읽지 못해요.
 - 인증서나 접속 오류가 나면 `curl -sL -A 'Mozilla/5.0' '<URL>' -o /tmp/src`로 받은 뒤 `python3 automation/cli/source_text.py /tmp/src --grep '…'`처럼 파일 경로를 넣어요.
 - 이 도구가 보여 준 글자에서 `evidence`를 그대로 복사해요. WebFetch 요약을 `evidence`로 쓰지 않아요.
-- 그래도 원문이 열리지 않을 때만 그 주제를 `blocked`로 해요. 이유에는 시도한 주소와 오류를 적어요.
+- 같은 주소를 간격을 두고 여섯 번까지 다시 열어 봐요(법령정보센터는 열렸다 끊기는 일이 잦아요). 그래도 열리지 않으면 그날은 그 주제를 쓰지 않고, 국세청 자료가 필요한 주제보다 법령 조문과 저장소 계산 코드만으로 쓸 수 있는 주제를 먼저 골라요. 원문이 열리는데도 답을 확인할 수 없을 때만 그 주제를 `blocked`로 해요. 이유에는 시도한 주소와 오류를 적어요.
 
 ### 조사 기록
 
