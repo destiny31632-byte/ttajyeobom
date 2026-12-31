@@ -278,7 +278,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "todo",
+      "note": "2026-12-31 클라우드 자동 작성: 소득세법 제55조 조문 페이지(law.go.kr)는 열리지만 세율표가 source_text.py 글자에 나오지 않아 evidence를 옮길 수 없어 쓰지 못했어요(blocked 아님). 세율표 원문이 읽히면 다시 시도해요."
     },
     {
       "id": "bonus-incentive-tax",
@@ -406,7 +407,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 4,
-      "status": "todo"
+      "status": "todo",
+      "note": "2026-12-31 클라우드 자동 작성: 근로기준법 제74조, 고용보험법 제75·76조, 시행령 제101조는 열었지만 상한액을 정하는 고용노동부 고시(2026년분은 12월 31일까지 유효)의 2027년 금액을 원문으로 확인하지 못해 쓰지 못했어요(blocked 아님). 2027년 고시가 나오면 다시 시도해요."
     },
     {
       "id": "humidifier-electricity-cost",
