@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2026-12-31T23:34:16.137Z",
+  "contentSha256": "ff84c734e4b524474e02f12ba1123888f852ea84d0ed5a56e1b92039728b3093",
+  "researchSha256": "e28f634f73c619d0349f34e31fd12de8e051bc9d3d55f828ba108e88473a0fdb",
+  "method": "고용보험법 제70조, 시행령 제95조, 남녀고용평등법 제19조, 근로기준법 시행령 제6조를 source_text.py로 직접 열어 evidence를 옮기고, 본문 금액을 조사 기록의 계산과 대조했어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}

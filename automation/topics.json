@@ -278,7 +278,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 2,
-      "status": "todo"
+      "status": "todo",
+      "note": "2027-01-01 소득세법 제55조 조문은 열리나 세율표가 본문 글자로 나오지 않고 nts.go.kr은 접속 거부(Connection reset)라 세율 구간 원문을 확인하지 못함. 접속 오류라 blocked 아님"
     },
     {
       "id": "bonus-incentive-tax",
@@ -327,7 +328,8 @@
       "from": "2026-12-18",
       "until": "2027-12-31",
       "priority": 3,
-      "status": "todo"
+      "status": "done",
+      "slug": "parental-leave-benefit-2027-monthly-amount-cap-guide"
     },
     {
       "id": "district-heating-bill",
