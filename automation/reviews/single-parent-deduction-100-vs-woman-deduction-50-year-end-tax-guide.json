@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "factsVerified": true,
+  "reviewer": "Claude (자동 작성·검수, claude-sonnet-5-5)",
+  "checkedAt": "2027-01-01T11:25:22.919Z",
+  "contentSha256": "222c3fe4639f26dedb83e74e8f59784aa5e0f3ea0c8bbbd2049c510ed395ffa1",
+  "researchSha256": "9db5f5d6b600d6cde7ff5d6d0b4aa2faad7acc306d5371ba74792b7fce5aaafe",
+  "method": "소득세법 제50조(2026·2027 시행본)·제51조와 시행령 제106조를 source_text.py로 직접 열어 evidence를 옮기고, 본문 공제액을 조사 기록의 계산과 대조했어요. 세율표는 원문 화면에 표가 나오지 않아 세금 금액은 쓰지 않았어요.",
+  "limits": "사람 전문가(세무사·노무사)의 감수는 받지 않았어요."
+}
